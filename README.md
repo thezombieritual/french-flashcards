@@ -107,29 +107,11 @@ Review dates are local midnights, so a card due “in 1 day” is there the next
 
 ## Supabase
 
-Sync is optional. With `src/config.ts` left blank, the app never contacts Supabase. Reviews are stored in IndexedDB (and mirrored to localStorage if IndexedDB is unavailable).
+Reviews are stored in IndexedDB (and mirrored to localStorage if IndexedDB is unavailable). This site is connected to the Supabase project in `src/config.ts`. The anon key there is public. Row-level security lets a signed-in person read and write only their own rows.
 
-When you do want the phone and the computer to share progress:
+On the phone, open **Settings**, choose **Create account**, and use an email and a password of at least 8 characters. Sign in with that same password on each device. **Sync now** is there if you want to push immediately. Opening the app, and each grade after you are signed in, sync on their own.
 
-1. Create a free project at https://supabase.com/dashboard
-2. Open the SQL editor and run `supabase/migrations/001_init.sql`.
-3. In **Project Settings → API**, copy the project URL and the **anon** public key into `src/config.ts`:
-
-   ```ts
-   export const supabaseConfig = {
-     url: 'https://YOUR-PROJECT.supabase.co',
-     anonKey: 'YOUR-ANON-KEY',
-   };
-   ```
-
-   Use the anon key, not the service-role key. The anon key is meant to be in the website. Row-level security lets a signed-in person read and write only their own rows.
-4. In **Authentication → URL configuration**, set the site URL and add this redirect URL: `https://thezombieritual.github.io/french-flashcards/`
-   For local testing, also add `http://localhost:5173/french-flashcards/`
-5. In **Authentication → Providers → Email**, leave email enabled. Turn **Confirm email** off if you want a password to work immediately inside the installed iPhone app. After your account exists, turn off new sign-ups so nobody else can create one.
-6. Commit the config change and push to `main` so Pages rebuilds. The values are not secret, but they do have to be in the built site.
-7. On the phone, open **Settings**, create the account or sign in, and tap **Sync now**.
-
-Sign in with email and password from inside the home-screen app. A magic link opens Safari, and iOS does not share that login with the installed app. The link is still there if you prefer to study in Safari.
+In **Authentication → Providers → Email**, turn **Confirm email** off if the password should work immediately inside the installed iPhone app. After your account exists, turn off new sign-ups so nobody else can create one. The SQL for the tables is `supabase/migrations/001_init.sql` and has already been applied.
 
 If the phone is offline, the review is saved locally and sent the next time you are online and signed in. If two devices reviewed the same card, the review with the later timestamp wins, and that whole schedule is kept. Review dates from both devices still count toward the streak.
 

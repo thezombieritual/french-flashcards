@@ -245,9 +245,9 @@ function authBlock(model: SettingsModel): string {
       <button class="btn ghost" type="button" data-action="sign-up" ${model.busy ? 'disabled' : ''}>Create account</button>
     </div>
     <div class="btn-row">
-      <button class="btn ghost" type="button" data-action="magic-link" ${model.busy ? 'disabled' : ''}>Email me a link instead</button>
+      <button class="btn ghost" type="button" data-action="sync" ${model.busy ? 'disabled' : ''}>Sync now</button>
     </div>
-    <p class="quiet">On iPhone, sign in inside the home-screen app. A magic link opens Safari, which does not share its login with the installed app.</p>
+    <p class="quiet">Use the same email and password on each phone. Reviews sync when you open the app and after each grade.</p>
     <p class="auth-msg">${escapeHtml(model.message)}</p>
   </form>`;
 }

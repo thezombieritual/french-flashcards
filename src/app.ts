@@ -9,7 +9,6 @@ import { getStore, loadStore, normalizeSettings, reviewId, saveReview, saveSetti
 import {
   currentEmail,
   isSyncConfigured,
-  sendMagicLink,
   signInWithPassword,
   signOut,
   signUp,
@@ -339,20 +338,6 @@ async function onSignUp(): Promise<void> {
   }
 }
 
-async function onMagicLink(): Promise<void> {
-  const email = field('email');
-  if (!email) {
-    authMessage = 'Enter your email first.';
-    paint();
-    return;
-  }
-  authBusy = true;
-  paint();
-  authMessage = await sendMagicLink(email);
-  authBusy = false;
-  paint();
-}
-
 function onClick(event: Event): void {
   const target = event.target;
   if (!(target instanceof Element)) return;
@@ -407,7 +392,6 @@ function onClick(event: Event): void {
   }
   if (action === 'sign-in') void onSignIn();
   if (action === 'sign-up') void onSignUp();
-  if (action === 'magic-link') void onMagicLink();
   if (action === 'sign-out') {
     void signOut().then(async () => {
       userEmail = null;

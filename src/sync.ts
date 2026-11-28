@@ -10,10 +10,6 @@ export function isSyncConfigured(): boolean {
   return supabaseConfig.url.startsWith('https://') && supabaseConfig.anonKey.length > 20;
 }
 
-export function redirectTo(): string {
-  return `${location.origin}${import.meta.env.BASE_URL}`;
-}
-
 async function client(): Promise<SupabaseClient | null> {
   if (!isSyncConfigured()) return null;
   if (!clientPromise) {
@@ -52,17 +48,6 @@ export async function signUp(email: string, password: string): Promise<string> {
   if (error) return error.message;
   if (!data.session) return 'Check your email to confirm the account, then sign in.';
   return '';
-}
-
-export async function sendMagicLink(email: string): Promise<string> {
-  const supabase = await client();
-  if (!supabase) return 'Sync is not set up yet.';
-  const { error } = await supabase.auth.signInWithOtp({
-    email,
-    options: { emailRedirectTo: redirectTo() },
-  });
-  if (error) return error.message;
-  return 'Check your email for the sign-in link. On iPhone, open that link in Safari, not from the home-screen icon.';
 }
 
 export async function signOut(): Promise<void> {
