@@ -1,0 +1,390 @@
+{
+  "id": "travel",
+  "name": "Travel and transport",
+  "description": "Stations, tickets, and asking the way.",
+  "level": "A2",
+  "language": "fr",
+  "cards": [
+    {
+      "id": "travel-train",
+      "topic": "station",
+      "article": "le",
+      "french": "train",
+      "english": "train",
+      "example": "Je prends le train.",
+      "exampleEn": "I take the train.",
+      "icon": "twemoji/1f686.svg"
+    },
+    {
+      "id": "travel-bus",
+      "topic": "station",
+      "article": "le",
+      "french": "bus",
+      "english": "bus",
+      "example": "Le bus est en retard.",
+      "exampleEn": "The bus is late.",
+      "icon": "twemoji/1f68c.svg"
+    },
+    {
+      "id": "travel-metro",
+      "topic": "station",
+      "article": "le",
+      "french": "métro",
+      "english": "metro",
+      "example": "On prend le métro.",
+      "exampleEn": "We take the metro.",
+      "icon": "twemoji/1f687.svg"
+    },
+    {
+      "id": "travel-tram",
+      "topic": "station",
+      "article": "le",
+      "french": "tramway",
+      "english": "tram",
+      "example": "Le tramway s'arrête ici.",
+      "exampleEn": "The tram stops here.",
+      "icon": "twemoji/1f68b.svg"
+    },
+    {
+      "id": "travel-avion",
+      "topic": "station",
+      "article": "l'",
+      "french": "avion",
+      "english": "plane",
+      "example": "L'avion part à midi.",
+      "exampleEn": "The plane leaves at noon.",
+      "icon": "twemoji/2708.svg"
+    },
+    {
+      "id": "travel-taxi",
+      "topic": "station",
+      "article": "le",
+      "french": "taxi",
+      "english": "taxi",
+      "example": "On prend un taxi ?",
+      "exampleEn": "Shall we take a taxi?",
+      "icon": "twemoji/1f695.svg"
+    },
+    {
+      "id": "travel-velo",
+      "topic": "station",
+      "article": "le",
+      "french": "vélo",
+      "english": "bicycle",
+      "example": "Je vais au travail à vélo.",
+      "exampleEn": "I cycle to work.",
+      "icon": "twemoji/1f6b2.svg"
+    },
+    {
+      "id": "travel-voiture",
+      "topic": "station",
+      "article": "la",
+      "french": "voiture",
+      "english": "car",
+      "example": "La voiture est au garage.",
+      "exampleEn": "The car is in the garage.",
+      "icon": "twemoji/1f697.svg"
+    },
+    {
+      "id": "travel-moto",
+      "topic": "station",
+      "article": "la",
+      "french": "moto",
+      "english": "motorbike",
+      "example": "Il a une moto.",
+      "exampleEn": "He has a motorbike.",
+      "icon": "twemoji/1f3cd.svg"
+    },
+    {
+      "id": "travel-a-pied",
+      "topic": "way",
+      "article": null,
+      "french": "à pied",
+      "english": "on foot",
+      "example": "J'y vais à pied.",
+      "exampleEn": "I'm going on foot.",
+      "icon": "twemoji/1f6b6.svg"
+    },
+    {
+      "id": "travel-billet",
+      "topic": "station",
+      "article": "le",
+      "french": "billet",
+      "english": "ticket",
+      "example": "Un billet pour Lyon, s'il vous plaît.",
+      "exampleEn": "A ticket to Lyon, please.",
+      "icon": "twemoji/1f3ab.svg"
+    },
+    {
+      "id": "travel-quai",
+      "topic": "station",
+      "article": "le",
+      "french": "quai",
+      "english": "platform",
+      "example": "Le train est au quai deux.",
+      "exampleEn": "The train is at platform two.",
+      "icon": "custom/platform.svg"
+    },
+    {
+      "id": "travel-gare",
+      "topic": "station",
+      "article": "la",
+      "french": "gare",
+      "english": "train station",
+      "example": "La gare est près d'ici.",
+      "exampleEn": "The station is nearby.",
+      "icon": "twemoji/1f689.svg"
+    },
+    {
+      "id": "travel-aeroport",
+      "topic": "station",
+      "article": "l'",
+      "french": "aéroport",
+      "english": "airport",
+      "example": "L'aéroport est loin.",
+      "exampleEn": "The airport is far.",
+      "icon": "twemoji/1f6eb.svg"
+    },
+    {
+      "id": "travel-station",
+      "topic": "station",
+      "article": "la",
+      "french": "station",
+      "english": "station (metro)",
+      "example": "Quelle est la prochaine station ?",
+      "exampleEn": "What is the next station?",
+      "icon": "twemoji/1f687.svg"
+    },
+    {
+      "id": "travel-arret",
+      "topic": "station",
+      "article": "l'",
+      "french": "arrêt",
+      "english": "stop",
+      "example": "L'arrêt de bus est là.",
+      "exampleEn": "The bus stop is there.",
+      "icon": "twemoji/1f68f.svg"
+    },
+    {
+      "id": "travel-passeport",
+      "topic": "trip",
+      "article": "le",
+      "french": "passeport",
+      "english": "passport",
+      "example": "J'ai mon passeport.",
+      "exampleEn": "I have my passport.",
+      "icon": "twemoji/1f4c7.svg"
+    },
+    {
+      "id": "travel-valise",
+      "topic": "trip",
+      "article": "la",
+      "french": "valise",
+      "english": "suitcase",
+      "example": "La valise est lourde.",
+      "exampleEn": "The suitcase is heavy.",
+      "icon": "twemoji/1f9f3.svg"
+    },
+    {
+      "id": "travel-sac",
+      "topic": "trip",
+      "article": "le",
+      "french": "sac",
+      "english": "bag",
+      "example": "Mon sac est sous le siège.",
+      "exampleEn": "My bag is under the seat.",
+      "icon": "twemoji/1f392.svg"
+    },
+    {
+      "id": "travel-plan",
+      "topic": "way",
+      "article": "le",
+      "french": "plan",
+      "english": "map",
+      "example": "Tu as un plan de la ville ?",
+      "exampleEn": "Do you have a map of the city?",
+      "icon": "twemoji/1f5fa.svg"
+    },
+    {
+      "id": "travel-gauche",
+      "topic": "way",
+      "article": null,
+      "french": "à gauche",
+      "english": "on the left",
+      "example": "Tournez à gauche.",
+      "exampleEn": "Turn left.",
+      "icon": "twemoji/2b05.svg"
+    },
+    {
+      "id": "travel-droite",
+      "topic": "way",
+      "article": null,
+      "french": "à droite",
+      "english": "on the right",
+      "example": "C'est à droite.",
+      "exampleEn": "It's on the right.",
+      "icon": "twemoji/27a1.svg"
+    },
+    {
+      "id": "travel-tout-droit",
+      "topic": "way",
+      "article": null,
+      "french": "tout droit",
+      "english": "straight ahead",
+      "example": "Allez tout droit.",
+      "exampleEn": "Go straight ahead.",
+      "icon": "twemoji/2b06.svg"
+    },
+    {
+      "id": "travel-pres",
+      "topic": "way",
+      "article": null,
+      "french": "près",
+      "english": "near",
+      "example": "C'est près de la gare.",
+      "exampleEn": "It's near the station.",
+      "icon": "twemoji/1f4cd.svg"
+    },
+    {
+      "id": "travel-loin",
+      "topic": "way",
+      "article": null,
+      "french": "loin",
+      "english": "far",
+      "example": "C'est loin d'ici ?",
+      "exampleEn": "Is it far from here?",
+      "icon": "twemoji/1f30d.svg"
+    },
+    {
+      "id": "travel-hotel",
+      "topic": "trip",
+      "article": "l'",
+      "french": "hôtel",
+      "english": "hotel",
+      "example": "L'hôtel est au centre.",
+      "exampleEn": "The hotel is in the centre.",
+      "icon": "twemoji/1f3e8.svg"
+    },
+    {
+      "id": "travel-reservation",
+      "topic": "trip",
+      "article": "la",
+      "french": "réservation",
+      "english": "booking",
+      "example": "J'ai une réservation.",
+      "exampleEn": "I have a booking.",
+      "icon": "twemoji/1f4c5.svg"
+    },
+    {
+      "id": "travel-depart",
+      "topic": "trip",
+      "article": "le",
+      "french": "départ",
+      "english": "departure",
+      "example": "Le départ est à neuf heures.",
+      "exampleEn": "Departure is at nine.",
+      "icon": "twemoji/1f6eb.svg"
+    },
+    {
+      "id": "travel-arrivee",
+      "topic": "trip",
+      "article": "l'",
+      "french": "arrivée",
+      "english": "arrival",
+      "example": "L'arrivée est à midi.",
+      "exampleEn": "Arrival is at noon.",
+      "icon": "twemoji/1f6ec.svg"
+    },
+    {
+      "id": "travel-perdu",
+      "topic": "way",
+      "article": null,
+      "french": "Je suis perdu",
+      "english": "I'm lost",
+      "example": "Pardon, je suis perdu.",
+      "exampleEn": "Sorry, I'm lost.",
+      "icon": "twemoji/1f914.svg",
+      "note": "Said by a man. A woman says « je suis perdue »."
+    },
+    {
+      "id": "travel-aller-retour",
+      "topic": "station",
+      "article": null,
+      "french": "un aller-retour",
+      "english": "a return ticket",
+      "example": "Un aller-retour, s'il vous plaît.",
+      "exampleEn": "A return ticket, please.",
+      "icon": "twemoji/1f501.svg"
+    },
+    {
+      "id": "travel-cest-loin",
+      "topic": "way",
+      "article": null,
+      "french": "C'est loin ?",
+      "english": "Is it far?",
+      "example": "C'est loin, la gare ?",
+      "exampleEn": "Is the station far?",
+      "icon": "twemoji/2753.svg"
+    },
+    {
+      "id": "travel-ou-gare",
+      "topic": "way",
+      "article": null,
+      "french": "Où est la gare ?",
+      "english": "Where is the station?",
+      "example": "Excusez-moi, où est la gare ?",
+      "exampleEn": "Excuse me, where is the station?",
+      "icon": "twemoji/1f689.svg"
+    },
+    {
+      "id": "travel-retard",
+      "topic": "station",
+      "article": null,
+      "french": "Le train a du retard",
+      "english": "The train is delayed",
+      "example": "Le train a dix minutes de retard.",
+      "exampleEn": "The train is ten minutes late.",
+      "icon": "twemoji/23f0.svg"
+    },
+    {
+      "id": "travel-rue",
+      "topic": "way",
+      "article": "la",
+      "french": "rue",
+      "english": "street",
+      "example": "La rue est à droite.",
+      "exampleEn": "The street is on the right.",
+      "icon": "twemoji/1f6e3.svg"
+    },
+    {
+      "id": "travel-pont",
+      "topic": "way",
+      "article": "le",
+      "french": "pont",
+      "english": "bridge",
+      "example": "Le pont est devant vous.",
+      "exampleEn": "The bridge is in front of you.",
+      "icon": "twemoji/1f309.svg"
+    },
+    {
+      "id": "travel-parking",
+      "topic": "station",
+      "article": "le",
+      "french": "parking",
+      "english": "car park",
+      "example": "Le parking est complet.",
+      "exampleEn": "The car park is full.",
+      "icon": "twemoji/1f17f.svg"
+    },
+    {
+      "id": "travel-place",
+      "topic": "station",
+      "article": "la",
+      "french": "place",
+      "english": "seat / square",
+      "example": "Une place côté fenêtre.",
+      "exampleEn": "A window seat.",
+      "icon": "twemoji/1f4ba.svg"
+    }
+  ]
+}

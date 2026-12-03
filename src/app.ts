@@ -1,9 +1,9 @@
 import { dayKey } from './dates';
 import { allCards, loadCatalog } from './decks';
-import { buildSessionIds } from './queue';
+import { buildSessionIds, inStudyTrack } from './queue';
 import { renderHome, renderSettings, renderStudy, renderTricky, type StudyModel, type View } from './render';
 import { freshState, intervalLabel, schedule } from './scheduler';
-import { canSpeak, prepareVoices, speakFrench, stopSpeech } from './speech';
+import { canSpeak, prepareVoices, speakCard, stopSpeech } from './speech';
 import { summarize } from './stats';
 import { getStore, loadStore, normalizeSettings, reviewId, saveReview, saveSettings } from './storage';
 import {
@@ -14,8 +14,8 @@ import {
   signUp,
   syncNow,
 } from './sync';
-import { formatFrench } from './text';
-import type { Card, Grade } from './types';
+import { promptText } from './text';
+import type { Card, Grade, Settings } from './types';
 
 interface Session {
   queue: string[];
@@ -63,7 +63,7 @@ function upcoming(): { count: number; minutes: number } | null {
   let soonest = Infinity;
   for (const state of getStore().states.values()) {
     const card = cardById.get(state.cardId);
-    if (!card || disabled.has(card.deckId)) continue;
+    if (!card || !inStudyTrack(card, getStore().settings) || disabled.has(card.deckId)) continue;
     if (state.state !== 'learning' || state.due <= now) continue;
     const wait = state.due - now;
     if (wait > 20 * 60_000) continue;
@@ -134,8 +134,12 @@ function paint(): void {
 }
 
 function trickyRows() {
+  const settings = getStore().settings;
   return [...getStore().states.values()]
-    .filter((state) => state.lapses > 0 && cardById.has(state.cardId))
+    .filter((state) => {
+      const card = cardById.get(state.cardId);
+      return state.lapses > 0 && card && inStudyTrack(card, settings);
+    })
     .sort((a, b) => b.lapses - a.lapses || a.ease - b.ease)
     .map((state) => ({ card: cardById.get(state.cardId) as Card, lapses: state.lapses }));
 }
@@ -248,7 +252,7 @@ function flip(): void {
   root?.querySelector('.face.back')?.setAttribute('tabindex', session.flipped ? '0' : '-1');
   if (session.flipped && getStore().settings.autoplay) {
     const card = cardById.get(session.currentId);
-    if (card) speakFrench(formatFrench(card));
+    if (card) speakCard(card, 'word');
   }
 }
 
@@ -260,10 +264,12 @@ function speakCurrent(which: string): void {
     authMessage = 'This browser has no speech voices.';
     return;
   }
-  speakFrench(which === 'example' ? card.example : formatFrench(card));
+  speakCard(card, which === 'example' ? 'example' : 'word');
 }
 
-async function updateSettings(patch: Partial<{ newPerDay: number; autoplay: boolean; disabledDeckIds: string[] }>): Promise<void> {
+async function updateSettings(
+  patch: Partial<{ newPerDay: number; chineseNewPerDay: number; study: Settings['study']; autoplay: boolean; disabledDeckIds: string[] }>,
+): Promise<void> {
   const next = normalizeSettings({
     ...getStore().settings,
     ...patch,
@@ -280,7 +286,7 @@ function exportTricky(): void {
     exportedAt: new Date().toISOString(),
     cards: trickyRows().map((row) => ({
       id: row.card.id,
-      french: formatFrench(row.card),
+      french: promptText(row.card),
       english: row.card.english,
       topic: row.card.topic,
       deckId: row.card.deckId,
@@ -341,6 +347,7 @@ async function onSignUp(): Promise<void> {
 function onClick(event: Event): void {
   const target = event.target;
   if (!(target instanceof Element)) return;
+  if (target.closest('a')) return;
   const actionEl = target.closest<HTMLElement>('[data-action]');
   if (!actionEl) return;
   const action = actionEl.dataset.action;
@@ -371,6 +378,16 @@ function onClick(event: Event): void {
   if (action === 'new-dec' || action === 'new-inc') {
     const current = getStore().settings.newPerDay;
     void updateSettings({ newPerDay: action === 'new-dec' ? current - 1 : current + 1 });
+    return;
+  }
+  if (action === 'zh-dec' || action === 'zh-inc') {
+    const current = getStore().settings.chineseNewPerDay;
+    void updateSettings({ chineseNewPerDay: action === 'zh-dec' ? current - 1 : current + 1 });
+    return;
+  }
+  if (action === 'track') {
+    const track = actionEl.dataset.track;
+    if (track === 'fr' || track === 'zh' || track === 'both') void updateSettings({ study: track });
     return;
   }
   if (action === 'toggle-autoplay') {

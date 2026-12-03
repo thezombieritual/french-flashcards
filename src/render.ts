@@ -1,5 +1,5 @@
 import type { Card, Deck, Grade, PlannedDeck, Settings } from './types';
-import { escapeHtml, formatFrench, greeting, iconUrl, topicLabel } from './text';
+import { escapeHtml, greeting, iconUrl, promptText, topicLabel } from './text';
 import type { Summary } from './stats';
 
 export type View = 'home' | 'study' | 'tricky' | 'settings';
@@ -49,17 +49,26 @@ export function renderHome(
   syncLabel: string,
   now: Date,
 ): string {
-  const studyLabel = summary.due + summary.newLeft > 0 ? 'Study' : "You're caught up";
+  const waiting =
+    settings.study === 'both'
+      ? summary.due + summary.frenchNewLeft + summary.chineseNewLeft
+      : summary.due + summary.newLeft;
+  const studyLabel = waiting > 0 ? 'Study' : "You're caught up";
   const detail =
-    summary.due + summary.newLeft === 0
+    waiting === 0
       ? 'Nothing is waiting. New cards come back tomorrow.'
-      : `${summary.due} due · ${summary.newLeft} new left today`;
+      : settings.study === 'both'
+        ? `${summary.due} due · ${summary.frenchNewLeft} new French · ${summary.chineseNewLeft} new Chinese`
+        : settings.study === 'zh'
+          ? `${summary.due} due · ${summary.chineseNewLeft} new left today`
+          : `${summary.due} due · ${summary.frenchNewLeft} new left today`;
   const remembered =
     summary.accuracy === null ? 'No reviews yet' : `${Math.round(summary.accuracy * 100)}% remembered`;
-  const deckRows = decks
-    .map((deck) => {
-      const on = !settings.disabledDeckIds.includes(deck.id);
-      return `<article class="deck">
+  const trackButton = (id: 'fr' | 'zh' | 'both', label: string) =>
+    `<button type="button" data-action="track" data-track="${id}" aria-pressed="${settings.study === id}">${label}</button>`;
+  const deckCard = (deck: Deck) => {
+    const on = !settings.disabledDeckIds.includes(deck.id);
+    return `<article class="deck">
         <div>
           <p class="level">${escapeHtml(deck.level)} · ${deck.cards.length} cards</p>
           <h2>${escapeHtml(deck.name)}</h2>
@@ -67,8 +76,11 @@ export function renderHome(
         </div>
         <button class="switch" type="button" role="switch" aria-checked="${on}" aria-label="Include ${escapeHtml(deck.name)} in study" data-action="toggle-deck" data-deck="${escapeHtml(deck.id)}"></button>
       </article>`;
-    })
-    .join('');
+  };
+  const frenchDecks = decks.filter((deck) => deck.language !== 'zh');
+  const chineseDecks = decks.filter((deck) => deck.language === 'zh');
+  const deckRows = frenchDecks.map(deckCard).join('');
+  const chineseRows = chineseDecks.map(deckCard).join('');
   const later = planned
     .map(
       (deck) =>
@@ -78,10 +90,15 @@ export function renderHome(
   return `<main class="screen">
     <p class="eyebrow">Chaque jour</p>
     <h1>${greeting(now)}, Paul</h1>
-    <p class="lede">French for home, and the road to B2.</p>
+    <p class="lede">French for home, and the road to B2. Chinese on its own track.</p>
+    <div class="tracks" role="group" aria-label="Language">
+      ${trackButton('fr', 'Français')}
+      ${trackButton('zh', '中文')}
+      ${trackButton('both', 'Both')}
+    </div>
     <section class="stats" aria-label="Today">
       <div class="stat"><b>${summary.due}</b><span>Due today</span></div>
-      <div class="stat"><b>${summary.newLeft}</b><span>New left</span></div>
+      <div class="stat"><b>${summary.newLeft}</b><span>${settings.study === 'zh' ? 'New Chinese' : 'New left'}</span></div>
       <div class="stat"><b>${summary.streak}</b><span>Day streak</span></div>
     </section>
     <a class="study-btn" href="#/study">${studyLabel}</a>
@@ -89,8 +106,10 @@ export function renderHome(
     <p class="quiet">${summary.learned} cards learned · ${remembered} · ${summary.reviewsToday} today</p>
     <a class="link-row" href="#/tricky">Tricky cards <span>${summary.tricky}</span></a>
     <p class="quiet">${escapeHtml(syncLabel)}</p>
-    <h2 class="section-title">Decks</h2>
+    <h2 class="section-title">French</h2>
     ${deckRows}
+    <h2 class="section-title">Chinese</h2>
+    ${chineseRows}
     <h2 class="section-title">Later</h2>
     ${later}
   </main>${tabbar('home')}`;
@@ -121,8 +140,27 @@ export function renderStudy(model: StudyModel): string {
     </section>`;
   }
   const card = model.card;
-  const french = formatFrench(card);
-  const picture = `<div class="pic"><img src="${escapeHtml(iconUrl(card.icon))}" alt="" data-fallback="${escapeHtml(french.slice(0, 1))}"></div>`;
+  const french = promptText(card);
+  const picture =
+    card.language === 'zh'
+      ? `<p class="hanzi" lang="zh-Hans" translate="no">${escapeHtml(card.french)}</p>${card.traditional ? `<p class="trad" lang="zh-Hant" translate="no">${escapeHtml(card.traditional)}</p>` : ''}`
+      : `<div class="pic"><img src="${escapeHtml(iconUrl(card.icon))}" alt="" data-fallback="${escapeHtml(french.slice(0, 1))}"></div><p class="french" lang="fr" translate="no">${escapeHtml(french)}</p>`;
+  const back =
+    card.language === 'zh'
+      ? `<p class="gloss-label">Pinyin</p>
+            <p class="english">${escapeHtml(card.pinyin ?? '')}</p>
+            <p class="gloss-label">English</p>
+            <p class="example">${escapeHtml(card.english)}</p>
+            <p class="meta-line">${card.strokes ?? ''} strokes · radical ${escapeHtml(card.radical ?? '')}</p>
+            <p class="example" lang="zh-Hans" translate="no">${escapeHtml(card.example)}</p>
+            <p class="example-en">${escapeHtml(card.exampleEn)}</p>
+            <p class="example-en">${escapeHtml(card.hook ?? '')}</p>
+            <a class="stroke-link" href="${escapeHtml(card.strokeOrderUrl ?? '')}" target="_blank" rel="noopener noreferrer">Stroke order</a>`
+      : `<p class="gloss-label">English</p>
+            <p class="english">${escapeHtml(card.english)}</p>
+            <p class="example" lang="fr" translate="no">${escapeHtml(card.example)}</p>
+            <p class="example-en">${escapeHtml(card.exampleEn)}</p>
+            ${card.note ? `<p class="missed">${escapeHtml(card.note)}</p>` : ''}`;
   return `<section class="study">
     <header class="study-top">
       <button class="close" type="button" data-action="close" aria-label="Close">×</button>
@@ -136,15 +174,10 @@ export function renderStudy(model: StudyModel): string {
         <div class="flip-inner">
           <div class="face front" data-action="flip" role="button" tabindex="0" aria-label="Card front. ${escapeHtml(french)}. Activate to flip.">
             ${picture}
-            <p class="french" lang="fr" translate="no">${escapeHtml(french)}</p>
             <p class="tap-hint">Tap to flip</p>
           </div>
           <div class="face back" data-action="flip" role="button" tabindex="-1" aria-hidden="true" aria-label="Card back. Activate to flip.">
-            <p class="gloss-label">English</p>
-            <p class="english">${escapeHtml(card.english)}</p>
-            <p class="example" lang="fr" translate="no">${escapeHtml(card.example)}</p>
-            <p class="example-en">${escapeHtml(card.exampleEn)}</p>
-            ${card.note ? `<p class="missed">${escapeHtml(card.note)}</p>` : ''}
+            ${back}
             ${model.lapses > 0 ? `<p class="missed">Missed ${model.lapses} time${model.lapses === 1 ? '' : 's'}</p>` : ''}
           </div>
         </div>
@@ -174,10 +207,10 @@ export function renderTricky(rows: TrickyRow[]): string {
     ? rows
         .map(
           (row) => `<article class="tricky-row">
-            <img src="${escapeHtml(iconUrl(row.card.icon))}" alt="">
+            ${row.card.language === 'zh' ? `<span class="hanzi hanzi-sm" lang="zh-Hans">${escapeHtml(row.card.french)}</span>` : `<img src="${escapeHtml(iconUrl(row.card.icon))}" alt="">`}
             <div>
-              <strong lang="fr" translate="no">${escapeHtml(formatFrench(row.card))}</strong>
-              <p>${escapeHtml(row.card.english)}</p>
+              <strong lang="${row.card.language === 'zh' ? 'zh-Hans' : 'fr'}" translate="no">${escapeHtml(promptText(row.card))}</strong>
+              <p>${escapeHtml(row.card.language === 'zh' ? `${row.card.pinyin ?? ''} · ${row.card.english}` : row.card.english)}</p>
             </div>
             <span class="lapses">${row.lapses}</span>
           </article>`,
@@ -202,8 +235,8 @@ export function renderSettings(model: SettingsModel): string {
     <h1>Settings</h1>
     <div class="setting">
       <div>
-        <strong>New cards a day</strong>
-        <p>Reviews that are due are always included. Applies when you next start Study.</p>
+        <strong>New French cards a day</strong>
+        <p>Reviews that are due are always included. Chinese has its own limit. Applies when you next start Study.</p>
       </div>
       <div class="stepper">
         <button type="button" data-action="new-dec" aria-label="Fewer new cards">−</button>
@@ -213,8 +246,19 @@ export function renderSettings(model: SettingsModel): string {
     </div>
     <div class="setting">
       <div>
+        <strong>New Chinese cards a day</strong>
+        <p>Only when 中文 or Both is selected. It does not use the French allowance.</p>
+      </div>
+      <div class="stepper">
+        <button type="button" data-action="zh-dec" aria-label="Fewer new Chinese cards">−</button>
+        <strong>${model.settings.chineseNewPerDay}</strong>
+        <button type="button" data-action="zh-inc" aria-label="More new Chinese cards">+</button>
+      </div>
+    </div>
+    <div class="setting">
+      <div>
         <strong>Speak on flip</strong>
-        <p>Play the French when the answer turns over. A French voice is used when the phone has one.</p>
+        <p>French cards use a French voice. Chinese cards use a Mandarin voice.</p>
       </div>
       <button class="switch" type="button" role="switch" aria-checked="${model.settings.autoplay}" aria-label="Speak French when you flip a card" data-action="toggle-autoplay"></button>
     </div>

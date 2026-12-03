@@ -77,7 +77,7 @@ Decks are JSON files in `decks/`. `decks/index.json` lists the files to ship, in
 | `cards[].id` | yes | Unique across every deck. |
 | `topic` | yes | Short group name, shown on the card. |
 | `french` | yes | The word or phrase, without the article. |
-| `article` | yes | `le`, `la`, `l'`, `les`, or `null` for a phrase, verb, number, or greeting. |
+| `article` | yes | `le`, `la`, `l'`, `les`, `un`, `une`, or `null` for a phrase, verb, number, or greeting. |
 | `english` | yes | The meaning. |
 | `example`, `exampleEn` | yes | One short sentence and its English. |
 | `icon` | yes | Path under `public/icons/`, for example `twemoji/1f686.svg` or `custom/table.svg`. |
@@ -92,7 +92,11 @@ To add a deck:
 
 Nouns that start with a vowel or a mute *h* use `l'`, not `le` or `la`. The tests check that, and that every icon file exists.
 
-The starter deck is `family-life`: greetings and politeness, people, family, the house, food and meals, numbers, days, time, basic verbs, and a few phrases you actually say at home. Later decks, already named on the home screen and in `decks/index.json`, are travel, health, work, French civic life, and a B2 core.
+Decks ship in this order: Family life, then Food and meals, Home and household, Time, and Travel and transport. New French cards wait behind the earlier decks and still share the 10-a-day French allowance. Chinese is a separate track, with its own 5 new cards a day, so it never uses a French slot. On the home screen, choose Français, 中文, or Both. The streak counts a day if you review either language. Card progress for both languages uses the same Supabase tables, keyed by card id. No extra SQL is required.
+
+Chinese cards show the simplified character on the front, and the traditional form when it differs. The back has pinyin with tone marks, the English meaning, the stroke count, the radical, a memory hook, and a stroke-order link. Audio is Mandarin (`zh-CN`).
+
+Later decks still named on the home screen are health, work, French civic life, and a B2 core.
 
 ## Scheduling
 

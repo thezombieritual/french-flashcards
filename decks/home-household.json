@@ -1,0 +1,390 @@
+{
+  "id": "home-household",
+  "name": "Home and household",
+  "description": "Rooms, chores, and the things around the house.",
+  "level": "A1–A2",
+  "language": "fr",
+  "cards": [
+    {
+      "id": "house-mur",
+      "topic": "rooms",
+      "article": "le",
+      "french": "mur",
+      "english": "wall",
+      "example": "Le mur est blanc.",
+      "exampleEn": "The wall is white.",
+      "icon": "twemoji/1f9f1.svg"
+    },
+    {
+      "id": "house-sol",
+      "topic": "rooms",
+      "article": "le",
+      "french": "sol",
+      "english": "floor",
+      "example": "Le sol est propre.",
+      "exampleEn": "The floor is clean.",
+      "icon": "custom/floor.svg"
+    },
+    {
+      "id": "house-plafond",
+      "topic": "rooms",
+      "article": "le",
+      "french": "plafond",
+      "english": "ceiling",
+      "example": "La lampe est au plafond.",
+      "exampleEn": "The lamp is on the ceiling.",
+      "icon": "custom/ceiling.svg"
+    },
+    {
+      "id": "house-couloir",
+      "topic": "rooms",
+      "article": "le",
+      "french": "couloir",
+      "english": "hallway",
+      "example": "Le couloir est long.",
+      "exampleEn": "The hallway is long.",
+      "icon": "custom/hall.svg"
+    },
+    {
+      "id": "house-garage",
+      "topic": "rooms",
+      "article": "le",
+      "french": "garage",
+      "english": "garage",
+      "example": "La voiture est au garage.",
+      "exampleEn": "The car is in the garage.",
+      "icon": "twemoji/1f697.svg"
+    },
+    {
+      "id": "house-tapis",
+      "topic": "things",
+      "article": "le",
+      "french": "tapis",
+      "english": "rug",
+      "example": "Le tapis est dans le salon.",
+      "exampleEn": "The rug is in the living room.",
+      "icon": "custom/rug.svg"
+    },
+    {
+      "id": "house-rideau",
+      "topic": "things",
+      "article": "le",
+      "french": "rideau",
+      "english": "curtain",
+      "example": "Ferme le rideau.",
+      "exampleEn": "Close the curtain.",
+      "icon": "custom/curtain.svg"
+    },
+    {
+      "id": "house-oreiller",
+      "topic": "things",
+      "article": "l'",
+      "french": "oreiller",
+      "english": "pillow",
+      "example": "L'oreiller est sur le lit.",
+      "exampleEn": "The pillow is on the bed.",
+      "icon": "custom/pillow.svg"
+    },
+    {
+      "id": "house-couverture",
+      "topic": "things",
+      "article": "la",
+      "french": "couverture",
+      "english": "blanket",
+      "example": "J'ai froid, passe la couverture.",
+      "exampleEn": "I'm cold, pass the blanket.",
+      "icon": "custom/blanket.svg"
+    },
+    {
+      "id": "house-armoire",
+      "topic": "things",
+      "article": "l'",
+      "french": "armoire",
+      "english": "wardrobe",
+      "example": "Les vêtements sont dans l'armoire.",
+      "exampleEn": "The clothes are in the wardrobe.",
+      "icon": "twemoji/1f5c4.svg"
+    },
+    {
+      "id": "house-tiroir",
+      "topic": "things",
+      "article": "le",
+      "french": "tiroir",
+      "english": "drawer",
+      "example": "La clé est dans le tiroir.",
+      "exampleEn": "The key is in the drawer.",
+      "icon": "custom/drawer.svg"
+    },
+    {
+      "id": "house-etagere",
+      "topic": "things",
+      "article": "l'",
+      "french": "étagère",
+      "english": "shelf",
+      "example": "Les livres sont sur l'étagère.",
+      "exampleEn": "The books are on the shelf.",
+      "icon": "twemoji/1f4da.svg"
+    },
+    {
+      "id": "house-miroir",
+      "topic": "things",
+      "article": "le",
+      "french": "miroir",
+      "english": "mirror",
+      "example": "Le miroir est dans la salle de bain.",
+      "exampleEn": "The mirror is in the bathroom.",
+      "icon": "twemoji/1fa9e.svg"
+    },
+    {
+      "id": "house-lavabo",
+      "topic": "cleaning",
+      "article": "le",
+      "french": "lavabo",
+      "english": "washbasin",
+      "example": "Le savon est près du lavabo.",
+      "exampleEn": "The soap is by the washbasin.",
+      "icon": "custom/sink.svg"
+    },
+    {
+      "id": "house-baignoire",
+      "topic": "cleaning",
+      "article": "la",
+      "french": "baignoire",
+      "english": "bathtub",
+      "example": "Le bébé est dans la baignoire.",
+      "exampleEn": "The baby is in the bathtub.",
+      "icon": "twemoji/1f6c0.svg"
+    },
+    {
+      "id": "house-savon",
+      "topic": "cleaning",
+      "article": "le",
+      "french": "savon",
+      "english": "soap",
+      "example": "Passe le savon, s'il te plaît.",
+      "exampleEn": "Pass the soap, please.",
+      "icon": "twemoji/1f9fc.svg"
+    },
+    {
+      "id": "house-serviette",
+      "topic": "cleaning",
+      "article": "la",
+      "french": "serviette",
+      "english": "towel",
+      "example": "La serviette est propre.",
+      "exampleEn": "The towel is clean.",
+      "icon": "custom/towel.svg"
+    },
+    {
+      "id": "house-shampooing",
+      "topic": "cleaning",
+      "article": "le",
+      "french": "shampooing",
+      "english": "shampoo",
+      "example": "Le shampooing est dans la douche.",
+      "exampleEn": "The shampoo is in the shower.",
+      "icon": "twemoji/1f9f4.svg"
+    },
+    {
+      "id": "house-poubelle",
+      "topic": "cleaning",
+      "article": "la",
+      "french": "poubelle",
+      "english": "rubbish bin",
+      "example": "La poubelle est pleine.",
+      "exampleEn": "The bin is full.",
+      "icon": "twemoji/1f5d1.svg"
+    },
+    {
+      "id": "house-balai",
+      "topic": "cleaning",
+      "article": "le",
+      "french": "balai",
+      "english": "broom",
+      "example": "Où est le balai ?",
+      "exampleEn": "Where is the broom?",
+      "icon": "twemoji/1f9f9.svg"
+    },
+    {
+      "id": "house-aspirateur",
+      "topic": "cleaning",
+      "article": "l'",
+      "french": "aspirateur",
+      "english": "vacuum cleaner",
+      "example": "J'utilise l'aspirateur.",
+      "exampleEn": "I use the vacuum cleaner.",
+      "icon": "custom/vacuum.svg"
+    },
+    {
+      "id": "house-linge",
+      "topic": "cleaning",
+      "article": "le",
+      "french": "linge",
+      "english": "laundry",
+      "example": "Je fais le linge.",
+      "exampleEn": "I'm doing the laundry.",
+      "icon": "twemoji/1f455.svg"
+    },
+    {
+      "id": "house-machine",
+      "topic": "cleaning",
+      "article": "la",
+      "french": "machine à laver",
+      "english": "washing machine",
+      "example": "La machine à laver est en marche.",
+      "exampleEn": "The washing machine is running.",
+      "icon": "custom/washer.svg"
+    },
+    {
+      "id": "house-chauffage",
+      "topic": "things",
+      "article": "le",
+      "french": "chauffage",
+      "english": "heating",
+      "example": "Le chauffage est allumé.",
+      "exampleEn": "The heating is on.",
+      "icon": "twemoji/1f525.svg"
+    },
+    {
+      "id": "house-interrupteur",
+      "topic": "things",
+      "article": "l'",
+      "french": "interrupteur",
+      "english": "light switch",
+      "example": "L'interrupteur est à droite.",
+      "exampleEn": "The light switch is on the right.",
+      "icon": "custom/switch.svg"
+    },
+    {
+      "id": "house-prise",
+      "topic": "things",
+      "article": "la",
+      "french": "prise",
+      "english": "socket",
+      "example": "La prise est derrière le lit.",
+      "exampleEn": "The socket is behind the bed.",
+      "icon": "twemoji/1f50c.svg"
+    },
+    {
+      "id": "house-bureau",
+      "topic": "things",
+      "article": "le",
+      "french": "bureau",
+      "english": "desk",
+      "example": "Je travaille au bureau.",
+      "exampleEn": "I work at the desk.",
+      "icon": "twemoji/1f5a5.svg"
+    },
+    {
+      "id": "house-ordinateur",
+      "topic": "things",
+      "article": "l'",
+      "french": "ordinateur",
+      "english": "computer",
+      "example": "L'ordinateur est sur le bureau.",
+      "exampleEn": "The computer is on the desk.",
+      "icon": "twemoji/1f4bb.svg"
+    },
+    {
+      "id": "house-telephone",
+      "topic": "things",
+      "article": "le",
+      "french": "téléphone",
+      "english": "phone",
+      "example": "Mon téléphone est ici.",
+      "exampleEn": "My phone is here.",
+      "icon": "twemoji/1f4f1.svg"
+    },
+    {
+      "id": "house-telecommande",
+      "topic": "things",
+      "article": "la",
+      "french": "télécommande",
+      "english": "remote control",
+      "example": "Où est la télécommande ?",
+      "exampleEn": "Where is the remote control?",
+      "icon": "custom/remote.svg"
+    },
+    {
+      "id": "house-voisin",
+      "topic": "rooms",
+      "article": "le",
+      "french": "voisin",
+      "english": "neighbour (man)",
+      "example": "Le voisin est gentil.",
+      "exampleEn": "The neighbour is kind.",
+      "icon": "twemoji/1f465.svg",
+      "note": "A woman neighbour is « la voisine »."
+    },
+    {
+      "id": "house-loyer",
+      "topic": "rooms",
+      "article": "le",
+      "french": "loyer",
+      "english": "rent",
+      "example": "Le loyer est cher.",
+      "exampleEn": "The rent is expensive.",
+      "icon": "twemoji/1f4b6.svg"
+    },
+    {
+      "id": "house-menage",
+      "topic": "cleaning",
+      "article": null,
+      "french": "On fait le ménage",
+      "english": "We're doing the housework",
+      "example": "On fait le ménage le samedi.",
+      "exampleEn": "We do the housework on Saturday.",
+      "icon": "twemoji/1f9f9.svg"
+    },
+    {
+      "id": "house-froid",
+      "topic": "weather",
+      "article": null,
+      "french": "Il fait froid",
+      "english": "It's cold",
+      "example": "Il fait froid aujourd'hui.",
+      "exampleEn": "It's cold today.",
+      "icon": "twemoji/1f976.svg"
+    },
+    {
+      "id": "house-chaud",
+      "topic": "weather",
+      "article": null,
+      "french": "Il fait chaud",
+      "english": "It's hot",
+      "example": "Il fait chaud dans la cuisine.",
+      "exampleEn": "It's hot in the kitchen.",
+      "icon": "twemoji/1f975.svg"
+    },
+    {
+      "id": "house-lumiere",
+      "topic": "things",
+      "article": null,
+      "french": "J'éteins la lumière",
+      "english": "I turn off the light",
+      "example": "J'éteins la lumière.",
+      "exampleEn": "I turn off the light.",
+      "icon": "twemoji/1f4a1.svg"
+    },
+    {
+      "id": "house-ferme-porte",
+      "topic": "rooms",
+      "article": null,
+      "french": "Ferme la porte",
+      "english": "Close the door",
+      "example": "Ferme la porte, s'il te plaît.",
+      "exampleEn": "Close the door, please.",
+      "icon": "twemoji/1f6aa.svg"
+    },
+    {
+      "id": "house-cles-perdues",
+      "topic": "things",
+      "article": null,
+      "french": "J'ai perdu mes clés",
+      "english": "I've lost my keys",
+      "example": "J'ai perdu mes clés.",
+      "exampleEn": "I've lost my keys.",
+      "icon": "twemoji/1f511.svg"
+    }
+  ]
+}

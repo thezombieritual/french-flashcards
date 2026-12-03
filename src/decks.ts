@@ -1,21 +1,26 @@
 import indexFile from '../decks/index.json';
-import type { Article, Card, Deck, PlannedDeck } from './types';
+import type { Article, Card, Deck, Language, PlannedDeck } from './types';
 
-const ARTICLES: readonly Article[] = ['le', 'la', "l'", 'les'];
+const ARTICLES: readonly Article[] = ['le', 'la', "l'", 'les', 'un', 'une'];
 
 interface DeckFile {
   id?: unknown;
   name?: unknown;
   description?: unknown;
   level?: unknown;
+  language?: unknown;
   cards?: unknown;
+}
+
+function asLanguage(value: unknown, fallback: Language): Language {
+  return value === 'zh' || value === 'fr' ? value : fallback;
 }
 
 function isArticle(value: unknown): value is Article | null {
   return value === null || (typeof value === 'string' && (ARTICLES as readonly string[]).includes(value));
 }
 
-function parseCard(raw: unknown, deckId: string, index: number): Card {
+function parseCard(raw: unknown, deckId: string, index: number, deckLanguage: Language): Card {
   if (!raw || typeof raw !== 'object') throw new Error(`Card ${index} in ${deckId} is not an object`);
   const card = raw as Record<string, unknown>;
   const id = card.id;
@@ -24,6 +29,7 @@ function parseCard(raw: unknown, deckId: string, index: number): Card {
   const example = card.example;
   const exampleEn = card.exampleEn;
   const topic = card.topic;
+  const language = asLanguage(card.language, deckLanguage);
   const icon = card.icon;
   if (typeof id !== 'string' || !id) throw new Error(`Card ${index} in ${deckId} needs an id`);
   if (typeof french !== 'string' || !french) throw new Error(`${id} needs french`);
@@ -31,20 +37,45 @@ function parseCard(raw: unknown, deckId: string, index: number): Card {
   if (typeof example !== 'string' || !example) throw new Error(`${id} needs example`);
   if (typeof exampleEn !== 'string' || !exampleEn) throw new Error(`${id} needs exampleEn`);
   if (typeof topic !== 'string' || !topic) throw new Error(`${id} needs topic`);
-  if (typeof icon !== 'string' || !icon) throw new Error(`${id} needs icon`);
+  if (language === 'fr' && (typeof icon !== 'string' || !icon)) throw new Error(`${id} needs icon`);
   if (!isArticle(card.article)) throw new Error(`${id} has an unknown article`);
   const note = card.note;
+  const extra = language === 'zh' ? chineseFields(card, typeof id === 'string' ? id : String(index)) : {};
   return {
     id,
     deckId,
+    language,
     topic,
     french,
     article: card.article,
     english,
     example,
     exampleEn,
-    icon,
+    icon: typeof icon === 'string' ? icon : '',
     ...(typeof note === 'string' && note ? { note } : {}),
+    ...extra,
+  };
+}
+
+function chineseFields(card: Record<string, unknown>, id: string): Pick<Card, 'pinyin' | 'strokes' | 'radical' | 'hook' | 'strokeOrderUrl' | 'traditional'> {
+  const pinyin = card.pinyin;
+  const radical = card.radical;
+  const hook = card.hook;
+  const strokeOrderUrl = card.strokeOrderUrl;
+  const strokes = card.strokes;
+  if (typeof pinyin !== 'string' || !pinyin) throw new Error(`${id} needs pinyin`);
+  if (typeof radical !== 'string' || !radical) throw new Error(`${id} needs radical`);
+  if (typeof hook !== 'string' || !hook) throw new Error(`${id} needs hook`);
+  if (typeof strokeOrderUrl !== 'string' || !strokeOrderUrl.startsWith('https://')) throw new Error(`${id} needs a stroke-order link`);
+  if (typeof strokes !== 'number' || strokes < 1) throw new Error(`${id} needs a stroke count`);
+  const traditional = card.traditional;
+  return {
+    pinyin,
+    radical,
+    hook,
+    strokeOrderUrl,
+    strokes,
+    ...(typeof traditional === 'string' && traditional && traditional !== card.french ? { traditional } : {}),
   };
 }
 
@@ -56,12 +87,14 @@ export function parseDeck(data: unknown, file: string): Deck {
   if (typeof deck.description !== 'string') throw new Error(`${file} needs a description`);
   if (typeof deck.level !== 'string' || !deck.level) throw new Error(`${file} needs a level`);
   if (!Array.isArray(deck.cards)) throw new Error(`${file} needs a cards array`);
+  const language = asLanguage(deck.language, 'fr');
   return {
     id: deck.id,
     name: deck.name,
     description: deck.description,
     level: deck.level,
-    cards: deck.cards.map((card, index) => parseCard(card, deck.id as string, index)),
+    language,
+    cards: deck.cards.map((card, index) => parseCard(card, deck.id as string, index, language)),
   };
 }
 

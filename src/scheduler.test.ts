@@ -119,6 +119,42 @@ describe('queue', () => {
     expect(buildSessionIds(deck, states, settings, now, today)).toEqual(['b', 'a']);
   });
 
+  it('keeps Chinese new cards out of the French daily allowance', () => {
+    const settings = defaultSettings();
+    settings.newPerDay = 1;
+    settings.chineseNewPerDay = 1;
+    settings.study = 'both';
+    const ids = buildSessionIds(
+      [
+        { id: 'fr1', deckId: 'family', language: 'fr' },
+        { id: 'fr2', deckId: 'food', language: 'fr' },
+        { id: 'zh1', deckId: 'chinese', language: 'zh' },
+        { id: 'zh2', deckId: 'chinese', language: 'zh' },
+      ],
+      new Map(),
+      settings,
+      now,
+      today,
+    );
+    expect(ids).toEqual(['fr1', 'zh1']);
+  });
+
+  it('does not show Chinese cards while the French track is selected', () => {
+    const settings = defaultSettings();
+    settings.study = 'fr';
+    const ids = buildSessionIds(
+      [
+        { id: 'fr1', deckId: 'family', language: 'fr' },
+        { id: 'zh1', deckId: 'chinese', language: 'zh' },
+      ],
+      new Map(),
+      settings,
+      now,
+      today,
+    );
+    expect(ids).toEqual(['fr1']);
+  });
+
   it('counts cards introduced today against the new-card limit', () => {
     const seen = freshState('a');
     seen.introducedOn = today;

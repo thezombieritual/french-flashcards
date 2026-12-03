@@ -1,14 +1,13 @@
 {
   "files": [
-    "family-life.json"
+    "family-life.json",
+    "food-meals.json",
+    "home-household.json",
+    "time-calendar.json",
+    "travel.json",
+    "chinese-starter.json"
   ],
   "planned": [
-    {
-      "id": "travel",
-      "name": "Travel",
-      "level": "A2",
-      "blurb": "Stations, tickets, and asking the way."
-    },
     {
       "id": "health",
       "name": "Health",

@@ -6,6 +6,8 @@ const FALLBACK_KEY = 'ff.snapshot';
 
 export const defaultSettings = (): Settings => ({
   newPerDay: 10,
+  chineseNewPerDay: 5,
+  study: 'fr',
   autoplay: false,
   disabledDeckIds: [],
   updatedAt: 0,
@@ -106,8 +108,14 @@ async function readSnapshot(db: IDBDatabase | null): Promise<Snapshot> {
 export function normalizeSettings(input: Partial<Settings> | null | undefined): Settings {
   const base = defaultSettings();
   const newPerDay = Number(input?.newPerDay);
+  const chineseNewPerDay = Number(input?.chineseNewPerDay);
+  const study = input?.study === 'zh' || input?.study === 'both' || input?.study === 'fr' ? input.study : base.study;
   return {
     newPerDay: Number.isFinite(newPerDay) ? Math.min(40, Math.max(0, Math.round(newPerDay))) : base.newPerDay,
+    chineseNewPerDay: Number.isFinite(chineseNewPerDay)
+      ? Math.min(20, Math.max(0, Math.round(chineseNewPerDay)))
+      : base.chineseNewPerDay,
+    study,
     autoplay: Boolean(input?.autoplay),
     disabledDeckIds: Array.isArray(input?.disabledDeckIds)
       ? input.disabledDeckIds.filter((id): id is string => typeof id === 'string')

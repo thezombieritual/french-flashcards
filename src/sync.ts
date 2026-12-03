@@ -191,7 +191,16 @@ export async function syncNow(): Promise<SyncResult> {
 
     let settings = store.settings;
     const remoteSettings = remoteSettingsRows[0] ? fromRemoteSettings(remoteSettingsRows[0]) : null;
-    if (remoteSettings) settings = laterSettings(settings, remoteSettings);
+    if (remoteSettings) {
+      const winner = laterSettings(settings, remoteSettings);
+      // Language choice and the Chinese daily cap live on the device.
+      // The existing settings row has no columns for them, and card sync does not need any.
+      settings = {
+        ...winner,
+        study: store.settings.study,
+        chineseNewPerDay: store.settings.chineseNewPerDay,
+      };
+    }
     const pushSettings = !remoteSettings || settings.updatedAt > remoteSettings.updatedAt;
 
     const unsyncedReviews = [...reviews.values()].filter((review) => review.synced !== true);

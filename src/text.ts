@@ -15,6 +15,11 @@ export function formatFrench(card: Pick<Card, 'article' | 'french'>): string {
   return `${card.article} ${card.french}`;
 }
 
+export function promptText(card: Pick<Card, 'article' | 'french' | 'language'>): string {
+  if (card.language === 'zh') return card.french;
+  return formatFrench(card);
+}
+
 const TOPIC_LABELS: Record<string, string> = {
   greetings: 'Greetings',
   people: 'People',
@@ -26,6 +31,23 @@ const TOPIC_LABELS: Record<string, string> = {
   time: 'Time',
   verbs: 'Verbs',
   phrases: 'Phrases',
+  market: 'Market',
+  table: 'Table',
+  ordering: 'Ordering',
+  rooms: 'Rooms',
+  cleaning: 'Cleaning',
+  things: 'Things',
+  weather: 'Weather',
+  months: 'Months',
+  seasons: 'Seasons',
+  clock: 'Clock',
+  frequency: 'Frequency',
+  station: 'Station',
+  way: 'Finding the way',
+  trip: 'Trip',
+  strokes: 'Strokes',
+  radicals: 'Radicals',
+  hsk1: 'HSK 1',
 };
 
 export function topicLabel(topic: string): string {

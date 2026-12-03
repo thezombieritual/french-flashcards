@@ -1,0 +1,390 @@
+{
+  "id": "food-meals",
+  "name": "Food and meals",
+  "description": "The market, the table, and how to order.",
+  "level": "A1–A2",
+  "language": "fr",
+  "cards": [
+    {
+      "id": "meals-legume",
+      "topic": "market",
+      "article": "le",
+      "french": "légume",
+      "english": "vegetable",
+      "example": "Les légumes sont frais.",
+      "exampleEn": "The vegetables are fresh.",
+      "icon": "twemoji/1f966.svg"
+    },
+    {
+      "id": "meals-carotte",
+      "topic": "market",
+      "article": "la",
+      "french": "carotte",
+      "english": "carrot",
+      "example": "Une carotte, s'il te plaît.",
+      "exampleEn": "A carrot, please.",
+      "icon": "twemoji/1f955.svg"
+    },
+    {
+      "id": "meals-tomate",
+      "topic": "market",
+      "article": "la",
+      "french": "tomate",
+      "english": "tomato",
+      "example": "La tomate est mûre.",
+      "exampleEn": "The tomato is ripe.",
+      "icon": "twemoji/1f345.svg"
+    },
+    {
+      "id": "meals-pomme-de-terre",
+      "topic": "market",
+      "article": "la",
+      "french": "pomme de terre",
+      "english": "potato",
+      "example": "Les pommes de terre sont cuites.",
+      "exampleEn": "The potatoes are cooked.",
+      "icon": "twemoji/1f954.svg"
+    },
+    {
+      "id": "meals-oignon",
+      "topic": "market",
+      "article": "l'",
+      "french": "oignon",
+      "english": "onion",
+      "example": "L'oignon est dans la soupe.",
+      "exampleEn": "The onion is in the soup.",
+      "icon": "twemoji/1f9c5.svg"
+    },
+    {
+      "id": "meals-ail",
+      "topic": "market",
+      "article": "l'",
+      "french": "ail",
+      "english": "garlic",
+      "example": "J'aime l'ail.",
+      "exampleEn": "I like garlic.",
+      "icon": "twemoji/1f9c4.svg"
+    },
+    {
+      "id": "meals-champignon",
+      "topic": "market",
+      "article": "le",
+      "french": "champignon",
+      "english": "mushroom",
+      "example": "Un champignon, s'il vous plaît.",
+      "exampleEn": "A mushroom, please.",
+      "icon": "twemoji/1f344.svg"
+    },
+    {
+      "id": "meals-fraise",
+      "topic": "market",
+      "article": "la",
+      "french": "fraise",
+      "english": "strawberry",
+      "example": "Les fraises sont sucrées.",
+      "exampleEn": "The strawberries are sweet.",
+      "icon": "twemoji/1f353.svg"
+    },
+    {
+      "id": "meals-raisin",
+      "topic": "market",
+      "article": "le",
+      "french": "raisin",
+      "english": "grape",
+      "example": "Le raisin est bon.",
+      "exampleEn": "The grapes are good.",
+      "icon": "twemoji/1f347.svg"
+    },
+    {
+      "id": "meals-citron",
+      "topic": "market",
+      "article": "le",
+      "french": "citron",
+      "english": "lemon",
+      "example": "Un peu de citron ?",
+      "exampleEn": "A little lemon?",
+      "icon": "twemoji/1f34b.svg"
+    },
+    {
+      "id": "meals-jus",
+      "topic": "market",
+      "article": "le",
+      "french": "jus",
+      "english": "juice",
+      "example": "Un jus d'orange, s'il te plaît.",
+      "exampleEn": "An orange juice, please.",
+      "icon": "twemoji/1f9c3.svg"
+    },
+    {
+      "id": "meals-biere",
+      "topic": "market",
+      "article": "la",
+      "french": "bière",
+      "english": "beer",
+      "example": "Une bière, s'il vous plaît.",
+      "exampleEn": "A beer, please.",
+      "icon": "twemoji/1f37a.svg"
+    },
+    {
+      "id": "meals-miel",
+      "topic": "market",
+      "article": "le",
+      "french": "miel",
+      "english": "honey",
+      "example": "Du miel sur le pain.",
+      "exampleEn": "Honey on the bread.",
+      "icon": "twemoji/1f36f.svg"
+    },
+    {
+      "id": "meals-jambon",
+      "topic": "market",
+      "article": "le",
+      "french": "jambon",
+      "english": "ham",
+      "example": "Un sandwich au jambon.",
+      "exampleEn": "A ham sandwich.",
+      "icon": "twemoji/1f953.svg"
+    },
+    {
+      "id": "meals-huile",
+      "topic": "market",
+      "article": "l'",
+      "french": "huile",
+      "english": "oil",
+      "example": "De l'huile d'olive.",
+      "exampleEn": "Some olive oil.",
+      "icon": "custom/oil.svg"
+    },
+    {
+      "id": "meals-poivre",
+      "topic": "market",
+      "article": "le",
+      "french": "poivre",
+      "english": "pepper",
+      "example": "Tu passes le poivre ?",
+      "exampleEn": "Can you pass the pepper?",
+      "icon": "twemoji/1f336.svg"
+    },
+    {
+      "id": "meals-chocolat",
+      "topic": "market",
+      "article": "le",
+      "french": "chocolat",
+      "english": "chocolate",
+      "example": "J'aime le chocolat.",
+      "exampleEn": "I like chocolate.",
+      "icon": "twemoji/1f36b.svg"
+    },
+    {
+      "id": "meals-glace",
+      "topic": "market",
+      "article": "la",
+      "french": "glace",
+      "english": "ice cream",
+      "example": "Une glace à la vanille.",
+      "exampleEn": "A vanilla ice cream.",
+      "icon": "twemoji/1f366.svg"
+    },
+    {
+      "id": "meals-croissant",
+      "topic": "table",
+      "article": "un",
+      "french": "croissant",
+      "english": "croissant",
+      "example": "Un croissant et un café.",
+      "exampleEn": "A croissant and a coffee.",
+      "icon": "twemoji/1f950.svg"
+    },
+    {
+      "id": "meals-baguette",
+      "topic": "table",
+      "article": "une",
+      "french": "baguette",
+      "english": "baguette",
+      "example": "Une baguette, s'il vous plaît.",
+      "exampleEn": "A baguette, please.",
+      "icon": "twemoji/1f956.svg"
+    },
+    {
+      "id": "meals-sandwich",
+      "topic": "table",
+      "article": "un",
+      "french": "sandwich",
+      "english": "sandwich",
+      "example": "Je prends un sandwich.",
+      "exampleEn": "I'll have a sandwich.",
+      "icon": "twemoji/1f96a.svg"
+    },
+    {
+      "id": "meals-dessert",
+      "topic": "table",
+      "article": "le",
+      "french": "dessert",
+      "english": "dessert",
+      "example": "Et comme dessert ?",
+      "exampleEn": "And for dessert?",
+      "icon": "twemoji/1f36e.svg"
+    },
+    {
+      "id": "meals-entree",
+      "topic": "table",
+      "article": "l'",
+      "french": "entrée",
+      "english": "starter",
+      "example": "Je prends une entrée.",
+      "exampleEn": "I'll have a starter.",
+      "icon": "twemoji/1f959.svg"
+    },
+    {
+      "id": "meals-assiette",
+      "topic": "table",
+      "article": "l'",
+      "french": "assiette",
+      "english": "plate",
+      "example": "L'assiette est chaude.",
+      "exampleEn": "The plate is hot.",
+      "icon": "twemoji/1f37d.svg"
+    },
+    {
+      "id": "meals-verre",
+      "topic": "table",
+      "article": "le",
+      "french": "verre",
+      "english": "glass",
+      "example": "Un verre d'eau.",
+      "exampleEn": "A glass of water.",
+      "icon": "twemoji/1f943.svg"
+    },
+    {
+      "id": "meals-tasse",
+      "topic": "table",
+      "article": "la",
+      "french": "tasse",
+      "english": "cup",
+      "example": "La tasse est vide.",
+      "exampleEn": "The cup is empty.",
+      "icon": "twemoji/1f375.svg"
+    },
+    {
+      "id": "meals-bouteille",
+      "topic": "table",
+      "article": "la",
+      "french": "bouteille",
+      "english": "bottle",
+      "example": "Une bouteille d'eau.",
+      "exampleEn": "A bottle of water.",
+      "icon": "twemoji/1f37e.svg"
+    },
+    {
+      "id": "meals-fourchette",
+      "topic": "table",
+      "article": "la",
+      "french": "fourchette",
+      "english": "fork",
+      "example": "La fourchette est à gauche.",
+      "exampleEn": "The fork is on the left.",
+      "icon": "custom/fork.svg"
+    },
+    {
+      "id": "meals-couteau",
+      "topic": "table",
+      "article": "le",
+      "french": "couteau",
+      "english": "knife",
+      "example": "Le couteau est à droite.",
+      "exampleEn": "The knife is on the right.",
+      "icon": "custom/knife.svg"
+    },
+    {
+      "id": "meals-cuillere",
+      "topic": "table",
+      "article": "la",
+      "french": "cuillère",
+      "english": "spoon",
+      "example": "Une cuillère pour la soupe.",
+      "exampleEn": "A spoon for the soup.",
+      "icon": "custom/spoon.svg"
+    },
+    {
+      "id": "meals-serveur",
+      "topic": "ordering",
+      "article": "le",
+      "french": "serveur",
+      "english": "waiter",
+      "example": "Le serveur, s'il vous plaît.",
+      "exampleEn": "The waiter, please.",
+      "icon": "twemoji/1f468.svg"
+    },
+    {
+      "id": "meals-serveuse",
+      "topic": "ordering",
+      "article": "la",
+      "french": "serveuse",
+      "english": "waitress",
+      "example": "La serveuse apporte l'eau.",
+      "exampleEn": "The waitress brings the water.",
+      "icon": "twemoji/1f469.svg"
+    },
+    {
+      "id": "meals-menu",
+      "topic": "ordering",
+      "article": "le",
+      "french": "menu",
+      "english": "menu",
+      "example": "Le menu, s'il vous plaît.",
+      "exampleEn": "The menu, please.",
+      "icon": "twemoji/1f4cb.svg"
+    },
+    {
+      "id": "meals-trop-sale",
+      "topic": "ordering",
+      "article": null,
+      "french": "C'est trop salé",
+      "english": "It's too salty",
+      "example": "C'est trop salé pour moi.",
+      "exampleEn": "It's too salty for me.",
+      "icon": "twemoji/1f9c2.svg"
+    },
+    {
+      "id": "meals-emporter",
+      "topic": "ordering",
+      "article": null,
+      "french": "À emporter",
+      "english": "To take away",
+      "example": "C'est à emporter.",
+      "exampleEn": "It's to take away.",
+      "icon": "twemoji/1f6cd.svg"
+    },
+    {
+      "id": "meals-sur-place",
+      "topic": "ordering",
+      "article": null,
+      "french": "Sur place",
+      "english": "To eat here",
+      "example": "Je mange sur place.",
+      "exampleEn": "I'll eat here.",
+      "icon": "twemoji/1fa91.svg"
+    },
+    {
+      "id": "meals-vegetarien",
+      "topic": "ordering",
+      "article": null,
+      "french": "Je suis végétarien",
+      "english": "I am vegetarian",
+      "example": "Je suis végétarien.",
+      "exampleEn": "I am vegetarian.",
+      "icon": "twemoji/1f966.svg",
+      "note": "Said by a man. A woman says « je suis végétarienne »."
+    },
+    {
+      "id": "meals-table-deux",
+      "topic": "ordering",
+      "article": null,
+      "french": "Une table pour deux",
+      "english": "A table for two",
+      "example": "Une table pour deux, s'il vous plaît.",
+      "exampleEn": "A table for two, please.",
+      "icon": "twemoji/1f37d.svg"
+    }
+  ]
+}

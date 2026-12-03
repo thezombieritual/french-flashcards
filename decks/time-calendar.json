@@ -1,0 +1,409 @@
+{
+  "id": "time-calendar",
+  "name": "Time",
+  "description": "Months, the clock, and how often.",
+  "level": "A1–A2",
+  "language": "fr",
+  "cards": [
+    {
+      "id": "time-jan",
+      "topic": "months",
+      "article": null,
+      "french": "Janvier",
+      "english": "January",
+      "example": "Nous sommes en janvier.",
+      "exampleEn": "It is January.",
+      "icon": "custom/month-jan.svg"
+    },
+    {
+      "id": "time-fev",
+      "topic": "months",
+      "article": null,
+      "french": "Février",
+      "english": "February",
+      "example": "Nous sommes en février.",
+      "exampleEn": "It is February.",
+      "icon": "custom/month-fev.svg"
+    },
+    {
+      "id": "time-mar",
+      "topic": "months",
+      "article": null,
+      "french": "Mars",
+      "english": "March",
+      "example": "Nous sommes en mars.",
+      "exampleEn": "It is March.",
+      "icon": "custom/month-mar.svg"
+    },
+    {
+      "id": "time-avr",
+      "topic": "months",
+      "article": null,
+      "french": "Avril",
+      "english": "April",
+      "example": "Nous sommes en avril.",
+      "exampleEn": "It is April.",
+      "icon": "custom/month-avr.svg"
+    },
+    {
+      "id": "time-mai",
+      "topic": "months",
+      "article": null,
+      "french": "Mai",
+      "english": "May",
+      "example": "Nous sommes en mai.",
+      "exampleEn": "It is May.",
+      "icon": "custom/month-mai.svg"
+    },
+    {
+      "id": "time-juin",
+      "topic": "months",
+      "article": null,
+      "french": "Juin",
+      "english": "June",
+      "example": "Nous sommes en juin.",
+      "exampleEn": "It is June.",
+      "icon": "custom/month-juin.svg"
+    },
+    {
+      "id": "time-juil",
+      "topic": "months",
+      "article": null,
+      "french": "Juillet",
+      "english": "July",
+      "example": "Nous sommes en juillet.",
+      "exampleEn": "It is July.",
+      "icon": "custom/month-juil.svg"
+    },
+    {
+      "id": "time-aout",
+      "topic": "months",
+      "article": null,
+      "french": "Août",
+      "english": "August",
+      "example": "Nous sommes en août.",
+      "exampleEn": "It is August.",
+      "icon": "custom/month-aout.svg"
+    },
+    {
+      "id": "time-sept",
+      "topic": "months",
+      "article": null,
+      "french": "Septembre",
+      "english": "September",
+      "example": "Nous sommes en septembre.",
+      "exampleEn": "It is September.",
+      "icon": "custom/month-sept.svg"
+    },
+    {
+      "id": "time-oct",
+      "topic": "months",
+      "article": null,
+      "french": "Octobre",
+      "english": "October",
+      "example": "Nous sommes en octobre.",
+      "exampleEn": "It is October.",
+      "icon": "custom/month-oct.svg"
+    },
+    {
+      "id": "time-nov",
+      "topic": "months",
+      "article": null,
+      "french": "Novembre",
+      "english": "November",
+      "example": "Nous sommes en novembre.",
+      "exampleEn": "It is November.",
+      "icon": "custom/month-nov.svg"
+    },
+    {
+      "id": "time-dec",
+      "topic": "months",
+      "article": null,
+      "french": "Décembre",
+      "english": "December",
+      "example": "Nous sommes en décembre.",
+      "exampleEn": "It is December.",
+      "icon": "custom/month-dec.svg"
+    },
+    {
+      "id": "time-printemps",
+      "topic": "seasons",
+      "article": "le",
+      "french": "printemps",
+      "english": "spring",
+      "example": "Au printemps, il pleut.",
+      "exampleEn": "In spring, it rains.",
+      "icon": "twemoji/1f338.svg"
+    },
+    {
+      "id": "time-ete",
+      "topic": "seasons",
+      "article": "l'",
+      "french": "été",
+      "english": "summer",
+      "example": "En été, il fait chaud.",
+      "exampleEn": "In summer, it is hot.",
+      "icon": "twemoji/2600.svg"
+    },
+    {
+      "id": "time-automne",
+      "topic": "seasons",
+      "article": "l'",
+      "french": "automne",
+      "english": "autumn",
+      "example": "En automne, les feuilles tombent.",
+      "exampleEn": "In autumn, the leaves fall.",
+      "icon": "twemoji/1f342.svg"
+    },
+    {
+      "id": "time-hiver",
+      "topic": "seasons",
+      "article": "l'",
+      "french": "hiver",
+      "english": "winter",
+      "example": "En hiver, il fait froid.",
+      "exampleEn": "In winter, it is cold.",
+      "icon": "twemoji/2744.svg"
+    },
+    {
+      "id": "time-toujours",
+      "topic": "frequency",
+      "article": null,
+      "french": "toujours",
+      "english": "always",
+      "example": "Je prends toujours un café.",
+      "exampleEn": "I always have a coffee.",
+      "icon": "twemoji/1f501.svg"
+    },
+    {
+      "id": "time-souvent",
+      "topic": "frequency",
+      "article": null,
+      "french": "souvent",
+      "english": "often",
+      "example": "Nous mangeons souvent à la maison.",
+      "exampleEn": "We often eat at home.",
+      "icon": "twemoji/1f4c6.svg"
+    },
+    {
+      "id": "time-parfois",
+      "topic": "frequency",
+      "article": null,
+      "french": "parfois",
+      "english": "sometimes",
+      "example": "Parfois, on sort le soir.",
+      "exampleEn": "Sometimes we go out in the evening.",
+      "icon": "twemoji/1f4ad.svg"
+    },
+    {
+      "id": "time-rarement",
+      "topic": "frequency",
+      "article": null,
+      "french": "rarement",
+      "english": "rarely",
+      "example": "Je sors rarement le lundi.",
+      "exampleEn": "I rarely go out on Monday.",
+      "icon": "twemoji/1f422.svg"
+    },
+    {
+      "id": "time-jamais",
+      "topic": "frequency",
+      "article": null,
+      "french": "jamais",
+      "english": "never",
+      "example": "Je ne bois jamais de bière.",
+      "exampleEn": "I never drink beer.",
+      "icon": "twemoji/274c.svg"
+    },
+    {
+      "id": "time-dhabitude",
+      "topic": "frequency",
+      "article": null,
+      "french": "d'habitude",
+      "english": "usually",
+      "example": "D'habitude, je me lève à sept heures.",
+      "exampleEn": "I usually get up at seven.",
+      "icon": "twemoji/1f5d3.svg"
+    },
+    {
+      "id": "time-tous-les-jours",
+      "topic": "frequency",
+      "article": null,
+      "french": "tous les jours",
+      "english": "every day",
+      "example": "Je travaille tous les jours.",
+      "exampleEn": "I work every day.",
+      "icon": "twemoji/1f4c5.svg"
+    },
+    {
+      "id": "time-une-fois",
+      "topic": "frequency",
+      "article": null,
+      "french": "une fois",
+      "english": "once",
+      "example": "Une fois par semaine.",
+      "exampleEn": "Once a week.",
+      "icon": "custom/num-1.svg"
+    },
+    {
+      "id": "time-et-quart",
+      "topic": "clock",
+      "article": null,
+      "french": "et quart",
+      "english": "quarter past",
+      "example": "Il est deux heures et quart.",
+      "exampleEn": "It is quarter past two.",
+      "icon": "twemoji/1f552.svg"
+    },
+    {
+      "id": "time-et-demie",
+      "topic": "clock",
+      "article": null,
+      "french": "et demie",
+      "english": "half past",
+      "example": "Il est huit heures et demie.",
+      "exampleEn": "It is half past eight.",
+      "icon": "twemoji/1f555.svg"
+    },
+    {
+      "id": "time-moins-le-quart",
+      "topic": "clock",
+      "article": null,
+      "french": "moins le quart",
+      "english": "quarter to",
+      "example": "Il est moins le quart.",
+      "exampleEn": "It is quarter to.",
+      "icon": "twemoji/1f55a.svg"
+    },
+    {
+      "id": "time-pile",
+      "topic": "clock",
+      "article": null,
+      "french": "pile",
+      "english": "exactly / on the dot",
+      "example": "Le train part à dix heures pile.",
+      "exampleEn": "The train leaves at ten o'clock exactly.",
+      "icon": "twemoji/23f0.svg"
+    },
+    {
+      "id": "time-minuit",
+      "topic": "clock",
+      "article": null,
+      "french": "minuit",
+      "english": "midnight",
+      "example": "Il est minuit.",
+      "exampleEn": "It is midnight.",
+      "icon": "twemoji/1f319.svg"
+    },
+    {
+      "id": "time-une-heure",
+      "topic": "clock",
+      "article": null,
+      "french": "Il est une heure",
+      "english": "It's one o'clock",
+      "example": "Il est une heure.",
+      "exampleEn": "It's one o'clock.",
+      "icon": "twemoji/1f550.svg"
+    },
+    {
+      "id": "time-a-quelle-heure",
+      "topic": "clock",
+      "article": null,
+      "french": "À quelle heure ?",
+      "english": "At what time?",
+      "example": "À quelle heure est le dîner ?",
+      "exampleEn": "What time is dinner?",
+      "icon": "twemoji/1f551.svg"
+    },
+    {
+      "id": "time-en-retard",
+      "topic": "clock",
+      "article": null,
+      "french": "Je suis en retard",
+      "english": "I'm late",
+      "example": "Pardon, je suis en retard.",
+      "exampleEn": "Sorry, I'm late.",
+      "icon": "twemoji/23f3.svg"
+    },
+    {
+      "id": "time-a-lheure",
+      "topic": "clock",
+      "article": null,
+      "french": "Je suis à l'heure",
+      "english": "I'm on time",
+      "example": "Je suis à l'heure.",
+      "exampleEn": "I'm on time.",
+      "icon": "twemoji/2705.svg"
+    },
+    {
+      "id": "time-dans-cinq",
+      "topic": "clock",
+      "article": null,
+      "french": "Dans cinq minutes",
+      "english": "In five minutes",
+      "example": "J'arrive dans cinq minutes.",
+      "exampleEn": "I'll be there in five minutes.",
+      "icon": "twemoji/23f1.svg"
+    },
+    {
+      "id": "time-anniversaire",
+      "topic": "clock",
+      "article": "l'",
+      "french": "anniversaire",
+      "english": "birthday",
+      "example": "C'est l'anniversaire de Paul.",
+      "exampleEn": "It's Paul's birthday.",
+      "icon": "twemoji/1f382.svg"
+    },
+    {
+      "id": "time-date",
+      "topic": "clock",
+      "article": "la",
+      "french": "date",
+      "english": "the date",
+      "example": "Quelle est la date aujourd'hui ?",
+      "exampleEn": "What's the date today?",
+      "icon": "twemoji/1f4c5.svg"
+    },
+    {
+      "id": "time-calendrier",
+      "topic": "clock",
+      "article": "le",
+      "french": "calendrier",
+      "english": "calendar",
+      "example": "Regarde le calendrier.",
+      "exampleEn": "Look at the calendar.",
+      "icon": "twemoji/1f5d3.svg"
+    },
+    {
+      "id": "time-tot",
+      "topic": "frequency",
+      "article": null,
+      "french": "tôt",
+      "english": "early",
+      "example": "Je me lève tôt.",
+      "exampleEn": "I get up early.",
+      "icon": "twemoji/1f305.svg"
+    },
+    {
+      "id": "time-tard",
+      "topic": "frequency",
+      "article": null,
+      "french": "tard",
+      "english": "late",
+      "example": "On dîne tard.",
+      "exampleEn": "We have dinner late.",
+      "icon": "twemoji/1f303.svg"
+    },
+    {
+      "id": "time-bientot",
+      "topic": "frequency",
+      "article": null,
+      "french": "bientôt",
+      "english": "soon",
+      "example": "Le train arrive bientôt.",
+      "exampleEn": "The train arrives soon.",
+      "icon": "twemoji/23f3.svg"
+    }
+  ]
+}

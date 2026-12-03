@@ -5,25 +5,48 @@ import { loadCatalog } from './decks';
 import { formatFrench } from './text';
 
 const vowel = /^[aeiouàâäéèêëîïôùûüœh]/i;
+const tone = /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/;
 
-describe('starter deck', () => {
+describe('decks', () => {
   const { decks, planned } = loadCatalog();
   const cards = decks.flatMap((deck) => deck.cards);
+  const family = decks.find((deck) => deck.id === 'family-life');
 
-  it('ships a family-life deck of about 150 cards and leaves room for later decks', () => {
-    expect(decks.map((deck) => deck.id)).toEqual(['family-life']);
-    expect(cards.length).toBeGreaterThanOrEqual(140);
-    expect(cards.length).toBeLessThanOrEqual(190);
-    expect(planned.map((deck) => deck.id)).toEqual(['travel', 'health', 'work', 'civic-life', 'b2-core']);
+  it('keeps the original family-life deck and its card ids', () => {
+    expect(family?.cards).toHaveLength(169);
+    expect(family?.cards[0]?.id).toBe('greet-bonjour');
+    expect(family?.cards[168]?.id).toBe('phrase-anniversaire');
+    expect(family?.language).toBe('fr');
   });
 
-  it('gives every card a picture, an article where it is a noun, and a spoken example', () => {
-    const ids = new Set<string>();
-    for (const card of cards) {
-      expect(ids.has(card.id), card.id).toBe(false);
-      ids.add(card.id);
-      expect(card.french.length).toBeGreaterThan(0);
-      expect(card.english.length).toBeGreaterThan(0);
+  it('adds the new French decks after family life, then Chinese', () => {
+    expect(decks.map((deck) => deck.id)).toEqual([
+      'family-life',
+      'food-meals',
+      'home-household',
+      'time-calendar',
+      'travel',
+      'chinese-starter',
+    ]);
+    for (const id of ['food-meals', 'home-household', 'time-calendar', 'travel']) {
+      const count = decks.find((deck) => deck.id === id)?.cards.length ?? 0;
+      expect(count).toBeGreaterThanOrEqual(35);
+      expect(count).toBeLessThanOrEqual(40);
+    }
+    expect(planned.map((deck) => deck.id)).toEqual(['health', 'work', 'civic-life', 'b2-core']);
+  });
+
+  it('does not repeat a French headword', () => {
+    const seen = new Set<string>();
+    for (const card of cards.filter((item) => item.language === 'fr')) {
+      const key = card.french.toLowerCase().normalize('NFC').replace(/[.…?]/g, '').replace(/\s+/g, ' ').trim();
+      expect(seen.has(key), card.id).toBe(false);
+      seen.add(key);
+    }
+  });
+
+  it('gives every French card a picture and a real article', () => {
+    for (const card of cards.filter((item) => item.language === 'fr')) {
       expect(card.example.length).toBeGreaterThan(0);
       expect(card.exampleEn.length).toBeGreaterThan(0);
       if (card.article === "l'") expect(vowel.test(card.french), card.id).toBe(true);
@@ -32,6 +55,24 @@ describe('starter deck', () => {
       expect(fs.existsSync(file), `${card.id} ${card.icon}`).toBe(true);
       expect(fs.readFileSync(file, 'utf8')).toContain('<svg');
       expect(formatFrench(card).length).toBeGreaterThan(1);
+    }
+  });
+
+  it('teaches strokes, five radicals, and 50 simple HSK 1 characters', () => {
+    const chinese = cards.filter((card) => card.language === 'zh');
+    const byTopic = (topic: string) => chinese.filter((card) => card.topic === topic);
+    expect(byTopic('strokes')).toHaveLength(8);
+    expect(byTopic('radicals').map((card) => card.french)).toEqual(['人', '口', '水', '木', '女']);
+    expect(byTopic('hsk1')).toHaveLength(50);
+    const strokes = byTopic('hsk1').map((card) => card.strokes ?? 0);
+    const sorted = [...strokes].sort((a, b) => a - b);
+    expect(strokes).toEqual(sorted);
+    for (const card of chinese) {
+      expect(card.pinyin && (tone.test(card.pinyin) || /neutral/i.test(card.pinyin)), `${card.id} ${card.pinyin}`).toBe(true);
+      expect(card.radical?.length).toBeGreaterThan(0);
+      expect(card.hook?.length).toBeGreaterThan(0);
+      expect(card.strokeOrderUrl?.startsWith('https://')).toBe(true);
+      if (card.traditional) expect(card.traditional).not.toBe(card.french);
     }
   });
 });

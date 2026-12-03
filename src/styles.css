@@ -269,6 +269,43 @@ h2 { font-size: 1.7rem; }
 
 .study-meta p { margin: 0; color: var(--ink-soft); font-size: 0.85rem; font-weight: 650; }
 
+.tracks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.tracks button {
+  min-height: 42px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: transparent;
+  font-weight: 700;
+}
+
+.tracks button[aria-pressed="true"] {
+  background: var(--navy);
+  color: #f6efe4;
+  border-color: var(--navy);
+}
+
+.hanzi {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC", "Songti SC", "Microsoft YaHei", sans-serif;
+  font-size: clamp(4.2rem, 22vw, 6.2rem);
+  line-height: 1;
+  margin: 0;
+  font-weight: 500;
+}
+
+.hanzi-sm { font-size: 1.8rem; display: block; text-align: center; }
+
+.trad { margin: 8px 0 0; color: var(--ink-soft); font-size: 1.15rem; }
+
+.meta-line { margin: 10px 0 0; }
+
+.stroke-link { display: inline-block; margin-top: 12px; color: var(--navy); font-weight: 700; }
+
 .chip {
   display: inline-flex;
   margin-top: 4px;
