@@ -199,6 +199,8 @@ def transcode_mp3(source: Path, dest: Path) -> None:
         "40k",
         "-codec:a",
         "libmp3lame",
+        "-af",
+        "silenceremove=start_periods=1:start_duration=0.02:start_threshold=-50dB:start_silence=0.03:detection=peak",
         str(dest),
     ]
     result = subprocess.run(cmd, capture_output=True, text=True)

@@ -3,7 +3,7 @@ import { allCards, loadCatalog } from './decks';
 import { buildSessionIds, inStudyTrack } from './queue';
 import { renderHome, renderSettings, renderStudy, renderTricky, type StudyModel, type View } from './render';
 import { freshState, intervalLabel, schedule } from './scheduler';
-import { playCardAudio, stopPlayback } from './audio';
+import { playCardAudio, preloadCardAudio, stopPlayback } from './audio';
 import { CardRecorder } from './recorder';
 import { canSpeak, prepareVoices } from './speech';
 import { summarize } from './stats';
@@ -156,7 +156,9 @@ function paint(): void {
   if (view === 'home') {
     root.innerHTML = renderHome(summary, catalog.decks, catalog.planned, store.settings, syncLabel, now);
   } else if (view === 'study') {
-    root.innerHTML = renderStudy(studyModel());
+    const model = studyModel();
+    root.innerHTML = renderStudy(model);
+    preloadCardAudio(model.card);
   } else if (view === 'tricky') {
     root.innerHTML = renderTricky(trickyRows());
   } else {
@@ -291,6 +293,7 @@ function flip(): void {
     const card = cardById.get(session.currentId);
     if (card) void playCardAudio(card, 'word');
   }
+  preloadCardAudio(session.currentId ? cardById.get(session.currentId) : null);
 }
 
 function speakCurrent(which: string): void {

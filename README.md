@@ -10,7 +10,7 @@ The site is a static app. It works on an iPhone and on a Mac, offline, with no a
 
 Open the site in Safari. Tap the share button, then **Add to Home Screen**. The icon opens full screen, like an app, and works without a connection after the first load.
 
-A session shows a picture and the French (nouns include *le, la, l', les*). Concrete nouns also show a real photo. Tap the card to flip it. The back has the English, an example, and **Hear it**, which plays a bundled French MP3. **Speak on flip** in Settings plays it automatically. If an MP3 cannot load, the phone's `fr-FR` voice is used.
+A session shows a picture and the French (nouns include *le, la, l', les*). Concrete nouns also show a real photo. Tap the card to flip it. The back has the English, an example, and **Hear it**, which plays a bundled French MP3. The current card's audio is preloaded, and the MP3s have the leading silence trimmed, so Hear it and Speak on flip start immediately. **Speak on flip** in Settings plays it automatically. If an MP3 cannot load, the phone's `fr-FR` voice is used.
 
 **Photo test** sits on the French study screen. It keeps only cards that have a photo, shows the photo alone on the front, and asks you to say what it is in French. Flip to see the word with its article, the English, and the audio. The count beside the toggle is how many French noun cards have photos.
 
@@ -139,9 +139,10 @@ Photos and audio are fetched with free, openly licensed sources. No API keys.
 python3 -m pip install pillow edge-tts
 python3 scripts/fetch_photos.py
 python3 scripts/fetch_audio.py
+python3 scripts/trim_audio.py
 ```
 
-`scripts/fetch_photos.py` searches Wikimedia Commons for the concrete nouns listed in `scripts/photo_queries.json`, keeps JPEG/PNG/WebP files with an open license, and writes compressed WebP files to `public/photos/`. `scripts/fetch_audio.py` looks for Lingua Libre French recordings on Commons, then falls back to `edge-tts` (`fr-FR-DeniseNeural`) and writes mono MP3s to `public/audio/fr/`.
+`scripts/fetch_photos.py` searches Wikimedia Commons for the concrete nouns listed in `scripts/photo_queries.json`, keeps JPEG/PNG/WebP files with an open license, and writes compressed WebP files to `public/photos/`. `scripts/fetch_audio.py` looks for Lingua Libre French recordings on Commons, then falls back to `edge-tts` (`fr-FR-DeniseNeural`) and writes mono MP3s to `public/audio/fr/`. `scripts/trim_audio.py` removes leading silence from those MP3s without clipping the first sound.
 
 ## Credits
 

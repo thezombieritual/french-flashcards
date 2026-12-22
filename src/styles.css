@@ -413,9 +413,10 @@ h2 { font-size: 1.7rem; }
   border: 1px solid var(--line);
   background: var(--card);
   border-radius: 999px;
-  min-height: 32px;
-  padding: 0 10px;
-  font-size: 0.75rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 14px;
+  font-size: 0.82rem;
   font-weight: 750;
 }
 
@@ -491,6 +492,7 @@ h2 { font-size: 1.7rem; }
 
 .audio-row button {
   flex: 1;
+  min-height: 48px;
   border: 1px solid var(--line);
   background: var(--card);
 }
