@@ -1,9 +1,10 @@
 {
   "id": "meals-serveuse",
   "french": "serveuse",
+  "spoken": "la serveuse",
   "audio": "audio/fr/meals-serveuse.mp3",
   "audioExample": "audio/fr/meals-serveuse-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Guilhelma-serveuse.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-serveuse.wav",
-  "bytes": 19523
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20176
 }

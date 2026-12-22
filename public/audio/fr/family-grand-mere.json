@@ -1,9 +1,10 @@
 {
   "id": "family-grand-mere",
   "french": "grand-mère",
+  "spoken": "la grand-mère",
   "audio": "audio/fr/family-grand-mere.mp3",
   "audioExample": "audio/fr/family-grand-mere-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-WikiLucas00-grand-mère.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-grand-m%C3%A8re.wav",
-  "bytes": 17695
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19523
 }

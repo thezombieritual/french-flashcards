@@ -1,9 +1,10 @@
 {
   "id": "house-telecommande",
   "french": "télécommande",
+  "spoken": "la télécommande",
   "audio": "audio/fr/house-telecommande.mp3",
   "audioExample": "audio/fr/house-telecommande-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-DSwissK-télécommande.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-t%C3%A9l%C3%A9commande.wav",
-  "bytes": 18609
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19915
 }

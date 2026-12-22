@@ -1,9 +1,10 @@
 {
   "id": "food-repas",
   "french": "repas",
+  "spoken": "le repas",
   "audio": "audio/fr/food-repas.mp3",
   "audioExample": "audio/fr/food-repas-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-LoquaxFR-repas.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-repas.wav",
-  "bytes": 15997
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20438
 }

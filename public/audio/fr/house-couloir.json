@@ -1,9 +1,10 @@
 {
   "id": "house-couloir",
   "french": "couloir",
+  "spoken": "le couloir",
   "audio": "audio/fr/house-couloir.mp3",
   "audioExample": "audio/fr/house-couloir-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-WikiLucas00-couloir.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-couloir.wav",
-  "bytes": 15343
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18478
 }

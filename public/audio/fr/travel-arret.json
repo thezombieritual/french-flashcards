@@ -1,9 +1,10 @@
 {
   "id": "travel-arret",
   "french": "arrêt",
+  "spoken": "l'arrêt",
   "audio": "audio/fr/travel-arret.mp3",
   "audioExample": "audio/fr/travel-arret-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Poslovitch-arrêt.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-arr%C3%AAt.wav",
-  "bytes": 15213
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18740
 }

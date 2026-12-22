@@ -1,9 +1,10 @@
 {
   "id": "people-amie",
   "french": "amie",
+  "spoken": "l'amie",
   "audio": "audio/fr/people-amie.mp3",
   "audioExample": "audio/fr/people-amie-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-0x010C-amie.wav — Speaker: 0x010C Recorder: 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-amie.wav",
-  "bytes": 15735
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18348
 }

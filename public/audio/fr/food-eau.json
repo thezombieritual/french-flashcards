@@ -1,9 +1,10 @@
 {
   "id": "food-eau",
   "french": "eau",
+  "spoken": "l'eau",
   "audio": "audio/fr/food-eau.mp3",
   "audioExample": "audio/fr/food-eau-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-XANA000-eau.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-eau.wav",
-  "bytes": 14821
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18739
 }

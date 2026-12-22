@@ -187,7 +187,7 @@
       "audio": "audio/fr/time-printemps.mp3",
       "audioExample": "audio/fr/time-printemps-ex.mp3",
       "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Guilhelma-printemps.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-printemps.wav"
+      "audioCredit": "LL-Q150 (fra)-Benoît Prieur-Le Printemps.wav — Speaker: Benoît Prieur Recorder: Benoît Prieur — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Beno%C3%AEt_Prieur-Le_Printemps.wav"
     },
     {
       "id": "time-ete",
@@ -202,8 +202,8 @@
       "photoCredit": "Evening summer sunshine, Peel - geograph.org.uk - 5076631.jpg — Christine Johnstone — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Evening_summer_sunshine,_Peel_-_geograph.org.uk_-_5076631.jpg",
       "audio": "audio/fr/time-ete.mp3",
       "audioExample": "audio/fr/time-ete-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Pamputt-été.wav — Speaker: Pamputt Recorder: Pamputt — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Pamputt-%C3%A9t%C3%A9.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-automne",
@@ -218,8 +218,8 @@
       "photoCredit": "Autumn park in Quebec City.jpg — Wilfredo Rodríguez (Wilfredor) — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Autumn_park_in_Quebec_City.jpg",
       "audio": "audio/fr/time-automne.mp3",
       "audioExample": "audio/fr/time-automne-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-automne.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-automne.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-hiver",
@@ -234,8 +234,8 @@
       "photoCredit": "Winter Landscape with Snow-covered Trees (SM 535).png — Jacob van Ruisdael — PDM-owner — https://commons.wikimedia.org/wiki/File:Winter_Landscape_with_Snow-covered_Trees_(SM_535).png",
       "audio": "audio/fr/time-hiver.mp3",
       "audioExample": "audio/fr/time-hiver-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-WikiLucas00-hiver.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-hiver.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-toujours",
@@ -502,8 +502,8 @@
       "photoCredit": "Italy - birthday cake with candles 5.jpg — Francesca Cesa Bianchi, Milano — CC BY-SA 3.0 it — https://commons.wikimedia.org/wiki/File:Italy_-_birthday_cake_with_candles_5.jpg",
       "audio": "audio/fr/time-anniversaire.mp3",
       "audioExample": "audio/fr/time-anniversaire-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines3-anniversaire.wav — Speaker: Aemines3 Recorder: Aemines3 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines3-anniversaire.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-date",
@@ -516,8 +516,8 @@
       "icon": "twemoji/1f4c5.svg",
       "audio": "audio/fr/time-date.mp3",
       "audioExample": "audio/fr/time-date-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-date.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-date.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-calendrier",
@@ -532,8 +532,8 @@
       "photoCredit": "WallCalendar.jpg — Claudio Elias — Public domain — https://commons.wikimedia.org/wiki/File:WallCalendar.jpg",
       "audio": "audio/fr/time-calendrier.mp3",
       "audioExample": "audio/fr/time-calendrier-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-calendrier.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-calendrier.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-tot",

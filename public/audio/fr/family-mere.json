@@ -1,9 +1,10 @@
 {
   "id": "family-mere",
   "french": "mère",
+  "spoken": "la mère",
   "audio": "audio/fr/family-mere.mp3",
   "audioExample": "audio/fr/family-mere-ex.mp3",
   "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Loizbec-mère.wav — Speaker: Loizbec Recorder: Loizbec — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Loizbec-m%C3%A8re.wav",
-  "bytes": 18086
+  "audioCredit": "LL-Q150 (fra)-DenisdeShawi-la mère.wav — Speaker: DenisdeShawi Recorder: DenisdeShawi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DenisdeShawi-la_m%C3%A8re.wav",
+  "bytes": 16258
 }

@@ -1,9 +1,10 @@
 {
   "id": "house-bureau",
   "french": "bureau",
+  "spoken": "le bureau",
   "audio": "audio/fr/house-bureau.mp3",
   "audioExample": "audio/fr/house-bureau-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Mecanautes-bureau.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-bureau.wav",
-  "bytes": 16911
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19654
 }

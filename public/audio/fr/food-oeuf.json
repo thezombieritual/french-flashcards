@@ -1,9 +1,10 @@
 {
   "id": "food-oeuf",
   "french": "œuf",
+  "spoken": "l'œuf",
   "audio": "audio/fr/food-oeuf.mp3",
   "audioExample": "audio/fr/food-oeuf-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Mecanautes-œuf.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-%C5%93uf.wav",
-  "bytes": 17172
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21091
 }

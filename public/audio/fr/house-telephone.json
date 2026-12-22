@@ -1,9 +1,10 @@
 {
   "id": "house-telephone",
   "french": "téléphone",
+  "spoken": "le téléphone",
   "audio": "audio/fr/house-telephone.mp3",
   "audioExample": "audio/fr/house-telephone-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Poslovitch-téléphone.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-t%C3%A9l%C3%A9phone.wav",
-  "bytes": 18087
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20045
 }

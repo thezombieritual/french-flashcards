@@ -1,9 +1,10 @@
 {
   "id": "food-poisson",
   "french": "poisson",
+  "spoken": "le poisson",
   "audio": "audio/fr/food-poisson.mp3",
   "audioExample": "audio/fr/food-poisson-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Aemines4-poisson.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-poisson.wav",
-  "bytes": 15997
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18217
 }

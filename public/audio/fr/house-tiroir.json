@@ -1,9 +1,10 @@
 {
   "id": "house-tiroir",
   "french": "tiroir",
+  "spoken": "le tiroir",
   "audio": "audio/fr/house-tiroir.mp3",
   "audioExample": "audio/fr/house-tiroir-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Poslovitch-tiroir.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-tiroir.wav",
-  "bytes": 19393
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20960
 }

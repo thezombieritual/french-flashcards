@@ -1,9 +1,10 @@
 {
   "id": "house-tapis",
   "french": "tapis",
+  "spoken": "le tapis",
   "audio": "audio/fr/house-tapis.mp3",
   "audioExample": "audio/fr/house-tapis-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Poslovitch-tapis.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-tapis.wav",
-  "bytes": 17825
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20568
 }

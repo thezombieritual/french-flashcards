@@ -1,9 +1,10 @@
 {
   "id": "meals-chocolat",
   "french": "chocolat",
+  "spoken": "le chocolat",
   "audio": "audio/fr/meals-chocolat.mp3",
   "audioExample": "audio/fr/meals-chocolat-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Ekane-chocolat.wav — Speaker: Ekane Recorder: Ekane — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ekane-chocolat.wav",
-  "bytes": 15604
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18739
 }

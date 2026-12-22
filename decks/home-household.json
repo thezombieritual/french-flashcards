@@ -18,8 +18,8 @@
       "photoCredit": "Copped Hall interior brick wall, Epping, Essex, England 01.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Copped_Hall_interior_brick_wall,_Epping,_Essex,_England_01.jpg",
       "audio": "audio/fr/house-mur.mp3",
       "audioExample": "audio/fr/house-mur-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Eihel-Mur.wav — Speaker: Eihel Recorder: Eihel — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Eihel-Mur.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-sol",
@@ -34,8 +34,8 @@
       "photoCredit": "EFTA00002955-Temple - Room under renovation with exposed wooden floorboards unfinished walls and a painted ceiling.jpg — Federal Bureau of Investigation — Public domain — https://commons.wikimedia.org/wiki/File:EFTA00002955-Temple_-_Room_under_renovation_with_exposed_wooden_floorboards_unfinished_walls_and_a_painted_ceiling.jpg",
       "audio": "audio/fr/house-sol.mp3",
       "audioExample": "audio/fr/house-sol-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines3-sol.wav — Speaker: Aemines3 Recorder: Aemines3 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines3-sol.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-plafond",
@@ -50,8 +50,8 @@
       "photoCredit": "White Stretched Ceiling in a Living Room.jpg — Laqfoil Ltd. — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:White_Stretched_Ceiling_in_a_Living_Room.jpg",
       "audio": "audio/fr/house-plafond.mp3",
       "audioExample": "audio/fr/house-plafond-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-plafond.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-plafond.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-couloir",
@@ -66,8 +66,8 @@
       "photoCredit": "Saratoga retirement community hallway corridor.jpg — Tomwsulcer — CC0 — https://commons.wikimedia.org/wiki/File:Saratoga_retirement_community_hallway_corridor.jpg",
       "audio": "audio/fr/house-couloir.mp3",
       "audioExample": "audio/fr/house-couloir-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-WikiLucas00-couloir.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-couloir.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-garage",
@@ -82,8 +82,8 @@
       "photoCredit": "Richards Garage, Bath Street - geograph.org.uk - 273042.jpg — Simon Carey — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Richards_Garage,_Bath_Street_-_geograph.org.uk_-_273042.jpg",
       "audio": "audio/fr/house-garage.mp3",
       "audioExample": "audio/fr/house-garage-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Althea81-garage.wav — Speaker: Althea81 Recorder: Althea81 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Althea81-garage.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-tapis",
@@ -98,8 +98,8 @@
       "photoCredit": "Carpet Prayer Rug (Bellini Type).jpg — Unknown — Public domain — https://commons.wikimedia.org/wiki/File:Carpet_Prayer_Rug_(Bellini_Type).jpg",
       "audio": "audio/fr/house-tapis.mp3",
       "audioExample": "audio/fr/house-tapis-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-tapis.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-tapis.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-rideau",
@@ -114,8 +114,8 @@
       "photoCredit": "Curtains Steamed Windows.jpg — Unknown authorUnknown author — CC0 — https://commons.wikimedia.org/wiki/File:Curtains_Steamed_Windows.jpg",
       "audio": "audio/fr/house-rideau.mp3",
       "audioExample": "audio/fr/house-rideau-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines2-rideau.wav — Speaker: Aemines2 Recorder: Aemines2 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines2-rideau.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-oreiller",
@@ -130,8 +130,8 @@
       "photoCredit": "44 Made bed with richly decorated pillows and ornate bedspread.jpg — Marek Ślusarczyk (Tupungato) Photo portfolio — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:44_Made_bed_with_richly_decorated_pillows_and_ornate_bedspread.jpg",
       "audio": "audio/fr/house-oreiller.mp3",
       "audioExample": "audio/fr/house-oreiller-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-oreiller.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-oreiller.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-couverture",
@@ -146,8 +146,8 @@
       "photoCredit": "Blanket (AM 8075-3).jpg — Unknown authorUnknown author — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Blanket_(AM_8075-3).jpg",
       "audio": "audio/fr/house-couverture.mp3",
       "audioExample": "audio/fr/house-couverture-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Mecanautes-couverture.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-couverture.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-armoire",
@@ -162,8 +162,8 @@
       "photoCredit": "Infinity mirror, hand-washing sink and wardrobes in the spa of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg — Basile Morin — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Infinity_mirror,_hand-washing_sink_and_wardrobes_in_the_spa_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
       "audio": "audio/fr/house-armoire.mp3",
       "audioExample": "audio/fr/house-armoire-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Helenou66-armoire.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-armoire.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-tiroir",
@@ -178,8 +178,8 @@
       "photoCredit": "EFTA00000529 - Open photo album rests in a wooden drawer revealing collaged images and personal memories.jpg — Federal Bureau of Investigation — Public domain — https://commons.wikimedia.org/wiki/File:EFTA00000529_-_Open_photo_album_rests_in_a_wooden_drawer_revealing_collaged_images_and_personal_memories.jpg",
       "audio": "audio/fr/house-tiroir.mp3",
       "audioExample": "audio/fr/house-tiroir-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-tiroir.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-tiroir.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-etagere",
@@ -194,8 +194,8 @@
       "photoCredit": "Part of a bookshelf containing books by ancient philosophers (1.1).jpg — Roman Eisele — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Part_of_a_bookshelf_containing_books_by_ancient_philosophers_(1.1).jpg",
       "audio": "audio/fr/house-etagere.mp3",
       "audioExample": "audio/fr/house-etagere-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Lepticed7-étagère.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-%C3%A9tag%C3%A8re.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-miroir",
@@ -211,7 +211,7 @@
       "audio": "audio/fr/house-miroir.mp3",
       "audioExample": "audio/fr/house-miroir-ex.mp3",
       "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-LoquaxFR-miroir.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-miroir.wav"
+      "audioCredit": "LL-Q150 (fra)-Mathieu Kappler-Le Miroir.wav — Speaker: Mathieu Kappler Recorder: Mathieu Kappler — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mathieu_Kappler-Le_Miroir.wav"
     },
     {
       "id": "house-lavabo",
@@ -226,8 +226,8 @@
       "photoCredit": "Washbasins of the restrooms in Crowne Plaza Vientiane.jpg — Basile Morin — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Washbasins_of_the_restrooms_in_Crowne_Plaza_Vientiane.jpg",
       "audio": "audio/fr/house-lavabo.mp3",
       "audioExample": "audio/fr/house-lavabo-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-LoquaxFR-lavabo.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-lavabo.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-baignoire",
@@ -242,8 +242,8 @@
       "photoCredit": "Bathtub of Khan Pool Suite in Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg — Basile Morin — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bathtub_of_Khan_Pool_Suite_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
       "audio": "audio/fr/house-baignoire.mp3",
       "audioExample": "audio/fr/house-baignoire-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Mykeyto79-baignoire.wav — Speaker: Mykeyto79 Recorder: Mykeyto79 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mykeyto79-baignoire.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-savon",
@@ -258,8 +258,8 @@
       "photoCredit": "Lemon shaped hand soap at The Prospect Inn, Exeter, Devon, UK.jpg — Ridiculopathy — CC0 — https://commons.wikimedia.org/wiki/File:Lemon_shaped_hand_soap_at_The_Prospect_Inn,_Exeter,_Devon,_UK.jpg",
       "audio": "audio/fr/house-savon.mp3",
       "audioExample": "audio/fr/house-savon-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-ProjetSamantha (Mathsou)-savon.wav — Speaker: ProjetSamantha Recorder: Mathsou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-ProjetSamantha_(Mathsou)-savon.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-serviette",
@@ -274,8 +274,8 @@
       "photoCredit": "Hotel Atlantic in Hamburg - bath towel.jpg — Lupus in Saxonia — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hotel_Atlantic_in_Hamburg_-_bath_towel.jpg",
       "audio": "audio/fr/house-serviette.mp3",
       "audioExample": "audio/fr/house-serviette-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-serviette.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-serviette.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-shampooing",
@@ -290,8 +290,8 @@
       "photoCredit": "Dove shampoo bottle in black background.jpg — Ranjima np — CC0 — https://commons.wikimedia.org/wiki/File:Dove_shampoo_bottle_in_black_background.jpg",
       "audio": "audio/fr/house-shampooing.mp3",
       "audioExample": "audio/fr/house-shampooing-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-WikiLucas00-shampooing.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-shampooing.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-poubelle",
@@ -306,8 +306,8 @@
       "photoCredit": "Litter bin rubbish Lordship Lane Tottenham, London, England 1.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Litter_bin_rubbish_Lordship_Lane_Tottenham,_London,_England_1.jpg",
       "audio": "audio/fr/house-poubelle.mp3",
       "audioExample": "audio/fr/house-poubelle-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-poubelle.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-poubelle.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-balai",
@@ -322,8 +322,8 @@
       "photoCredit": "Indian home made brooms for cleaning outdoor, 2011-2.jpg — Thamizhpparithi Maari — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Indian_home_made_brooms_for_cleaning_outdoor,_2011-2.jpg",
       "audio": "audio/fr/house-balai.mp3",
       "audioExample": "audio/fr/house-balai-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Benoît Prieur-balai.wav — Speaker: Benoît Prieur Recorder: Benoît Prieur — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Beno%C3%AEt_Prieur-balai.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-aspirateur",
@@ -338,8 +338,8 @@
       "photoCredit": "True Hepa Vacuum Cleaner.jpg — Infrogmation — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:True_Hepa_Vacuum_Cleaner.jpg",
       "audio": "audio/fr/house-aspirateur.mp3",
       "audioExample": "audio/fr/house-aspirateur-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Lyokoï-aspirateur.wav — Speaker: Lyokoï Recorder: Lyokoï — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lyoko%C3%AF-aspirateur.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-linge",
@@ -355,7 +355,7 @@
       "audio": "audio/fr/house-linge.mp3",
       "audioExample": "audio/fr/house-linge-ex.mp3",
       "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-linge.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-linge.wav"
+      "audioCredit": "LL-Q150 (fra)-Julien Baley-le linge.wav — Speaker: Julien Baley Recorder: Julien Baley — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Julien_Baley-le_linge.wav"
     },
     {
       "id": "house-machine",
@@ -370,8 +370,8 @@
       "photoCredit": "Drum of a washing machine (Bosch Maxx WFO 2440).jpg — Petar Milošević — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Drum_of_a_washing_machine_(Bosch_Maxx_WFO_2440).jpg",
       "audio": "audio/fr/house-machine.mp3",
       "audioExample": "audio/fr/house-machine-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Lepticed7-machine à laver.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-machine_%C3%A0_laver.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-chauffage",
@@ -386,8 +386,8 @@
       "photoCredit": "Heater, electric (AM 1999.153.46-4).jpg — Hayman — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Heater,_electric_(AM_1999.153.46-4).jpg",
       "audio": "audio/fr/house-chauffage.mp3",
       "audioExample": "audio/fr/house-chauffage-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-LoquaxFR-chauffage.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-chauffage.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-interrupteur",
@@ -402,8 +402,8 @@
       "photoCredit": "Wall Light switch.jpg — Blee72 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Wall_Light_switch.jpg",
       "audio": "audio/fr/house-interrupteur.mp3",
       "audioExample": "audio/fr/house-interrupteur-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Mecanautes-interrupteur.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-interrupteur.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-prise",
@@ -418,8 +418,8 @@
       "photoCredit": "Wall-mounted electrical sockets at the abandoned Circle Factory Outlet Center.jpg — ForeverFlying — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Wall-mounted_electrical_sockets_at_the_abandoned_Circle_Factory_Outlet_Center.jpg",
       "audio": "audio/fr/house-prise.mp3",
       "audioExample": "audio/fr/house-prise-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Helenou66-prise.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-prise.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-bureau",
@@ -434,8 +434,8 @@
       "photoCredit": "Desk in salem.jpg — Dhivyabsk — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Desk_in_salem.jpg",
       "audio": "audio/fr/house-bureau.mp3",
       "audioExample": "audio/fr/house-bureau-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Mecanautes-bureau.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-bureau.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-ordinateur",
@@ -450,8 +450,8 @@
       "photoCredit": "Laptop computer.jpeg — KK IN HK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Laptop_computer.jpeg",
       "audio": "audio/fr/house-ordinateur.mp3",
       "audioExample": "audio/fr/house-ordinateur-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-ordinateur.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-ordinateur.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-telephone",
@@ -466,8 +466,8 @@
       "photoCredit": "Blackview A60 Smartphone Android mobile phone and folio case.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Blackview_A60_Smartphone_Android_mobile_phone_and_folio_case.jpg",
       "audio": "audio/fr/house-telephone.mp3",
       "audioExample": "audio/fr/house-telephone-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-téléphone.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-t%C3%A9l%C3%A9phone.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-telecommande",
@@ -482,8 +482,8 @@
       "photoCredit": "Television remote control - black 01.jpg — Dmitry Makeev — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Television_remote_control_-_black_01.jpg",
       "audio": "audio/fr/house-telecommande.mp3",
       "audioExample": "audio/fr/house-telecommande-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-DSwissK-télécommande.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-t%C3%A9l%C3%A9commande.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-voisin",
@@ -497,8 +497,8 @@
       "note": "A woman neighbour is « la voisine ».",
       "audio": "audio/fr/house-voisin.mp3",
       "audioExample": "audio/fr/house-voisin-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Origamimi38-voisin.wav — Speaker: Origamimi38 Recorder: Origamimi38 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Origamimi38-voisin.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-loyer",
@@ -511,8 +511,8 @@
       "icon": "twemoji/1f4b6.svg",
       "audio": "audio/fr/house-loyer.mp3",
       "audioExample": "audio/fr/house-loyer-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Eihel-loyer.wav — Speaker: Eihel Recorder: Eihel — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Eihel-loyer.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "house-menage",

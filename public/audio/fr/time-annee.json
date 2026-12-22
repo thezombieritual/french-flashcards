@@ -1,9 +1,10 @@
 {
   "id": "time-annee",
   "french": "année",
+  "spoken": "l'année",
   "audio": "audio/fr/time-annee.mp3",
   "audioExample": "audio/fr/time-annee-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Jules78120-année.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-ann%C3%A9e.wav",
-  "bytes": 15343
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18348
 }

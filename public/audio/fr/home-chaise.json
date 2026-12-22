@@ -1,9 +1,10 @@
 {
   "id": "home-chaise",
   "french": "chaise",
+  "spoken": "la chaise",
   "audio": "audio/fr/home-chaise.mp3",
   "audioExample": "audio/fr/home-chaise-ex.mp3",
   "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Helenou66-chaise.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-chaise.wav",
-  "bytes": 20045
+  "audioCredit": "LL-Q150 (fra)-Aurore1212121-La chaise.wav — Speaker: Aurore1212121 Recorder: Aurore1212121 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aurore1212121-La_chaise.wav",
+  "bytes": 37940
 }

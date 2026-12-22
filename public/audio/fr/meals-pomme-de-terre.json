@@ -1,9 +1,10 @@
 {
   "id": "meals-pomme-de-terre",
   "french": "pomme de terre",
+  "spoken": "la pomme de terre",
   "audio": "audio/fr/meals-pomme-de-terre.mp3",
   "audioExample": "audio/fr/meals-pomme-de-terre-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-C. (Hildepont)-pomme de terre.wav — Speaker: C. Recorder: Hildepont — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-C._(Hildepont)-pomme_de_terre.wav",
-  "bytes": 19654
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20960
 }

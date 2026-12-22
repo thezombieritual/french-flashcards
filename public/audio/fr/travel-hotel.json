@@ -1,9 +1,10 @@
 {
   "id": "travel-hotel",
   "french": "hôtel",
+  "spoken": "l'hôtel",
   "audio": "audio/fr/travel-hotel.mp3",
   "audioExample": "audio/fr/travel-hotel-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-GrandCelinien-hôtel.wav — Speaker: GrandCelinien Recorder: GrandCelinien — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-GrandCelinien-h%C3%B4tel.wav",
-  "bytes": 17041
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19785
 }

@@ -1,9 +1,10 @@
 {
   "id": "travel-valise",
   "french": "valise",
+  "spoken": "la valise",
   "audio": "audio/fr/travel-valise.mp3",
   "audioExample": "audio/fr/travel-valise-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Poslovitch-valise.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-valise.wav",
-  "bytes": 17825
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19392
 }

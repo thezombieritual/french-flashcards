@@ -1,9 +1,10 @@
 {
   "id": "house-shampooing",
   "french": "shampooing",
+  "spoken": "le shampooing",
   "audio": "audio/fr/house-shampooing.mp3",
   "audioExample": "audio/fr/house-shampooing-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-WikiLucas00-shampooing.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-shampooing.wav",
-  "bytes": 18870
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20960
 }

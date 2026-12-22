@@ -1,9 +1,10 @@
 {
   "id": "family-mari",
   "french": "mari",
+  "spoken": "le mari",
   "audio": "audio/fr/family-mari.mp3",
   "audioExample": "audio/fr/family-mari-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Loizbec-mari.wav — Speaker: Loizbec Recorder: Loizbec — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Loizbec-mari.wav",
-  "bytes": 18478
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21352
 }

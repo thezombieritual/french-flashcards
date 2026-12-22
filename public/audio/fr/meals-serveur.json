@@ -1,9 +1,10 @@
 {
   "id": "meals-serveur",
   "french": "serveur",
+  "spoken": "le serveur",
   "audio": "audio/fr/meals-serveur.mp3",
   "audioExample": "audio/fr/meals-serveur-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Lepticed7-serveur.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-serveur.wav",
-  "bytes": 19262
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21613
 }

@@ -1,9 +1,10 @@
 {
   "id": "house-interrupteur",
   "french": "interrupteur",
+  "spoken": "l'interrupteur",
   "audio": "audio/fr/house-interrupteur.mp3",
   "audioExample": "audio/fr/house-interrupteur-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Mecanautes-interrupteur.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-interrupteur.wav",
-  "bytes": 20568
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21352
 }

@@ -1,9 +1,10 @@
 {
   "id": "home-table",
   "french": "table",
+  "spoken": "la table",
   "audio": "audio/fr/home-table.mp3",
   "audioExample": "audio/fr/home-table-ex.mp3",
   "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Helenou66-table.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-table.wav",
-  "bytes": 18217
+  "audioCredit": "LL-Q150 (fra)-Aurore1212121-La table.wav — Speaker: Aurore1212121 Recorder: Aurore1212121 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aurore1212121-La_table.wav",
+  "bytes": 31801
 }

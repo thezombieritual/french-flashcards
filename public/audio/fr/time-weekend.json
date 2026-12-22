@@ -1,9 +1,10 @@
 {
   "id": "time-weekend",
   "french": "week-end",
+  "spoken": "le week-end",
   "audio": "audio/fr/time-weekend.mp3",
   "audioExample": "audio/fr/time-weekend-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Guilhelma-week-end.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-week-end.wav",
-  "bytes": 21352
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23964
 }
