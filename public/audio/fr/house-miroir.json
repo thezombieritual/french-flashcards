@@ -1,9 +1,10 @@
 {
   "id": "house-miroir",
   "french": "miroir",
+  "spoken": "le miroir",
   "audio": "audio/fr/house-miroir.mp3",
   "audioExample": "audio/fr/house-miroir-ex.mp3",
   "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-LoquaxFR-miroir.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-miroir.wav",
-  "bytes": 18740
+  "audioCredit": "LL-Q150 (fra)-Mathieu Kappler-Le Miroir.wav — Speaker: Mathieu Kappler Recorder: Mathieu Kappler — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mathieu_Kappler-Le_Miroir.wav",
+  "bytes": 17303
 }

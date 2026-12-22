@@ -1,9 +1,10 @@
 {
   "id": "family-cousin",
   "french": "cousin",
+  "spoken": "le cousin",
   "audio": "audio/fr/family-cousin.mp3",
   "audioExample": "audio/fr/family-cousin-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Guilhelma-cousin.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-cousin.wav",
-  "bytes": 15996
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19784
 }

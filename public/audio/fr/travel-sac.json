@@ -1,9 +1,10 @@
 {
   "id": "travel-sac",
   "french": "sac",
+  "spoken": "le sac",
   "audio": "audio/fr/travel-sac.mp3",
   "audioExample": "audio/fr/travel-sac-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-LoquaxFR-sac.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-sac.wav",
-  "bytes": 15736
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20307
 }

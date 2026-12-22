@@ -1,9 +1,10 @@
 {
   "id": "family-femme",
   "french": "femme",
+  "spoken": "la femme",
   "audio": "audio/fr/family-femme.mp3",
   "audioExample": "audio/fr/family-femme-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Mecanautes-femme.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-femme.wav",
-  "bytes": 15866
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19523
 }

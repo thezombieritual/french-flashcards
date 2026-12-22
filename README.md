@@ -142,13 +142,13 @@ python3 scripts/fetch_audio.py
 python3 scripts/trim_audio.py
 ```
 
-`scripts/fetch_photos.py` searches Wikimedia Commons for the concrete nouns listed in `scripts/photo_queries.json`, keeps JPEG/PNG/WebP files with an open license, and writes compressed WebP files to `public/photos/`. `scripts/fetch_audio.py` looks for Lingua Libre French recordings on Commons, then falls back to `edge-tts` (`fr-FR-DeniseNeural`) and writes mono MP3s to `public/audio/fr/`. `scripts/trim_audio.py` removes leading silence from those MP3s without clipping the first sound.
+`scripts/fetch_photos.py` searches Wikimedia Commons for the concrete nouns listed in `scripts/photo_queries.json`, keeps JPEG/PNG/WebP files with an open license, and writes compressed WebP files to `public/photos/`. `scripts/fetch_audio.py` looks for Lingua Libre French recordings on Commons of the full spoken prompt, including the article on noun cards (`la maison`, `l'eau`). A bare headword recording is not used. When no exact match exists, the script falls back to `edge-tts` (`fr-FR-DeniseNeural`) and writes mono MP3s to `public/audio/fr/`. `scripts/trim_audio.py` removes leading silence from those MP3s without clipping the first sound.
 
 ## Credits
 
 Emoji art is [Twemoji](https://github.com/jdecked/twemoji), © Twitter, Inc. and other contributors, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The files in `public/icons/twemoji/` are unmodified. The license text is beside them.
 
-Noun photos are resized copies of Wikimedia Commons files. Human French pronunciations come from Lingua Libre recordings on Commons. Attribution for each file is in `public/photos/ATTRIBUTION.txt` and `public/audio/fr/ATTRIBUTION.txt`.
+Noun photos are resized copies of Wikimedia Commons files. Human French pronunciations come from Lingua Libre recordings on Commons when the recording matches the full card text, including the article on noun cards. Attribution for each file is in `public/photos/ATTRIBUTION.txt` and `public/audio/fr/ATTRIBUTION.txt`.
 
 Number, weekday, and a few household pictures (table, stairs, fridge, oven, sink, sugar, balcony) were drawn for this app and are in the public domain.
 

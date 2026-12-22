@@ -2,7 +2,8 @@
 """Fetch human French audio from Lingua Libre / Wikimedia Commons, with neural TTS fallback.
 
 For every French card the script:
-1. Looks for a clean Lingua Libre recording of the headword or phrase.
+1. Looks for a clean Lingua Libre recording of the full spoken prompt.
+   Noun cards must include the article (`la maison`, `l'eau`); a bare headword is not enough.
 2. Falls back to another open Commons French pronunciation when one exists.
 3. Otherwise generates a compact MP3 with free edge-tts (fr-FR-DeniseNeural).
 4. Also writes a neural MP3 of the example sentence.
@@ -66,7 +67,7 @@ def spoken_prompt(card: dict) -> str:
     return f"{article} {french}"
 
 
-def search_titles(term: str, limit: int = 20) -> list[str]:
+def search_titles(term: str, limit: int = 50) -> list[str]:
     cleaned = term.replace('"', "")
     payload = request_json(
         {
@@ -129,18 +130,21 @@ def file_info(title: str) -> dict | None:
     return {"title": title, "info": info, "wikitext": wikitext}
 
 
+def title_transcription(title: str) -> str:
+    name = str(title or "").removeprefix("File:")
+    if name.startswith(PREFIX) and name.lower().endswith(".wav"):
+        body = name[len(PREFIX) : -4]
+        if "-" in body:
+            return body.split("-", 1)[-1].replace("_", " ")
+    return ""
+
+
 def transcription_of(record: dict) -> str:
     wikitext = record.get("wikitext") or ""
     match = re.search(r"\|transcription\s*=\s*([^\n|}]+)", wikitext)
     if match:
         return match.group(1).strip()
-    title = str(record.get("title") or "")
-    name = title.removeprefix("File:")
-    if name.startswith(PREFIX) and name.lower().endswith(".wav"):
-        body = name[len(PREFIX) : -4]
-        if "-" in body:
-            return body.split("-", 1)[-1]
-    return ""
+    return title_transcription(str(record.get("title") or ""))
 
 
 def candidate_matches(record: dict, wanted: str) -> bool:
@@ -160,28 +164,68 @@ def candidate_matches(record: dict, wanted: str) -> bool:
     return spoken == target
 
 
-def find_human_recording(card: dict) -> dict | None:
-    variants = []
-    french = str(card["french"])
-    variants.append(french)
-    variants.append(re.sub(r"[?!.,;:…]+", "", french).strip())
-    variants.append(spoken_prompt(card))
+def spoken_variants(card: dict) -> list[str]:
+    """Search terms that must match the audio the learner hears.
+
+    Noun cards are stored as a bare headword plus a separate article. Lingua Libre
+    almost always records that bare headword, so those files are not acceptable:
+    the MP3 has to say `la maison`, not `maison`.
+    """
+    prompt = spoken_prompt(card)
+    variants = [prompt, prompt.replace("'", "’"), prompt.replace("’", "'")]
+    if not card.get("article"):
+        french = str(card["french"])
+        variants.append(french)
+        variants.append(re.sub(r"[?!.,;:…]+", "", french).strip())
+    cleaned = []
     seen: set[str] = set()
     for variant in variants:
-        key = normalize_spoken(variant)
-        if not key or key in seen:
-            continue
-        seen.add(key)
+        stripped = re.sub(r"[?!.,;:…]+", "", variant).strip()
+        for item in (variant, stripped):
+            key = normalize_spoken(item)
+            if not key or key in seen:
+                continue
+            seen.add(key)
+            cleaned.append(item)
+    return cleaned
+
+
+def find_human_recording(card: dict) -> dict | None:
+    wanted = spoken_prompt(card)
+    for variant in spoken_variants(card):
+        target = normalize_spoken(variant)
         for title in search_titles(variant):
             if not title.startswith("File:LL-Q150"):
                 continue
+            guessed = normalize_spoken(title_transcription(title))
+            if guessed and guessed != target:
+                continue
             record = file_info(title)
-            if record and candidate_matches(record, variant):
-                return record
-            # Accept a lemma match even if we searched the articled prompt.
-            if record and candidate_matches(record, french):
+            if record and candidate_matches(record, wanted):
                 return record
     return None
+
+
+def credit_matches_prompt(card: dict, credit: str) -> bool:
+    title = str(credit or "").split(" — ", 1)[0]
+    spoken = normalize_spoken(title_transcription(f"File:{title}") or title)
+    return bool(spoken) and spoken == normalize_spoken(spoken_prompt(card))
+
+
+def audio_drops_article(card: dict, meta: dict | None) -> bool:
+    if not card.get("article"):
+        return False
+    if not meta:
+        return True
+    spoken = str(meta.get("spoken") or "")
+    if spoken and normalize_spoken(spoken) == normalize_spoken(spoken_prompt(card)):
+        if meta.get("audioSource") != "lingua-libre":
+            return False
+        return not credit_matches_prompt(card, str(meta.get("audioCredit") or ""))
+    if meta.get("audioSource") == "lingua-libre":
+        return not credit_matches_prompt(card, str(meta.get("audioCredit") or ""))
+    # Neural clips generated before this fix used the bare headword.
+    return True
 
 
 def transcode_mp3(source: Path, dest: Path) -> None:
@@ -249,13 +293,21 @@ def credit_for(record: dict) -> str:
     return f"{title} — {artist} — {license_name} — {source}"
 
 
-async def process_card(card: dict, force: bool) -> dict:
+async def process_card(card: dict, force: bool, words_only: bool = False) -> dict:
     card_id = card["id"]
     word_path = AUDIO_DIR / f"{card_id}.mp3"
     example_path = AUDIO_DIR / f"{card_id}-ex.mp3"
     sidecar = AUDIO_DIR / f"{card_id}.json"
-    if word_path.exists() and example_path.exists() and sidecar.exists() and not force:
-        return json.loads(sidecar.read_text(encoding="utf-8"))
+    existing = json.loads(sidecar.read_text(encoding="utf-8")) if sidecar.exists() else None
+    stale_article = audio_drops_article(card, existing)
+    if (
+        word_path.exists()
+        and example_path.exists()
+        and sidecar.exists()
+        and not force
+        and not stale_article
+    ):
+        return existing or json.loads(sidecar.read_text(encoding="utf-8"))
 
     source = "edge-tts"
     credit = f"Neural TTS ({VOICE})"
@@ -277,10 +329,14 @@ async def process_card(card: dict, force: bool) -> dict:
         source = "edge-tts"
         credit = f"Neural TTS ({VOICE})"
 
-    await tts_to_mp3(str(card["example"]), example_path)
+    if words_only and example_path.exists():
+        pass
+    else:
+        await tts_to_mp3(str(card["example"]), example_path)
     meta = {
         "id": card_id,
         "french": card["french"],
+        "spoken": spoken_prompt(card),
         "audio": f"audio/fr/{card_id}.mp3",
         "audioExample": f"audio/fr/{card_id}-ex.mp3",
         "audioSource": source,
@@ -313,6 +369,7 @@ def write_attribution(found: dict[str, dict]) -> None:
     lines = [
         "French flashcards audio",
         "Human recordings come from Lingua Libre / Wikimedia Commons.",
+        "Noun cards keep a human recording only when it includes the article (la maison, l'eau).",
         "Other cards use free neural TTS (edge-tts, fr-FR-DeniseNeural) as a fallback.",
         "Example sentences are neural TTS.",
         "",
@@ -332,19 +389,29 @@ def write_attribution(found: dict[str, dict]) -> None:
     (AUDIO_DIR / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
 
 
-async def run(force: bool, only: list[str] | None) -> int:
+async def run(force: bool, only: list[str] | None, words_only: bool, repair_articles: bool) -> int:
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
     cards = [card for _, data in load_decks() for card in data["cards"]]
     if only:
         wanted = set(only)
         cards = [card for card in cards if card["id"] in wanted]
+    if repair_articles:
+        repaired = []
+        for card in cards:
+            sidecar = AUDIO_DIR / f"{card['id']}.json"
+            meta = json.loads(sidecar.read_text(encoding="utf-8")) if sidecar.exists() else None
+            if audio_drops_article(card, meta):
+                repaired.append(card)
+        cards = repaired
+        words_only = True
+        force = True
     found: dict[str, dict] = {}
     for index, card in enumerate(cards, start=1):
-        print(f"[{index}/{len(cards)}] {card['id']}: {card['french']}")
-        meta = await process_card(card, force)
+        print(f"[{index}/{len(cards)}] {card['id']}: {spoken_prompt(card)}")
+        meta = await process_card(card, force, words_only=words_only)
         found[card["id"]] = meta
         print(f"  -> {meta['audioSource']} ({meta['bytes']} bytes)")
-    if only:
+    if only or repair_articles:
         for sidecar in AUDIO_DIR.glob("*.json"):
             if sidecar.name == "summary.json":
                 continue
@@ -361,8 +428,14 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--only", nargs="*")
+    parser.add_argument("--words-only", action="store_true", help="Leave example-sentence MP3s unchanged.")
+    parser.add_argument(
+        "--repair-articles",
+        action="store_true",
+        help="Regenerate noun MP3s whose current recording drops the leading article.",
+    )
     args = parser.parse_args()
-    return asyncio.run(run(args.force, args.only))
+    return asyncio.run(run(args.force, args.only, args.words_only, args.repair_articles))
 
 
 if __name__ == "__main__":

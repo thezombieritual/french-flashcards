@@ -1,9 +1,10 @@
 {
   "id": "meals-couteau",
   "french": "couteau",
+  "spoken": "le couteau",
   "audio": "audio/fr/meals-couteau.mp3",
   "audioExample": "audio/fr/meals-couteau-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Bananax47-couteau.wav — Speaker: Bananax47 Recorder: Bananax47 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Bananax47-couteau.wav",
-  "bytes": 15997
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20699
 }

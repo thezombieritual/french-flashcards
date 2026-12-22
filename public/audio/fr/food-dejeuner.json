@@ -1,9 +1,10 @@
 {
   "id": "food-dejeuner",
   "french": "déjeuner",
+  "spoken": "le déjeuner",
   "audio": "audio/fr/food-dejeuner.mp3",
   "audioExample": "audio/fr/food-dejeuner-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Loumaju-déjeuner.wav — Speaker: Loumaju Recorder: Loumaju — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Loumaju-d%C3%A9jeuner.wav",
-  "bytes": 17695
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19131
 }

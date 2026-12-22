@@ -1,9 +1,10 @@
 {
   "id": "time-ete",
   "french": "été",
+  "spoken": "l'été",
   "audio": "audio/fr/time-ete.mp3",
   "audioExample": "audio/fr/time-ete-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Pamputt-été.wav — Speaker: Pamputt Recorder: Pamputt — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Pamputt-%C3%A9t%C3%A9.wav",
-  "bytes": 18217
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20829
 }

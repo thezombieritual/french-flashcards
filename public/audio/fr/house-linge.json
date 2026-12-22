@@ -1,9 +1,10 @@
 {
   "id": "house-linge",
   "french": "linge",
+  "spoken": "le linge",
   "audio": "audio/fr/house-linge.mp3",
   "audioExample": "audio/fr/house-linge-ex.mp3",
   "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Poslovitch-linge.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-linge.wav",
-  "bytes": 16911
+  "audioCredit": "LL-Q150 (fra)-Julien Baley-le linge.wav — Speaker: Julien Baley Recorder: Julien Baley — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Julien_Baley-le_linge.wav",
+  "bytes": 14690
 }

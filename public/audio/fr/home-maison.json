@@ -1,9 +1,10 @@
 {
   "id": "home-maison",
   "french": "maison",
+  "spoken": "la maison",
   "audio": "audio/fr/home-maison.mp3",
   "audioExample": "audio/fr/home-maison-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Aemines3-maison.wav — Speaker: Aemines3 Recorder: Aemines3 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines3-maison.wav",
-  "bytes": 17303
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19523
 }

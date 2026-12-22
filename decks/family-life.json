@@ -512,8 +512,8 @@
       "icon": "twemoji/1f9d1.svg",
       "audio": "audio/fr/people-ami.mp3",
       "audioExample": "audio/fr/people-ami-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Ʃouer-ami.wav — Speaker: Ʃouer Recorder: Ʃouer — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-%C6%A9ouer-ami.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "people-amie",
@@ -526,8 +526,8 @@
       "icon": "twemoji/1f469.svg",
       "audio": "audio/fr/people-amie.mp3",
       "audioExample": "audio/fr/people-amie-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-0x010C-amie.wav — Speaker: 0x010C Recorder: 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-amie.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-famille",
@@ -540,8 +540,8 @@
       "icon": "twemoji/1f46a.svg",
       "audio": "audio/fr/family-famille.mp3",
       "audioExample": "audio/fr/family-famille-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-famille.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-famille.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-femme",
@@ -554,8 +554,8 @@
       "icon": "twemoji/1f491.svg",
       "audio": "audio/fr/family-femme.mp3",
       "audioExample": "audio/fr/family-femme-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Mecanautes-femme.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-femme.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-mari",
@@ -568,8 +568,8 @@
       "icon": "twemoji/1f468.svg",
       "audio": "audio/fr/family-mari.mp3",
       "audioExample": "audio/fr/family-mari-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Loizbec-mari.wav — Speaker: Loizbec Recorder: Loizbec — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Loizbec-mari.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-mere",
@@ -583,7 +583,7 @@
       "audio": "audio/fr/family-mere.mp3",
       "audioExample": "audio/fr/family-mere-ex.mp3",
       "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Loizbec-mère.wav — Speaker: Loizbec Recorder: Loizbec — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Loizbec-m%C3%A8re.wav"
+      "audioCredit": "LL-Q150 (fra)-DenisdeShawi-la mère.wav — Speaker: DenisdeShawi Recorder: DenisdeShawi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DenisdeShawi-la_m%C3%A8re.wav"
     },
     {
       "id": "family-pere",
@@ -596,8 +596,8 @@
       "icon": "twemoji/1f468.svg",
       "audio": "audio/fr/family-pere.mp3",
       "audioExample": "audio/fr/family-pere-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Opsylac-père.wav — Speaker: Opsylac Recorder: Opsylac — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Opsylac-p%C3%A8re.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-parents",
@@ -610,8 +610,8 @@
       "icon": "twemoji/1f46b.svg",
       "audio": "audio/fr/family-parents.mp3",
       "audioExample": "audio/fr/family-parents-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Ben (Mathsou)-parents.wav — Speaker: Ben Recorder: Mathsou — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ben_(Mathsou)-parents.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-enfant",
@@ -624,8 +624,8 @@
       "icon": "twemoji/1f9d2.svg",
       "audio": "audio/fr/family-enfant.mp3",
       "audioExample": "audio/fr/family-enfant-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-XANA000-enfant.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-enfant.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-enfants",
@@ -638,8 +638,8 @@
       "icon": "twemoji/1f466.svg",
       "audio": "audio/fr/family-enfants.mp3",
       "audioExample": "audio/fr/family-enfants-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Mecanautes-enfants.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-enfants.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-fils",
@@ -652,8 +652,8 @@
       "icon": "twemoji/1f466.svg",
       "audio": "audio/fr/family-fils.mp3",
       "audioExample": "audio/fr/family-fils-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-fils.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-fils.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-fille",
@@ -666,8 +666,8 @@
       "icon": "twemoji/1f467.svg",
       "audio": "audio/fr/family-fille.mp3",
       "audioExample": "audio/fr/family-fille-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Lunagrouh-fille.wav — Speaker: Lunagrouh Recorder: Lunagrouh — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lunagrouh-fille.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-bebe",
@@ -680,8 +680,8 @@
       "icon": "twemoji/1f476.svg",
       "audio": "audio/fr/family-bebe.mp3",
       "audioExample": "audio/fr/family-bebe-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-DSwissK-bébé.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-b%C3%A9b%C3%A9.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-frere",
@@ -694,8 +694,8 @@
       "icon": "twemoji/1f466.svg",
       "audio": "audio/fr/family-frere.mp3",
       "audioExample": "audio/fr/family-frere-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Helenou66-frère.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-fr%C3%A8re.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-soeur",
@@ -708,8 +708,8 @@
       "icon": "twemoji/1f467.svg",
       "audio": "audio/fr/family-soeur.mp3",
       "audioExample": "audio/fr/family-soeur-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Lunagrouh-sœur.wav — Speaker: Lunagrouh Recorder: Lunagrouh — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lunagrouh-s%C5%93ur.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-grand-mere",
@@ -722,8 +722,8 @@
       "icon": "twemoji/1f475.svg",
       "audio": "audio/fr/family-grand-mere.mp3",
       "audioExample": "audio/fr/family-grand-mere-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-WikiLucas00-grand-mère.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-grand-m%C3%A8re.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-grand-pere",
@@ -736,8 +736,8 @@
       "icon": "twemoji/1f474.svg",
       "audio": "audio/fr/family-grand-pere.mp3",
       "audioExample": "audio/fr/family-grand-pere-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-grand-père.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-grand-p%C3%A8re.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-grands-parents",
@@ -750,8 +750,8 @@
       "icon": "twemoji/1f9d3.svg",
       "audio": "audio/fr/family-grands-parents.mp3",
       "audioExample": "audio/fr/family-grands-parents-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Pamputt-grands-parents.wav — Speaker: Pamputt Recorder: Pamputt — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Pamputt-grands-parents.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-oncle",
@@ -764,8 +764,8 @@
       "icon": "twemoji/1f468.svg",
       "audio": "audio/fr/family-oncle.mp3",
       "audioExample": "audio/fr/family-oncle-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-oncle.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-oncle.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-tante",
@@ -778,8 +778,8 @@
       "icon": "twemoji/1f469.svg",
       "audio": "audio/fr/family-tante.mp3",
       "audioExample": "audio/fr/family-tante-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Fhala.K-tante.wav — Speaker: Fhala.K Recorder: Fhala.K — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Fhala.K-tante.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-cousin",
@@ -792,8 +792,8 @@
       "icon": "twemoji/1f9d1.svg",
       "audio": "audio/fr/family-cousin.mp3",
       "audioExample": "audio/fr/family-cousin-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Guilhelma-cousin.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-cousin.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-cousine",
@@ -806,8 +806,8 @@
       "icon": "twemoji/1f469.svg",
       "audio": "audio/fr/family-cousine.mp3",
       "audioExample": "audio/fr/family-cousine-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-cousine.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-cousine.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-neveu",
@@ -820,8 +820,8 @@
       "icon": "twemoji/1f466.svg",
       "audio": "audio/fr/family-neveu.mp3",
       "audioExample": "audio/fr/family-neveu-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Helenou66-neveu.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-neveu.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "family-niece",
@@ -834,8 +834,8 @@
       "icon": "twemoji/1f467.svg",
       "audio": "audio/fr/family-niece.mp3",
       "audioExample": "audio/fr/family-niece-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Selakant-nièce.wav — Speaker: Selakant Recorder: Selakant — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Selakant-ni%C3%A8ce.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-maison",
@@ -850,8 +850,8 @@
       "photoCredit": "Litecon AAC House Exterior.jpg — Amon-Litecon — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Litecon_AAC_House_Exterior.jpg",
       "audio": "audio/fr/home-maison.mp3",
       "audioExample": "audio/fr/home-maison-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines3-maison.wav — Speaker: Aemines3 Recorder: Aemines3 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines3-maison.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-appartement",
@@ -866,8 +866,8 @@
       "photoCredit": "Pink apartment building facade, Rio de Janeiro.jpg — Wilfredo Rodríguez (Wilfredor) — CC0 — https://commons.wikimedia.org/wiki/File:Pink_apartment_building_facade,_Rio_de_Janeiro.jpg",
       "audio": "audio/fr/home-appartement.mp3",
       "audioExample": "audio/fr/home-appartement-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Althea81-appartement.wav — Speaker: Althea81 Recorder: Althea81 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Althea81-appartement.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-chambre",
@@ -883,7 +883,7 @@
       "audio": "audio/fr/home-chambre.mp3",
       "audioExample": "audio/fr/home-chambre-ex.mp3",
       "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines2-chambre.wav — Speaker: Aemines2 Recorder: Aemines2 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines2-chambre.wav"
+      "audioCredit": "LL-Q150 (fra)-Aurore1212121-La chambre.wav — Speaker: Aurore1212121 Recorder: Aurore1212121 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aurore1212121-La_chambre.wav"
     },
     {
       "id": "home-salon",
@@ -898,8 +898,8 @@
       "photoCredit": "Stylish living room features a comfortable gray sofa and wooden paneling under a high ceiling.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Stylish_living_room_features_a_comfortable_gray_sofa_and_wooden_paneling_under_a_high_ceiling.jpg",
       "audio": "audio/fr/home-salon.mp3",
       "audioExample": "audio/fr/home-salon-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-salon.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-salon.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-cuisine",
@@ -914,8 +914,8 @@
       "photoCredit": "Home Kitchen in Belize City, 1975 Stove.jpg — Infrogmation of New Orleans — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Home_Kitchen_in_Belize_City,_1975_Stove.jpg",
       "audio": "audio/fr/home-cuisine.mp3",
       "audioExample": "audio/fr/home-cuisine-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Bananax47-cuisine.wav — Speaker: Bananax47 Recorder: Bananax47 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Bananax47-cuisine.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-salle-de-bain",
@@ -930,8 +930,8 @@
       "photoCredit": "Fin bathroom in Fin garden, Kashan, Iran.jpg — Amir Pashaei — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Fin_bathroom_in_Fin_garden,_Kashan,_Iran.jpg",
       "audio": "audio/fr/home-salle-de-bain.mp3",
       "audioExample": "audio/fr/home-salle-de-bain-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Lyokoï-salle de bain.wav — Speaker: Lyokoï Recorder: Lyokoï — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lyoko%C3%AF-salle_de_bain.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-toilettes",
@@ -946,8 +946,8 @@
       "photoCredit": "Premier Inn bathroom toilet, Horsham, West Sussex.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Premier_Inn_bathroom_toilet,_Horsham,_West_Sussex.jpg",
       "audio": "audio/fr/home-toilettes.mp3",
       "audioExample": "audio/fr/home-toilettes-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Justforoc-toilettes.wav — Speaker: Justforoc Recorder: Justforoc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Justforoc-toilettes.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-douche",
@@ -962,8 +962,8 @@
       "photoCredit": "Maple Street, Carrollton, New Orleans - Bathroom Cabinet and Shower Curtain.jpg — Infrogmation of New Orleans — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Maple_Street,_Carrollton,_New_Orleans_-_Bathroom_Cabinet_and_Shower_Curtain.jpg",
       "audio": "audio/fr/home-douche.mp3",
       "audioExample": "audio/fr/home-douche-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-douche.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-douche.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-jardin",
@@ -978,8 +978,8 @@
       "photoCredit": "StateLibQld 2 170015 Backyard garden patch with a mixture of vegetables and flowers, Brisbane, 1912.jpg — Ball, L. C. — Public domain — https://commons.wikimedia.org/wiki/File:StateLibQld_2_170015_Backyard_garden_patch_with_a_mixture_of_vegetables_and_flowers,_Brisbane,_1912.jpg",
       "audio": "audio/fr/home-jardin.mp3",
       "audioExample": "audio/fr/home-jardin-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Antochkat-jardin.wav — Speaker: Antochkat Recorder: Antochkat — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Antochkat-jardin.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-porte",
@@ -994,8 +994,8 @@
       "photoCredit": "Front door refinishing.jpg — Brian C Murray — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Front_door_refinishing.jpg",
       "audio": "audio/fr/home-porte.mp3",
       "audioExample": "audio/fr/home-porte-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines6-porte.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-porte.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-fenetre",
@@ -1010,8 +1010,8 @@
       "photoCredit": "Wooden house (window shutters), Riga.jpg — Photograph: Radomianin — Public domain — https://commons.wikimedia.org/wiki/File:Wooden_house_(window_shutters),_Riga.jpg",
       "audio": "audio/fr/home-fenetre.mp3",
       "audioExample": "audio/fr/home-fenetre-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines3-fenêtre.wav — Speaker: Aemines3 Recorder: Aemines3 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines3-fen%C3%AAtre.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-table",
@@ -1027,7 +1027,7 @@
       "audio": "audio/fr/home-table.mp3",
       "audioExample": "audio/fr/home-table-ex.mp3",
       "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Helenou66-table.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-table.wav"
+      "audioCredit": "LL-Q150 (fra)-Aurore1212121-La table.wav — Speaker: Aurore1212121 Recorder: Aurore1212121 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aurore1212121-La_table.wav"
     },
     {
       "id": "home-chaise",
@@ -1043,7 +1043,7 @@
       "audio": "audio/fr/home-chaise.mp3",
       "audioExample": "audio/fr/home-chaise-ex.mp3",
       "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Helenou66-chaise.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-chaise.wav"
+      "audioCredit": "LL-Q150 (fra)-Aurore1212121-La chaise.wav — Speaker: Aurore1212121 Recorder: Aurore1212121 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aurore1212121-La_chaise.wav"
     },
     {
       "id": "home-lit",
@@ -1059,7 +1059,7 @@
       "audio": "audio/fr/home-lit.mp3",
       "audioExample": "audio/fr/home-lit-ex.mp3",
       "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines2-lit.wav — Speaker: Aemines2 Recorder: Aemines2 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines2-lit.wav"
+      "audioCredit": "LL-Q150 (fra)-Aurore1212121-Le lit.wav — Speaker: Aurore1212121 Recorder: Aurore1212121 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aurore1212121-Le_lit.wav"
     },
     {
       "id": "home-canape",
@@ -1074,8 +1074,8 @@
       "photoCredit": "Couch-furniture-living-room-sofa (24300293356).jpg — www.Pixel.la Free Stock Photos — CC0 — https://commons.wikimedia.org/wiki/File:Couch-furniture-living-room-sofa_(24300293356).jpg",
       "audio": "audio/fr/home-canape.mp3",
       "audioExample": "audio/fr/home-canape-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Baptiste C. (BiblioCanet66)-canapé.wav — Speaker: Baptiste C. Recorder: BiblioCanet66 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Baptiste_C._(BiblioCanet66)-canap%C3%A9.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-lampe",
@@ -1090,8 +1090,8 @@
       "photoCredit": "Postmodern children's ceramic table lamp with light bulb, unknown designer, 2024, ceramic, polyvinyl chloride, copper, linen, 26 X 12.5 X 12.5 cm, at Zara Home in the ParkLake Mall in Bucharest.jpg — Neoclassicism Enthusiast — CC0 — https://commons.wikimedia.org/wiki/File:Postmodern_children%27s_ceramic_table_lamp_with_light_bulb,_unknown_designer,_2024,_ceramic,_polyvinyl_chloride,_copper,_linen,_26_X_12.5_X_12.5_cm,_at_Zara_Home_in_the_ParkLake_Mall_in_Bucharest.jpg",
       "audio": "audio/fr/home-lampe.mp3",
       "audioExample": "audio/fr/home-lampe-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines2-lampe.wav — Speaker: Aemines2 Recorder: Aemines2 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines2-lampe.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-cle",
@@ -1106,8 +1106,8 @@
       "photoCredit": "A key is inserted in a door lock.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:A_key_is_inserted_in_a_door_lock.jpg",
       "audio": "audio/fr/home-cle.mp3",
       "audioExample": "audio/fr/home-cle-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Helenou66-clé.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-cl%C3%A9.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-escalier",
@@ -1122,8 +1122,8 @@
       "photoCredit": "Indoor staircase of Casa Tribunal de Patnongon - 2.jpg — Office of Senator Loren Legarda — Public domain — https://commons.wikimedia.org/wiki/File:Indoor_staircase_of_Casa_Tribunal_de_Patnongon_-_2.jpg",
       "audio": "audio/fr/home-escalier.mp3",
       "audioExample": "audio/fr/home-escalier-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines6-escalier.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-escalier.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-balcon",
@@ -1138,8 +1138,8 @@
       "photoCredit": "Apartment balconies and promenade at Broadstairs Kent England.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Apartment_balconies_and_promenade_at_Broadstairs_Kent_England.jpg",
       "audio": "audio/fr/home-balcon.mp3",
       "audioExample": "audio/fr/home-balcon-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Fabricio Cardenas (Culex)-balcon.wav — Speaker: Fabricio Cardenas Recorder: Culex — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Fabricio_Cardenas_(Culex)-balcon.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-frigo",
@@ -1155,8 +1155,8 @@
       "photoCredit": "Whirlpool Stainless Steel Refrigerator - Kitchen Appliances (53075130097).jpg — Tony Webster — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Whirlpool_Stainless_Steel_Refrigerator_-_Kitchen_Appliances_(53075130097).jpg",
       "audio": "audio/fr/home-frigo.mp3",
       "audioExample": "audio/fr/home-frigo-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-réfrigérateur.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-r%C3%A9frig%C3%A9rateur.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-four",
@@ -1171,8 +1171,8 @@
       "photoCredit": "Castle de Haar (1892-1913) 09 - Kitchen - Oven heated on coal.jpg — Txllxt TxllxT — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Castle_de_Haar_(1892-1913)_09_-_Kitchen_-_Oven_heated_on_coal.jpg",
       "audio": "audio/fr/home-four.mp3",
       "audioExample": "audio/fr/home-four-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines4-four.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-four.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "home-evier",
@@ -1187,8 +1187,8 @@
       "photoCredit": "Messy kitchen sink.jpg — W.carter — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Messy_kitchen_sink.jpg",
       "audio": "audio/fr/home-evier.mp3",
       "audioExample": "audio/fr/home-evier-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-LoquaxFR-évier.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-%C3%A9vier.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-eau",
@@ -1203,8 +1203,8 @@
       "photoCredit": "Boy drinks water from glass in a cozy home environment.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Boy_drinks_water_from_glass_in_a_cozy_home_environment.jpg",
       "audio": "audio/fr/food-eau.mp3",
       "audioExample": "audio/fr/food-eau-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-XANA000-eau.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-eau.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-pain",
@@ -1219,8 +1219,8 @@
       "photoCredit": "Vegan no-knead whole wheat bread loaf, sliced, September 2010.jpg — Veganbaking.net — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Vegan_no-knead_whole_wheat_bread_loaf,_sliced,_September_2010.jpg",
       "audio": "audio/fr/food-pain.mp3",
       "audioExample": "audio/fr/food-pain-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines1-pain.wav — Speaker: Aemines1 Recorder: Aemines1 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines1-pain.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-lait",
@@ -1235,8 +1235,8 @@
       "photoCredit": "A glass of milk.jpg — Ngophuongthanh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_glass_of_milk.jpg",
       "audio": "audio/fr/food-lait.mp3",
       "audioExample": "audio/fr/food-lait-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines6-lait.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-lait.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-cafe",
@@ -1251,8 +1251,8 @@
       "photoCredit": "A small cup of coffee.JPG — Julius Schorzman — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG",
       "audio": "audio/fr/food-cafe.mp3",
       "audioExample": "audio/fr/food-cafe-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines5-café.wav — Speaker: Aemines5 Recorder: Aemines5 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines5-caf%C3%A9.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-the",
@@ -1267,8 +1267,8 @@
       "photoCredit": "Cup of black tea.JPG — AntanO — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Cup_of_black_tea.JPG",
       "audio": "audio/fr/food-the.mp3",
       "audioExample": "audio/fr/food-the-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-DSwissK-thé.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-th%C3%A9.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-vin",
@@ -1283,8 +1283,8 @@
       "photoCredit": "Red Wine Glass.jpg — André Karwath aka Aka — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Red_Wine_Glass.jpg",
       "audio": "audio/fr/food-vin.mp3",
       "audioExample": "audio/fr/food-vin-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-LoquaxFR-vin.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-vin.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-fromage",
@@ -1299,8 +1299,8 @@
       "photoCredit": "Camembert.jpg — Unknown — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Camembert.jpg",
       "audio": "audio/fr/food-fromage.mp3",
       "audioExample": "audio/fr/food-fromage-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-fromage.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-fromage.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-pomme",
@@ -1315,8 +1315,8 @@
       "photoCredit": "Red Apple.jpg — Abhijit Tembhekar from Mumbai, India — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Red_Apple.jpg",
       "audio": "audio/fr/food-pomme.mp3",
       "audioExample": "audio/fr/food-pomme-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Hazealiotrope-pomme.wav — Speaker: Hazealiotrope Recorder: Hazealiotrope — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Hazealiotrope-pomme.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-banane",
@@ -1331,8 +1331,8 @@
       "photoCredit": "Cavendish banana from Maracaibo.jpg — Wilfredo Rodríguez (Wilfredor) — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Cavendish_banana_from_Maracaibo.jpg",
       "audio": "audio/fr/food-banane.mp3",
       "audioExample": "audio/fr/food-banane-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines6-banane.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-banane.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-orange",
@@ -1347,8 +1347,8 @@
       "photoCredit": "Oranges - whole-halved-segment.jpg — Ivar Leidus — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
       "audio": "audio/fr/food-orange.mp3",
       "audioExample": "audio/fr/food-orange-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines1-orange.wav — Speaker: Aemines1 Recorder: Aemines1 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines1-orange.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-oeuf",
@@ -1363,8 +1363,8 @@
       "photoCredit": "Chicken Egg without Eggshell 5859.jpg — Biswarup Ganguly — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Chicken_Egg_without_Eggshell_5859.jpg",
       "audio": "audio/fr/food-oeuf.mp3",
       "audioExample": "audio/fr/food-oeuf-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Mecanautes-œuf.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-%C5%93uf.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-viande",
@@ -1379,8 +1379,8 @@
       "photoCredit": "SZ 深圳 Shenzhen 光明新區 Guangming N 次方公園商場 N Square Park Mall shop 聖琼韓式烤肉自助餐廳 Saint Joan Korean Barbecue Beef Buffet Restaurant raw meat November 2025 R12S 09.jpg — BEien Sahwo TAoo MMP — CC0 — https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E6%96%B0%E5%8D%80_Guangming_N_%E6%AC%A1%E6%96%B9%E5%85%AC%E5%9C%92%E5%95%86%E5%A0%B4_N_Square_Park_Mall_shop_%E8%81%96%E7%90%BC%E9%9F%93%E5%BC%8F%E7%83%A4%E8%82%89%E8%87%AA%E5%8A%A9%E9%A4%90%E5%BB%B3_Saint_Joan_Korean_Barbecue_Beef_Buffet_Restaurant_raw_meat_November_2025_R12S_09.jpg",
       "audio": "audio/fr/food-viande.mp3",
       "audioExample": "audio/fr/food-viande-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Johanboss-viande.wav — Speaker: Johanboss Recorder: Johanboss — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Johanboss-viande.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-poulet",
@@ -1395,8 +1395,8 @@
       "photoCredit": "Max's Roasted Chicken - Evan Swigart.jpg — Evan Swigart from Chicago, USA — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg",
       "audio": "audio/fr/food-poulet.mp3",
       "audioExample": "audio/fr/food-poulet-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Mathsou-poulet.wav — Speaker: Mathsou Recorder: Mathsou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mathsou-poulet.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-poisson",
@@ -1411,8 +1411,8 @@
       "photoCredit": "Seasoned Rice with Whole Fish and Green stew.jpg — Johnnybam — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Seasoned_Rice_with_Whole_Fish_and_Green_stew.jpg",
       "audio": "audio/fr/food-poisson.mp3",
       "audioExample": "audio/fr/food-poisson-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines4-poisson.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-poisson.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-riz",
@@ -1427,8 +1427,8 @@
       "photoCredit": "Bowl of Cooked Brown Rice.jpg — Ceeseven — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bowl_of_Cooked_Brown_Rice.jpg",
       "audio": "audio/fr/food-riz.mp3",
       "audioExample": "audio/fr/food-riz-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Exilexi-riz.wav — Speaker: Exilexi Recorder: Exilexi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Exilexi-riz.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-pates",
@@ -1443,8 +1443,8 @@
       "photoCredit": "A plate of red sauce pasta.jpg — Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks! — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_plate_of_red_sauce_pasta.jpg",
       "audio": "audio/fr/food-pates.mp3",
       "audioExample": "audio/fr/food-pates-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-pâtes.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-p%C3%A2tes.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-soupe",
@@ -1459,8 +1459,8 @@
       "photoCredit": "Soup Bowl MET DP258773.jpg — Union Porcelain Works — CC0 — https://commons.wikimedia.org/wiki/File:Soup_Bowl_MET_DP258773.jpg",
       "audio": "audio/fr/food-soupe.mp3",
       "audioExample": "audio/fr/food-soupe-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-soupe.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-soupe.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-salade",
@@ -1475,8 +1475,8 @@
       "photoCredit": "Green Salad - Flat Iron 2026-02-24.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Green_Salad_-_Flat_Iron_2026-02-24.jpg",
       "audio": "audio/fr/food-salade.mp3",
       "audioExample": "audio/fr/food-salade-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Fhala.K-salade.wav — Speaker: Fhala.K Recorder: Fhala.K — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Fhala.K-salade.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-gateau",
@@ -1491,8 +1491,8 @@
       "photoCredit": "A slice of birthday cake.jpg — Kskhh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_slice_of_birthday_cake.jpg",
       "audio": "audio/fr/food-gateau.mp3",
       "audioExample": "audio/fr/food-gateau-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-GrandCelinien-gâteau.wav — Speaker: GrandCelinien Recorder: GrandCelinien — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-GrandCelinien-g%C3%A2teau.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-sucre",
@@ -1507,8 +1507,8 @@
       "photoCredit": "Bowl of white sugar without background.jpg — Douglas P Perkins — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Bowl_of_white_sugar_without_background.jpg",
       "audio": "audio/fr/food-sucre.mp3",
       "audioExample": "audio/fr/food-sucre-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Justforoc-sucre.wav — Speaker: Justforoc Recorder: Justforoc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Justforoc-sucre.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-sel",
@@ -1523,8 +1523,8 @@
       "photoCredit": "Salt shaker on white background.jpg — Dubravko Sorić SoraZG on Flickr — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Salt_shaker_on_white_background.jpg",
       "audio": "audio/fr/food-sel.mp3",
       "audioExample": "audio/fr/food-sel-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-WikiLucas00-sel.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-sel.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-beurre",
@@ -1539,8 +1539,8 @@
       "photoCredit": "Butter dish.jpg — The Digital Pimp — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Butter_dish.jpg",
       "audio": "audio/fr/food-beurre.mp3",
       "audioExample": "audio/fr/food-beurre-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Axel toualy-beurre.wav — Speaker: Axel toualy Recorder: Axel toualy — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Axel_toualy-beurre.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-petit-dejeuner",
@@ -1556,8 +1556,8 @@
       "photoCredit": "Coffee, croissants, and jam on a plate with cookies on a table during breakfast time in a cozy setting.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Coffee,_croissants,_and_jam_on_a_plate_with_cookies_on_a_table_during_breakfast_time_in_a_cozy_setting.jpg",
       "audio": "audio/fr/food-petit-dejeuner.mp3",
       "audioExample": "audio/fr/food-petit-dejeuner-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Lyokoï-petit-déjeuner.wav — Speaker: Lyokoï Recorder: Lyokoï — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lyoko%C3%AF-petit-d%C3%A9jeuner.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-dejeuner",
@@ -1573,8 +1573,8 @@
       "photoCredit": "Wardsplatelunch.jpg — christian razukas from Honolulu, Hawaii — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Wardsplatelunch.jpg",
       "audio": "audio/fr/food-dejeuner.mp3",
       "audioExample": "audio/fr/food-dejeuner-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Loumaju-déjeuner.wav — Speaker: Loumaju Recorder: Loumaju — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Loumaju-d%C3%A9jeuner.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-diner",
@@ -1590,8 +1590,8 @@
       "photoCredit": "Full Argentine meal with hamburgers, chicken burger-style sandwiches, french fries, and pickled gherkins on a set dinner table.jpg — Horacio Cambeiro — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Full_Argentine_meal_with_hamburgers,_chicken_burger-style_sandwiches,_french_fries,_and_pickled_gherkins_on_a_set_dinner_table.jpg",
       "audio": "audio/fr/food-diner.mp3",
       "audioExample": "audio/fr/food-diner-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-LoquaxFR-dîner.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-d%C3%AEner.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-repas",
@@ -1606,8 +1606,8 @@
       "photoCredit": "Dinner meal MyPlate 20210810-FNS-UNC-0016.jpg — U.S. Department of Agriculture — Public domain — https://commons.wikimedia.org/wiki/File:Dinner_meal_MyPlate_20210810-FNS-UNC-0016.jpg",
       "audio": "audio/fr/food-repas.mp3",
       "audioExample": "audio/fr/food-repas-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-LoquaxFR-repas.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-repas.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-faim",
@@ -1664,8 +1664,8 @@
       "photoCredit": "HK 北角 North Point 長康街 Cheung Hong Street 明星海鮮酒家 Star Seafood Restaurant food bill Receipt night March 2019 SSG.jpg — KM francois Georges Pierre — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HK_%E5%8C%97%E8%A7%92_North_Point_%E9%95%B7%E5%BA%B7%E8%A1%97_Cheung_Hong_Street_%E6%98%8E%E6%98%9F%E6%B5%B7%E9%AE%AE%E9%85%92%E5%AE%B6_Star_Seafood_Restaurant_food_bill_Receipt_night_March_2019_SSG.jpg",
       "audio": "audio/fr/food-addition.mp3",
       "audioExample": "audio/fr/food-addition-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Lepticed7-addition.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-addition.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-a-table",
@@ -2001,7 +2001,7 @@
       "audio": "audio/fr/time-matin.mp3",
       "audioExample": "audio/fr/time-matin-ex.mp3",
       "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Lepticed7-matin.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-matin.wav"
+      "audioCredit": "LL-Q150 (fra)-Jules78120-Le Matin.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-Le_Matin.wav"
     },
     {
       "id": "time-apres-midi",
@@ -2014,8 +2014,8 @@
       "icon": "twemoji/2600.svg",
       "audio": "audio/fr/time-apres-midi.mp3",
       "audioExample": "audio/fr/time-apres-midi-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Helenou66-après-midi.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-apr%C3%A8s-midi.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-soir",
@@ -2028,8 +2028,8 @@
       "icon": "twemoji/1f307.svg",
       "audio": "audio/fr/time-soir.mp3",
       "audioExample": "audio/fr/time-soir-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Jules78120-soir.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-soir.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-maintenant",
@@ -2084,8 +2084,8 @@
       "icon": "twemoji/1f4c6.svg",
       "audio": "audio/fr/time-semaine.mp3",
       "audioExample": "audio/fr/time-semaine-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-LoquaxFR-semaine.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-semaine.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-weekend",
@@ -2098,8 +2098,8 @@
       "icon": "twemoji/1f3d6.svg",
       "audio": "audio/fr/time-weekend.mp3",
       "audioExample": "audio/fr/time-weekend-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Guilhelma-week-end.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-week-end.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-mois",
@@ -2112,8 +2112,8 @@
       "icon": "twemoji/1f5d3.svg",
       "audio": "audio/fr/time-mois.mp3",
       "audioExample": "audio/fr/time-mois-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-mois.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-mois.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-annee",
@@ -2126,8 +2126,8 @@
       "icon": "twemoji/1f386.svg",
       "audio": "audio/fr/time-annee.mp3",
       "audioExample": "audio/fr/time-annee-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Jules78120-année.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-ann%C3%A9e.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "verb-etre",

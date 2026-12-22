@@ -1,9 +1,10 @@
 {
   "id": "home-chambre",
   "french": "chambre",
+  "spoken": "la chambre",
   "audio": "audio/fr/home-chambre.mp3",
   "audioExample": "audio/fr/home-chambre-ex.mp3",
   "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Aemines2-chambre.wav — Speaker: Aemines2 Recorder: Aemines2 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines2-chambre.wav",
-  "bytes": 16650
+  "audioCredit": "LL-Q150 (fra)-Aurore1212121-La chambre.wav — Speaker: Aurore1212121 Recorder: Aurore1212121 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aurore1212121-La_chambre.wav",
+  "bytes": 30234
 }

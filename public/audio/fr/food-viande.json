@@ -1,9 +1,10 @@
 {
   "id": "food-viande",
   "french": "viande",
+  "spoken": "la viande",
   "audio": "audio/fr/food-viande.mp3",
   "audioExample": "audio/fr/food-viande-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Johanboss-viande.wav — Speaker: Johanboss Recorder: Johanboss — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Johanboss-viande.wav",
-  "bytes": 17172
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19915
 }

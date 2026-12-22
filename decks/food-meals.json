@@ -18,8 +18,8 @@
       "photoCredit": "A vibrant assortment of fresh vegetables.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:A_vibrant_assortment_of_fresh_vegetables.jpg",
       "audio": "audio/fr/meals-legume.mp3",
       "audioExample": "audio/fr/meals-legume-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines6-légume.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-l%C3%A9gume.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-carotte",
@@ -34,8 +34,8 @@
       "photoCredit": "Carrots of many colors.jpg — Stephen Ausmus — Public domain — https://commons.wikimedia.org/wiki/File:Carrots_of_many_colors.jpg",
       "audio": "audio/fr/meals-carotte.mp3",
       "audioExample": "audio/fr/meals-carotte-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines5-carotte.wav — Speaker: Aemines5 Recorder: Aemines5 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines5-carotte.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-tomate",
@@ -50,8 +50,8 @@
       "photoCredit": "Tomato plant 2026 G2.jpg — George Chernilevsky — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Tomato_plant_2026_G2.jpg",
       "audio": "audio/fr/meals-tomate.mp3",
       "audioExample": "audio/fr/meals-tomate-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-tomate.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-tomate.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-pomme-de-terre",
@@ -66,8 +66,8 @@
       "photoCredit": "HK WC 灣仔道 Road market shop vegetable potato night October 2023 R12S.jpg — Samsing Haui MAENMIN Haujng — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HK_WC_%E7%81%A3%E4%BB%94%E9%81%93_Road_market_shop_vegetable_potato_night_October_2023_R12S.jpg",
       "audio": "audio/fr/meals-pomme-de-terre.mp3",
       "audioExample": "audio/fr/meals-pomme-de-terre-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-C. (Hildepont)-pomme de terre.wav — Speaker: C. Recorder: Hildepont — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-C._(Hildepont)-pomme_de_terre.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-oignon",
@@ -82,8 +82,8 @@
       "photoCredit": "Mixed onions.jpg — Colin — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg",
       "audio": "audio/fr/meals-oignon.mp3",
       "audioExample": "audio/fr/meals-oignon-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-WikiLucas00-oignon.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-oignon.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-ail",
@@ -98,8 +98,8 @@
       "photoCredit": "Garlic bulbs and cloves.jpg — Ivar Leidus — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg",
       "audio": "audio/fr/meals-ail.mp3",
       "audioExample": "audio/fr/meals-ail-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Helenou66-ail.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-ail.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-champignon",
@@ -114,8 +114,8 @@
       "photoCredit": "Dried mushrooms.jpg — André Karwath aka Aka — CC BY-SA 2.5 — https://commons.wikimedia.org/wiki/File:Dried_mushrooms.jpg",
       "audio": "audio/fr/meals-champignon.mp3",
       "audioExample": "audio/fr/meals-champignon-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-0x010C-champignon.wav — Speaker: 0x010C Recorder: 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-champignon.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-fraise",
@@ -130,8 +130,8 @@
       "photoCredit": "Strawberry-10.jpg — 些細な日常 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Strawberry-10.jpg",
       "audio": "audio/fr/meals-fraise.mp3",
       "audioExample": "audio/fr/meals-fraise-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-fraise.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-fraise.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-raisin",
@@ -146,8 +146,8 @@
       "photoCredit": "Javier shows part of the grape harvest in his Lysekil vineyard 1 - cropped.jpg — W.carter — CC0 — https://commons.wikimedia.org/wiki/File:Javier_shows_part_of_the_grape_harvest_in_his_Lysekil_vineyard_1_-_cropped.jpg",
       "audio": "audio/fr/meals-raisin.mp3",
       "audioExample": "audio/fr/meals-raisin-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-raisin.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-raisin.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-citron",
@@ -162,8 +162,8 @@
       "photoCredit": "Lemon.jpg — André Karwath aka Aka — CC BY-SA 2.5 — https://commons.wikimedia.org/wiki/File:Lemon.jpg",
       "audio": "audio/fr/meals-citron.mp3",
       "audioExample": "audio/fr/meals-citron-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Fhala.K-citron.wav — Speaker: Fhala.K Recorder: Fhala.K — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Fhala.K-citron.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-jus",
@@ -178,8 +178,8 @@
       "photoCredit": "Orange juice in the glass flask.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Orange_juice_in_the_glass_flask.jpg",
       "audio": "audio/fr/meals-jus.mp3",
       "audioExample": "audio/fr/meals-jus-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Bananax47-jus.wav — Speaker: Bananax47 Recorder: Bananax47 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Bananax47-jus.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-biere",
@@ -194,8 +194,8 @@
       "photoCredit": "Beer and pizza on display in a restaurant on a rustic table with focus on the glass of beer.jpg — Nenad Stojkovic — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Beer_and_pizza_on_display_in_a_restaurant_on_a_rustic_table_with_focus_on_the_glass_of_beer.jpg",
       "audio": "audio/fr/meals-biere.mp3",
       "audioExample": "audio/fr/meals-biere-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Phmavipe-bière.wav — Speaker: Phmavipe Recorder: Phmavipe — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Phmavipe-bi%C3%A8re.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-miel",
@@ -210,8 +210,8 @@
       "photoCredit": "Three French monofloral honey jars.jpg — Hayden Soloviev — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Three_French_monofloral_honey_jars.jpg",
       "audio": "audio/fr/meals-miel.mp3",
       "audioExample": "audio/fr/meals-miel-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-miel.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-miel.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-jambon",
@@ -226,8 +226,8 @@
       "photoCredit": "Sliced cooked ham.jpg — Anna.Massini — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Sliced_cooked_ham.jpg",
       "audio": "audio/fr/meals-jambon.mp3",
       "audioExample": "audio/fr/meals-jambon-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-LoquaxFR-jambon.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-jambon.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-huile",
@@ -242,8 +242,8 @@
       "photoCredit": "Olive oil bottle Bertolli Riserva Premium.jpg — Badagnani (talk) — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Olive_oil_bottle_Bertolli_Riserva_Premium.jpg",
       "audio": "audio/fr/meals-huile.mp3",
       "audioExample": "audio/fr/meals-huile-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Bananax47-huile.wav — Speaker: Bananax47 Recorder: Bananax47 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Bananax47-huile.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-poivre",
@@ -258,8 +258,8 @@
       "photoCredit": "Black peppercorns gn.jpg — Gnangcomapp — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Black_peppercorns_gn.jpg",
       "audio": "audio/fr/meals-poivre.mp3",
       "audioExample": "audio/fr/meals-poivre-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Helenou66-poivre.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-poivre.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-chocolat",
@@ -274,8 +274,8 @@
       "photoCredit": "Green and Black's dark chocolate bar 2.jpg — Mx. Granger — CC0 — https://commons.wikimedia.org/wiki/File:Green_and_Black%27s_dark_chocolate_bar_2.jpg",
       "audio": "audio/fr/meals-chocolat.mp3",
       "audioExample": "audio/fr/meals-chocolat-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Ekane-chocolat.wav — Speaker: Ekane Recorder: Ekane — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ekane-chocolat.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-glace",
@@ -290,8 +290,8 @@
       "photoCredit": "Ice cream and coffee as dessert.jpg — JIP — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ice_cream_and_coffee_as_dessert.jpg",
       "audio": "audio/fr/meals-glace.mp3",
       "audioExample": "audio/fr/meals-glace-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-LuneMarine (DSwissK)-glace.wav — Speaker: LuneMarine Recorder: DSwissK — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LuneMarine_(DSwissK)-glace.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-croissant",
@@ -306,8 +306,8 @@
       "photoCredit": "Photography by David Adam Kess, Croissant in Madrid A croissant is a buttery, flaky, viennoiserie-pastry named for its well-known crescent shape.jpg — David Adam Kess — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Photography_by_David_Adam_Kess,_Croissant_in_Madrid_A_croissant_is_a_buttery,_flaky,_viennoiserie-pastry_named_for_its_well-known_crescent_shape.jpg",
       "audio": "audio/fr/meals-croissant.mp3",
       "audioExample": "audio/fr/meals-croissant-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Helenou66-croissant.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-croissant.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-baguette",
@@ -322,8 +322,8 @@
       "photoCredit": "French baguette - bread art.jpg — Pmsarangi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:French_baguette_-_bread_art.jpg",
       "audio": "audio/fr/meals-baguette.mp3",
       "audioExample": "audio/fr/meals-baguette-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-GamissimoYT-baguette.wav — Speaker: GamissimoYT Recorder: GamissimoYT — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-GamissimoYT-baguette.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-sandwich",
@@ -338,8 +338,8 @@
       "photoCredit": "Bologna sandwich.jpg — Diderot's dreams — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Bologna_sandwich.jpg",
       "audio": "audio/fr/meals-sandwich.mp3",
       "audioExample": "audio/fr/meals-sandwich-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-DSwissK-sandwich.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-sandwich.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-dessert",
@@ -354,8 +354,8 @@
       "photoCredit": "Dessert fruit and cake.jpg — Rebeccananonof — CC0 — https://commons.wikimedia.org/wiki/File:Dessert_fruit_and_cake.jpg",
       "audio": "audio/fr/meals-dessert.mp3",
       "audioExample": "audio/fr/meals-dessert-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-dessert.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-dessert.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-entree",
@@ -370,8 +370,8 @@
       "photoCredit": "Salad as starter at restaurant Vltava.jpg — JIP — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Salad_as_starter_at_restaurant_Vltava.jpg",
       "audio": "audio/fr/meals-entree.mp3",
       "audioExample": "audio/fr/meals-entree-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-entrée.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-entr%C3%A9e.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-assiette",
@@ -386,8 +386,8 @@
       "photoCredit": "Full Argentine meal with hamburgers, chicken burger-style sandwiches, french fries, and pickled gherkins on a set dinner table.jpg — Horacio Cambeiro — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Full_Argentine_meal_with_hamburgers,_chicken_burger-style_sandwiches,_french_fries,_and_pickled_gherkins_on_a_set_dinner_table.jpg",
       "audio": "audio/fr/meals-assiette.mp3",
       "audioExample": "audio/fr/meals-assiette-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Mecanautes-assiette.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-assiette.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-verre",
@@ -402,8 +402,8 @@
       "photoCredit": "Engraved drinking glass 07.jpg — Kritzolina — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Engraved_drinking_glass_07.jpg",
       "audio": "audio/fr/meals-verre.mp3",
       "audioExample": "audio/fr/meals-verre-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-DSwissK-verre.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-verre.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-tasse",
@@ -418,8 +418,8 @@
       "photoCredit": "Coffee-cup-mug-spoon (23957007159).jpg — www.Pixel.la Free Stock Photos — CC0 — https://commons.wikimedia.org/wiki/File:Coffee-cup-mug-spoon_(23957007159).jpg",
       "audio": "audio/fr/meals-tasse.mp3",
       "audioExample": "audio/fr/meals-tasse-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-0x010C-tasse.wav — Speaker: 0x010C Recorder: 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-tasse.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-bouteille",
@@ -434,8 +434,8 @@
       "photoCredit": "Water fills a plastic bottle at an outdoor tap in a garden setting.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Water_fills_a_plastic_bottle_at_an_outdoor_tap_in_a_garden_setting.jpg",
       "audio": "audio/fr/meals-bouteille.mp3",
       "audioExample": "audio/fr/meals-bouteille-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-bouteille.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-bouteille.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-fourchette",
@@ -450,8 +450,8 @@
       "photoCredit": "Cutlery, knife & fork (51368794896).jpg — Auckland Museum Collections from Auckland, Aotearoa New Zealand — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Cutlery,_knife_%26_fork_(51368794896).jpg",
       "audio": "audio/fr/meals-fourchette.mp3",
       "audioExample": "audio/fr/meals-fourchette-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-fourchette.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-fourchette.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-couteau",
@@ -466,8 +466,8 @@
       "photoCredit": "Kitchen knife made of stainless steel with sliced white cabbage.jpg — Marc-Lautenbacher — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kitchen_knife_made_of_stainless_steel_with_sliced_white_cabbage.jpg",
       "audio": "audio/fr/meals-couteau.mp3",
       "audioExample": "audio/fr/meals-couteau-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Bananax47-couteau.wav — Speaker: Bananax47 Recorder: Bananax47 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Bananax47-couteau.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-cuillere",
@@ -482,8 +482,8 @@
       "photoCredit": "Spoon (454673126).jpg — bongo vongo — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Spoon_(454673126).jpg",
       "audio": "audio/fr/meals-cuillere.mp3",
       "audioExample": "audio/fr/meals-cuillere-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines4-cuillère.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-cuill%C3%A8re.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-serveur",
@@ -496,8 +496,8 @@
       "icon": "twemoji/1f468.svg",
       "audio": "audio/fr/meals-serveur.mp3",
       "audioExample": "audio/fr/meals-serveur-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Lepticed7-serveur.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-serveur.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-serveuse",
@@ -510,8 +510,8 @@
       "icon": "twemoji/1f469.svg",
       "audio": "audio/fr/meals-serveuse.mp3",
       "audioExample": "audio/fr/meals-serveuse-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Guilhelma-serveuse.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-serveuse.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-menu",
@@ -526,8 +526,8 @@
       "photoCredit": "Scandia Restaurant Menu - DPLA - f9cbf97231a8e69e70dfd445eb14e390 (page 1).jpg — This file was contributed to Wikimedia Commons by Hennepin County Library as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Minnesota Digital Library. Record in source catalog DPLA identifier: f9cbf97231a8e69e70dfd445eb14e390 — Public domain — https://commons.wikimedia.org/wiki/File:Scandia_Restaurant_Menu_-_DPLA_-_f9cbf97231a8e69e70dfd445eb14e390_(page_1).jpg",
       "audio": "audio/fr/meals-menu.mp3",
       "audioExample": "audio/fr/meals-menu-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-menu.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-menu.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-trop-sale",

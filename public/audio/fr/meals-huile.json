@@ -1,9 +1,10 @@
 {
   "id": "meals-huile",
   "french": "huile",
+  "spoken": "l'huile",
   "audio": "audio/fr/meals-huile.mp3",
   "audioExample": "audio/fr/meals-huile-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Bananax47-huile.wav — Speaker: Bananax47 Recorder: Bananax47 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Bananax47-huile.wav",
-  "bytes": 15213
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18739
 }

@@ -1,9 +1,10 @@
 {
   "id": "meals-tasse",
   "french": "tasse",
+  "spoken": "la tasse",
   "audio": "audio/fr/meals-tasse.mp3",
   "audioExample": "audio/fr/meals-tasse-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-0x010C-tasse.wav — Speaker: 0x010C Recorder: 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-tasse.wav",
-  "bytes": 15735
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18478
 }

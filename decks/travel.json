@@ -18,8 +18,8 @@
       "photoCredit": "The Overland passenger train Ararat Victoria.jpg — Tomoyn — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:The_Overland_passenger_train_Ararat_Victoria.jpg",
       "audio": "audio/fr/travel-train.mp3",
       "audioExample": "audio/fr/travel-train-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Phmavipe-train.wav — Speaker: Phmavipe Recorder: Phmavipe — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Phmavipe-train.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-bus",
@@ -34,8 +34,8 @@
       "photoCredit": "Landskrona City bus 1.jpg — Barcaviktor25 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Landskrona_City_bus_1.jpg",
       "audio": "audio/fr/travel-bus.mp3",
       "audioExample": "audio/fr/travel-bus-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Phmavipe-bus.wav — Speaker: Phmavipe Recorder: Phmavipe — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Phmavipe-bus.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-metro",
@@ -50,8 +50,8 @@
       "photoCredit": "Metro train at an underground platform, Rio de Janeiro.jpg — Wilfredo Rodríguez (Wilfredor) — CC0 — https://commons.wikimedia.org/wiki/File:Metro_train_at_an_underground_platform,_Rio_de_Janeiro.jpg",
       "audio": "audio/fr/travel-metro.mp3",
       "audioExample": "audio/fr/travel-metro-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-WikiLucas00-métro.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-m%C3%A9tro.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-tram",
@@ -66,8 +66,8 @@
       "photoCredit": "Flexity Tram Zürich 4001.jpg — Chme82 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Flexity_Tram_Z%C3%BCrich_4001.jpg",
       "audio": "audio/fr/travel-tram.mp3",
       "audioExample": "audio/fr/travel-tram-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-DSwissK-tramway.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-tramway.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-avion",
@@ -82,8 +82,8 @@
       "photoCredit": "Passenger airplane (Unsplash).jpg — Jordan Sanchez jordaneil — CC0 — https://commons.wikimedia.org/wiki/File:Passenger_airplane_(Unsplash).jpg",
       "audio": "audio/fr/travel-avion.mp3",
       "audioExample": "audio/fr/travel-avion-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-avion.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-avion.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-taxi",
@@ -98,8 +98,8 @@
       "photoCredit": "New York Checker Cab at King's Cross Classic Car Show - 21975559165.jpg — Matt Kieffer — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:New_York_Checker_Cab_at_King%27s_Cross_Classic_Car_Show_-_21975559165.jpg",
       "audio": "audio/fr/travel-taxi.mp3",
       "audioExample": "audio/fr/travel-taxi-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines4-taxi.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-taxi.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-velo",
@@ -115,7 +115,7 @@
       "audio": "audio/fr/travel-velo.mp3",
       "audioExample": "audio/fr/travel-velo-ex.mp3",
       "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-vélo.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-v%C3%A9lo.wav"
+      "audioCredit": "LL-Q150 (fra)-Jules78120-Le Vélo.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-Le_V%C3%A9lo.wav"
     },
     {
       "id": "travel-voiture",
@@ -130,8 +130,8 @@
       "photoCredit": "Car park with unusual parked car - geograph.org.uk - 1021335.jpg — ceridwen — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Car_park_with_unusual_parked_car_-_geograph.org.uk_-_1021335.jpg",
       "audio": "audio/fr/travel-voiture.mp3",
       "audioExample": "audio/fr/travel-voiture-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Origamimi38-voiture.wav — Speaker: Origamimi38 Recorder: Origamimi38 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Origamimi38-voiture.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-moto",
@@ -146,8 +146,8 @@
       "photoCredit": "Motorcycle parked on the side of the street.jpg — mycurrency.com — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Motorcycle_parked_on_the_side_of_the_street.jpg",
       "audio": "audio/fr/travel-moto.mp3",
       "audioExample": "audio/fr/travel-moto-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-moto.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-moto.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-a-pied",
@@ -176,8 +176,8 @@
       "photoCredit": "Ticket SNCF-TER.jpg — Tangopaso — Public domain — https://commons.wikimedia.org/wiki/File:Ticket_SNCF-TER.jpg",
       "audio": "audio/fr/travel-billet.mp3",
       "audioExample": "audio/fr/travel-billet-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Aemines4-billet.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-billet.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-quai",
@@ -193,7 +193,7 @@
       "audio": "audio/fr/travel-quai.mp3",
       "audioExample": "audio/fr/travel-quai-ex.mp3",
       "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-quai.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-quai.wav"
+      "audioCredit": "LL-Q150 (fra)-Benoît Prieur-Le Quai.wav — Speaker: Benoît Prieur Recorder: Benoît Prieur — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Beno%C3%AEt_Prieur-Le_Quai.wav"
     },
     {
       "id": "travel-gare",
@@ -208,8 +208,8 @@
       "photoCredit": "Railway Station Building Corniglia Sep23 A7C 07061.jpg — This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract. — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Railway_Station_Building_Corniglia_Sep23_A7C_07061.jpg",
       "audio": "audio/fr/travel-gare.mp3",
       "audioExample": "audio/fr/travel-gare-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Estrie-gare.wav — Speaker: Estrie Recorder: Estrie — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Estrie-gare.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-aeroport",
@@ -224,8 +224,8 @@
       "photoCredit": "Berlin Brandenburg Airport Terminal 1.jpg — Arne Müseler — CC BY-SA 3.0 de — https://commons.wikimedia.org/wiki/File:Berlin_Brandenburg_Airport_Terminal_1.jpg",
       "audio": "audio/fr/travel-aeroport.mp3",
       "audioExample": "audio/fr/travel-aeroport-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-aéroport.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-a%C3%A9roport.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-station",
@@ -240,8 +240,8 @@
       "photoCredit": "Metro station entrance (édicule Guimard) Porte Dauphine Paris 16e 002.jpg — Moonik — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Metro_station_entrance_(%C3%A9dicule_Guimard)_Porte_Dauphine_Paris_16e_002.jpg",
       "audio": "audio/fr/travel-station.mp3",
       "audioExample": "audio/fr/travel-station-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Sartus85-station.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-station.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-arret",
@@ -256,8 +256,8 @@
       "photoCredit": "Bus shelter and stop at Millfield Shopping Centre, Clonard Road, Balbriggan - geograph.org.uk - 4020301.jpg — P L Chadwick — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Bus_shelter_and_stop_at_Millfield_Shopping_Centre,_Clonard_Road,_Balbriggan_-_geograph.org.uk_-_4020301.jpg",
       "audio": "audio/fr/travel-arret.mp3",
       "audioExample": "audio/fr/travel-arret-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-arrêt.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-arr%C3%AAt.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-passeport",
@@ -272,8 +272,8 @@
       "photoCredit": "US old and new passport booklet cover versions.png — Department of State — Public domain — https://commons.wikimedia.org/wiki/File:US_old_and_new_passport_booklet_cover_versions.png",
       "audio": "audio/fr/travel-passeport.mp3",
       "audioExample": "audio/fr/travel-passeport-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Mathieu Kappler-passeport.wav — Speaker: Mathieu Kappler Recorder: Mathieu Kappler — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mathieu_Kappler-passeport.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-valise",
@@ -288,8 +288,8 @@
       "photoCredit": "Suitcase BW 2025-08-17 14-54-11.jpg — Berthold Werner — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Suitcase_BW_2025-08-17_14-54-11.jpg",
       "audio": "audio/fr/travel-valise.mp3",
       "audioExample": "audio/fr/travel-valise-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-valise.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-valise.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-sac",
@@ -304,8 +304,8 @@
       "photoCredit": "Jack Kerouac's traveling bag (detail).jpg — Prosopee — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Jack_Kerouac%27s_traveling_bag_(detail).jpg",
       "audio": "audio/fr/travel-sac.mp3",
       "audioExample": "audio/fr/travel-sac-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-LoquaxFR-sac.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-sac.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-plan",
@@ -320,8 +320,8 @@
       "photoCredit": "Bristol City Council paper map.jpg — Updw1234 — CC0 — https://commons.wikimedia.org/wiki/File:Bristol_City_Council_paper_map.jpg",
       "audio": "audio/fr/travel-plan.mp3",
       "audioExample": "audio/fr/travel-plan-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Lunagrouh-plan.wav — Speaker: Lunagrouh Recorder: Lunagrouh — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lunagrouh-plan.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-gauche",
@@ -406,8 +406,8 @@
       "photoCredit": "HARD HOTEL partial view of the text ORCHARD HOTEL written on the facade of the building in Orchard Road Singapore.jpg — Basile Morin — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HARD_HOTEL_partial_view_of_the_text_ORCHARD_HOTEL_written_on_the_facade_of_the_building_in_Orchard_Road_Singapore.jpg",
       "audio": "audio/fr/travel-hotel.mp3",
       "audioExample": "audio/fr/travel-hotel-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-GrandCelinien-hôtel.wav — Speaker: GrandCelinien Recorder: GrandCelinien — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-GrandCelinien-h%C3%B4tel.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-reservation",
@@ -420,8 +420,8 @@
       "icon": "twemoji/1f4c5.svg",
       "audio": "audio/fr/travel-reservation.mp3",
       "audioExample": "audio/fr/travel-reservation-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-WikiLucas00-réservation.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-r%C3%A9servation.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-depart",
@@ -434,8 +434,8 @@
       "icon": "twemoji/1f6eb.svg",
       "audio": "audio/fr/travel-depart.mp3",
       "audioExample": "audio/fr/travel-depart-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-départ.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-d%C3%A9part.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-arrivee",
@@ -448,8 +448,8 @@
       "icon": "twemoji/1f6ec.svg",
       "audio": "audio/fr/travel-arrivee.mp3",
       "audioExample": "audio/fr/travel-arrivee-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Poslovitch-arrivée.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-arriv%C3%A9e.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-perdu",
@@ -535,8 +535,8 @@
       "photoCredit": "Saxon Street - City Road - geograph.org.uk - 1583369.jpg — Betty Longbottom — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Saxon_Street_-_City_Road_-_geograph.org.uk_-_1583369.jpg",
       "audio": "audio/fr/travel-rue.mp3",
       "audioExample": "audio/fr/travel-rue-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Origamimi38-rue.wav — Speaker: Origamimi38 Recorder: Origamimi38 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Origamimi38-rue.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-pont",
@@ -551,8 +551,8 @@
       "photoCredit": "Stone Bridge over the River Doon (geograph 6607527).jpg — Andy Waddington — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Stone_Bridge_over_the_River_Doon_(geograph_6607527).jpg",
       "audio": "audio/fr/travel-pont.mp3",
       "audioExample": "audio/fr/travel-pont-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Yug-pont.wav — Speaker: Yug Recorder: Yug — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Yug-pont.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-parking",
@@ -567,8 +567,8 @@
       "photoCredit": "Aerial view of an empty car parking lot.jpg — Gabriel Picard — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Aerial_view_of_an_empty_car_parking_lot.jpg",
       "audio": "audio/fr/travel-parking.mp3",
       "audioExample": "audio/fr/travel-parking-ex.mp3",
-      "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Shareculture-parking.wav — Speaker: Shareculture Recorder: Shareculture — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Shareculture-parking.wav"
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-place",
@@ -584,7 +584,7 @@
       "audio": "audio/fr/travel-place.mp3",
       "audioExample": "audio/fr/travel-place-ex.mp3",
       "audioSource": "lingua-libre",
-      "audioCredit": "LL-Q150 (fra)-Lepticed7-place.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-place.wav"
+      "audioCredit": "LL-Q150 (fra)-Fhala.K-La Place.wav — Speaker: Fhala.K Recorder: Fhala.K — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Fhala.K-La_Place.wav"
     }
   ]
 }

@@ -1,9 +1,10 @@
 {
   "id": "family-parents",
   "french": "parents",
+  "spoken": "les parents",
   "audio": "audio/fr/family-parents.mp3",
   "audioExample": "audio/fr/family-parents-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Ben (Mathsou)-parents.wav — Speaker: Ben Recorder: Mathsou — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ben_(Mathsou)-parents.wav",
-  "bytes": 18086
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21743
 }

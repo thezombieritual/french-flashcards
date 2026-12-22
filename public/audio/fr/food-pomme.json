@@ -1,9 +1,10 @@
 {
   "id": "food-pomme",
   "french": "pomme",
+  "spoken": "la pomme",
   "audio": "audio/fr/food-pomme.mp3",
   "audioExample": "audio/fr/food-pomme-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Hazealiotrope-pomme.wav — Speaker: Hazealiotrope Recorder: Hazealiotrope — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Hazealiotrope-pomme.wav",
-  "bytes": 17303
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20960
 }

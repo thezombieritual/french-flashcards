@@ -1,9 +1,10 @@
 {
   "id": "travel-billet",
   "french": "billet",
+  "spoken": "le billet",
   "audio": "audio/fr/travel-billet.mp3",
   "audioExample": "audio/fr/travel-billet-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Aemines4-billet.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-billet.wav",
-  "bytes": 21091
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22527
 }

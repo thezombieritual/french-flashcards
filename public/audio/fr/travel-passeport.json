@@ -1,9 +1,10 @@
 {
   "id": "travel-passeport",
   "french": "passeport",
+  "spoken": "le passeport",
   "audio": "audio/fr/travel-passeport.mp3",
   "audioExample": "audio/fr/travel-passeport-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Mathieu Kappler-passeport.wav — Speaker: Mathieu Kappler Recorder: Mathieu Kappler — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mathieu_Kappler-passeport.wav",
-  "bytes": 16780
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18740
 }

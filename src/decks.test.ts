@@ -55,6 +55,14 @@ describe('decks', () => {
       expect(fs.existsSync(file), `${card.id} ${card.icon}`).toBe(true);
       expect(fs.readFileSync(file, 'utf8')).toContain('<svg');
       expect(formatFrench(card).length).toBeGreaterThan(1);
+      if (card.article && card.audioSource === 'lingua-libre') {
+        const credit = (card.audioCredit ?? '').toLowerCase().replaceAll('’', "'");
+        const spoken = formatFrench(card).toLowerCase();
+        expect(credit.includes(spoken) || credit.includes(spoken.replaceAll(' ', '_')), `${card.id} human audio must include the article`).toBe(true);
+      }
+      if (card.article && card.audioSource !== 'lingua-libre') {
+        expect(card.audioSource, card.id).toBe('edge-tts');
+      }
       expect(card.audio, `${card.id} needs bundled audio`).toBeTruthy();
       const audioFile = path.join('public', card.audio ?? '');
       expect(fs.existsSync(audioFile), `${card.id} ${card.audio}`).toBe(true);

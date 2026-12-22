@@ -1,9 +1,10 @@
 {
   "id": "home-salon",
   "french": "salon",
+  "spoken": "le salon",
   "audio": "audio/fr/home-salon.mp3",
   "audioExample": "audio/fr/home-salon-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Poslovitch-salon.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-salon.wav",
-  "bytes": 16127
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19392
 }

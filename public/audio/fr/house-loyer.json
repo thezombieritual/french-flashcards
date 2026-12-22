@@ -1,9 +1,10 @@
 {
   "id": "house-loyer",
   "french": "loyer",
+  "spoken": "le loyer",
   "audio": "audio/fr/house-loyer.mp3",
   "audioExample": "audio/fr/house-loyer-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Eihel-loyer.wav — Speaker: Eihel Recorder: Eihel — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Eihel-loyer.wav",
-  "bytes": 17303
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19131
 }

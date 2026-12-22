@@ -129,8 +129,10 @@ def trim_file(path: Path) -> tuple[bool, str]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dir", type=Path, default=AUDIO_DIR)
+    parser.add_argument("--only", nargs="*", help="Trim only these MP3 paths.")
     args = parser.parse_args()
-    files = sorted(args.dir.rglob("*.mp3"))
+    files = [Path(item) for item in args.only] if args.only else sorted(args.dir.rglob("*.mp3"))
+    files = [path if path.is_absolute() else (ROOT / path) for path in files]
     if not files:
         raise SystemExit(f"No MP3 files under {args.dir}")
     trimmed = 0
@@ -141,7 +143,8 @@ def main() -> int:
             trimmed += 1
         else:
             kept += 1
-        print(f"[{index}/{len(files)}] {path.relative_to(ROOT)}: {detail}")
+        label = path.relative_to(ROOT) if path.is_relative_to(ROOT) else path
+        print(f"[{index}/{len(files)}] {label}: {detail}")
     print(f"Trimmed {trimmed} files, kept {kept} unchanged")
     return 0
 

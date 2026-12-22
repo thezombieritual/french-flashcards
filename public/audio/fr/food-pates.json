@@ -1,9 +1,10 @@
 {
   "id": "food-pates",
   "french": "pâtes",
+  "spoken": "les pâtes",
   "audio": "audio/fr/food-pates.mp3",
   "audioExample": "audio/fr/food-pates-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Sartus85-pâtes.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-p%C3%A2tes.wav",
-  "bytes": 15213
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19654
 }

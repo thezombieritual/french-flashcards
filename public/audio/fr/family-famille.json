@@ -1,9 +1,10 @@
 {
   "id": "family-famille",
   "french": "famille",
+  "spoken": "la famille",
   "audio": "audio/fr/family-famille.mp3",
   "audioExample": "audio/fr/family-famille-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Sartus85-famille.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-famille.wav",
-  "bytes": 18348
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21221
 }

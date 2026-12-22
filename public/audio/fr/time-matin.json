@@ -1,9 +1,10 @@
 {
   "id": "time-matin",
   "french": "matin",
+  "spoken": "le matin",
   "audio": "audio/fr/time-matin.mp3",
   "audioExample": "audio/fr/time-matin-ex.mp3",
   "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Lepticed7-matin.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-matin.wav",
-  "bytes": 15474
+  "audioCredit": "LL-Q150 (fra)-Jules78120-Le Matin.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-Le_Matin.wav",
+  "bytes": 14821
 }

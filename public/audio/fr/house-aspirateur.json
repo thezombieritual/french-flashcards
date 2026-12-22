@@ -1,9 +1,10 @@
 {
   "id": "house-aspirateur",
   "french": "aspirateur",
+  "spoken": "l'aspirateur",
   "audio": "audio/fr/house-aspirateur.mp3",
   "audioExample": "audio/fr/house-aspirateur-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Lyokoï-aspirateur.wav — Speaker: Lyokoï Recorder: Lyokoï — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lyoko%C3%AF-aspirateur.wav",
-  "bytes": 20829
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22266
 }

@@ -1,9 +1,10 @@
 {
   "id": "house-sol",
   "french": "sol",
+  "spoken": "le sol",
   "audio": "audio/fr/house-sol.mp3",
   "audioExample": "audio/fr/house-sol-ex.mp3",
-  "audioSource": "lingua-libre",
-  "audioCredit": "LL-Q150 (fra)-Aemines3-sol.wav — Speaker: Aemines3 Recorder: Aemines3 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines3-sol.wav",
-  "bytes": 16519
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18739
 }
