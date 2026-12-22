@@ -1,0 +1,9 @@
+{
+  "id": "meals-vegetarien",
+  "french": "Je suis végétarien",
+  "audio": "audio/fr/meals-vegetarien.mp3",
+  "audioExample": "audio/fr/meals-vegetarien-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21612
+}

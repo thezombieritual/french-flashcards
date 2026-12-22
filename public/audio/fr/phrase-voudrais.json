@@ -1,0 +1,9 @@
+{
+  "id": "phrase-voudrais",
+  "french": "Je voudrais…",
+  "audio": "audio/fr/phrase-voudrais.mp3",
+  "audioExample": "audio/fr/phrase-voudrais-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25009
+}

@@ -1,0 +1,9 @@
+{
+  "id": "house-cles-perdues",
+  "french": "J'ai perdu mes clés",
+  "audio": "audio/fr/house-cles-perdues.mp3",
+  "audioExample": "audio/fr/house-cles-perdues-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21874
+}

@@ -1,0 +1,9 @@
+{
+  "id": "people-tu-tappelles",
+  "french": "Comment tu t'appelles ?",
+  "audio": "audio/fr/people-tu-tappelles.mp3",
+  "audioExample": "audio/fr/people-tu-tappelles-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21874
+}

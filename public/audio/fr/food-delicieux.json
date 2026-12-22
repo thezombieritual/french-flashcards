@@ -1,0 +1,9 @@
+{
+  "id": "food-delicieux",
+  "french": "C'est délicieux",
+  "audio": "audio/fr/food-delicieux.mp3",
+  "audioExample": "audio/fr/food-delicieux-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23311
+}

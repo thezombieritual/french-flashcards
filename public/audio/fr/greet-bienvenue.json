@@ -1,0 +1,9 @@
+{
+  "id": "greet-bienvenue",
+  "french": "Bienvenue",
+  "audio": "audio/fr/greet-bienvenue.mp3",
+  "audioExample": "audio/fr/greet-bienvenue-ex.mp3",
+  "audioSource": "lingua-libre",
+  "audioCredit": "LL-Q150 (fra)-LoquaxFR-bienvenue.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-bienvenue.wav",
+  "bytes": 16388
+}

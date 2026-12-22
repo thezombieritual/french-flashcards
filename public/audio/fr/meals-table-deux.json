@@ -1,0 +1,9 @@
+{
+  "id": "meals-table-deux",
+  "french": "Une table pour deux",
+  "audio": "audio/fr/meals-table-deux.mp3",
+  "audioExample": "audio/fr/meals-table-deux-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25139
+}

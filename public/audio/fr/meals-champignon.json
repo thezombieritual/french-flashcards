@@ -1,0 +1,9 @@
+{
+  "id": "meals-champignon",
+  "french": "champignon",
+  "audio": "audio/fr/meals-champignon.mp3",
+  "audioExample": "audio/fr/meals-champignon-ex.mp3",
+  "audioSource": "lingua-libre",
+  "audioCredit": "LL-Q150 (fra)-0x010C-champignon.wav — Speaker: 0x010C Recorder: 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-champignon.wav",
+  "bytes": 20698
+}

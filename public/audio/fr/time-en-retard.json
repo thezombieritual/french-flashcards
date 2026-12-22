@@ -1,0 +1,9 @@
+{
+  "id": "time-en-retard",
+  "french": "Je suis en retard",
+  "audio": "audio/fr/time-en-retard.mp3",
+  "audioExample": "audio/fr/time-en-retard-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24225
+}

@@ -1,0 +1,9 @@
+{
+  "id": "time-a-lheure",
+  "french": "Je suis à l'heure",
+  "audio": "audio/fr/time-a-lheure.mp3",
+  "audioExample": "audio/fr/time-a-lheure-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20830
+}

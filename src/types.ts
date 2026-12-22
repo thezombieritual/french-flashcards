@@ -17,6 +17,12 @@ export interface Card {
   exampleEn: string;
   icon: string;
   note?: string;
+  photo?: string;
+  photoCredit?: string;
+  audio?: string;
+  audioExample?: string;
+  audioSource?: string;
+  audioCredit?: string;
   traditional?: string;
   pinyin?: string;
   strokes?: number;

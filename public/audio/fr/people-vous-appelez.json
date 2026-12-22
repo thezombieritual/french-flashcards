@@ -1,0 +1,9 @@
+{
+  "id": "people-vous-appelez",
+  "french": "Comment vous appelez-vous ?",
+  "audio": "audio/fr/people-vous-appelez.mp3",
+  "audioExample": "audio/fr/people-vous-appelez-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20830
+}

@@ -1,0 +1,9 @@
+{
+  "id": "house-ferme-porte",
+  "french": "Ferme la porte",
+  "audio": "audio/fr/house-ferme-porte.mp3",
+  "audioExample": "audio/fr/house-ferme-porte-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23964
+}

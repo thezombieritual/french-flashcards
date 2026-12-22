@@ -35,7 +35,8 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,webmanifest,txt,woff2}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,webp,jpg,jpeg,mp3,webmanifest,txt,woff2,json}'],
+        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallback: 'index.html',
         navigateFallbackDenylist: [/^\/api\//],
       },

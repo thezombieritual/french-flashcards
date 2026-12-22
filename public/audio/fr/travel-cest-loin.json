@@ -1,0 +1,9 @@
+{
+  "id": "travel-cest-loin",
+  "french": "C'est loin ?",
+  "audio": "audio/fr/travel-cest-loin.mp3",
+  "audioExample": "audio/fr/travel-cest-loin-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22266
+}

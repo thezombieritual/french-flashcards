@@ -3,7 +3,9 @@ import { allCards, loadCatalog } from './decks';
 import { buildSessionIds, inStudyTrack } from './queue';
 import { renderHome, renderSettings, renderStudy, renderTricky, type StudyModel, type View } from './render';
 import { freshState, intervalLabel, schedule } from './scheduler';
-import { canSpeak, prepareVoices, speakCard, stopSpeech } from './speech';
+import { playCardAudio, preloadCardAudio, stopPlayback } from './audio';
+import { CardRecorder } from './recorder';
+import { canSpeak, prepareVoices } from './speech';
 import { summarize } from './stats';
 import { getStore, loadStore, normalizeSettings, reviewId, saveReview, saveSettings } from './storage';
 import {
@@ -14,7 +16,7 @@ import {
   signUp,
   syncNow,
 } from './sync';
-import { promptText } from './text';
+import { hasPhoto, promptText } from './text';
 import type { Card, Grade, Settings } from './types';
 
 interface Session {
@@ -35,6 +37,36 @@ let authBusy = false;
 let syncLabel = 'On this phone';
 let grading = false;
 let learningTimer = 0;
+let photoTest = readPhotoTest();
+const recorder = new CardRecorder();
+
+function readPhotoTest(): boolean {
+  try {
+    return localStorage.getItem('ff.photoTest') === '1';
+  } catch {
+    return false;
+  }
+}
+
+function writePhotoTest(on: boolean): void {
+  photoTest = on;
+  try {
+    localStorage.setItem('ff.photoTest', on ? '1' : '0');
+  } catch {
+    /* Private mode can refuse the write. */
+  }
+}
+
+function photoCards(): Card[] {
+  return cards.filter((card) => hasPhoto(card) && inStudyTrack(card, getStore().settings) && card.language === 'fr');
+}
+
+function sessionIds(): string[] {
+  const store = getStore();
+  const now = Date.now();
+  const pool = photoTest && store.settings.study !== 'zh' ? cards.filter((card) => hasPhoto(card)) : cards;
+  return buildSessionIds(pool, store.states, store.settings, now, dayKey(now));
+}
 
 function parseHash(): View {
   const raw = location.hash.replace(/^#\/?/, '');
@@ -75,9 +107,7 @@ function upcoming(): { count: number; minutes: number } | null {
 }
 
 function startSession(): void {
-  const store = getStore();
-  const now = Date.now();
-  const ids = buildSessionIds(cards, store.states, store.settings, now, dayKey(now));
+  const ids = sessionIds();
   session = {
     queue: ids,
     currentId: null,
@@ -85,6 +115,7 @@ function startSession(): void {
     flipped: false,
   };
   session.currentId = session.queue.shift() ?? null;
+  recorder.resetForCard(session.currentId);
 }
 
 function studyModel(): StudyModel {
@@ -106,6 +137,12 @@ function studyModel(): StudyModel {
     counts: session?.counts ?? { again: 0, hard: 0, good: 0, easy: 0 },
     upcoming: upcoming(),
     lapses: current ? state.lapses : 0,
+    photoTest: photoTest && getStore().settings.study !== 'zh',
+    photoCount: photoCards().length,
+    showPhotoTest: getStore().settings.study !== 'zh',
+    recorderStatus: recorder.status,
+    recorderMessage: recorder.message,
+    hasRecording: Boolean(recorder.playbackUrl),
   };
 }
 
@@ -119,7 +156,9 @@ function paint(): void {
   if (view === 'home') {
     root.innerHTML = renderHome(summary, catalog.decks, catalog.planned, store.settings, syncLabel, now);
   } else if (view === 'study') {
-    root.innerHTML = renderStudy(studyModel());
+    const model = studyModel();
+    root.innerHTML = renderStudy(model);
+    preloadCardAudio(model.card);
   } else if (view === 'tricky') {
     root.innerHTML = renderTricky(trickyRows());
   } else {
@@ -148,7 +187,8 @@ function onRoute(): void {
   const view = parseHash();
   if (view !== 'study') {
     session = null;
-    stopSpeech();
+    stopPlayback();
+    recorder.dispose();
     window.clearTimeout(learningTimer);
   } else if (!session) {
     startSession();
@@ -169,9 +209,7 @@ function armTimer(): void {
 
 function pullDueIntoSession(): void {
   if (!session || parseHash() !== 'study') return;
-  const store = getStore();
-  const now = Date.now();
-  const ids = buildSessionIds(cards, store.states, store.settings, now, dayKey(now));
+  const ids = sessionIds();
   const extra = ids.filter((id) => id !== session?.currentId && !session?.queue.includes(id));
   if (!extra.length) {
     armTimer();
@@ -222,7 +260,8 @@ async function grade(grade: Grade): Promise<void> {
     }
     session.currentId = session.queue.shift() ?? null;
     session.flipped = false;
-    stopSpeech();
+    stopPlayback();
+    recorder.resetForCard(session.currentId);
     const saving = saveReview(next, {
       id: reviewId(cardId, now),
       cardId,
@@ -252,19 +291,25 @@ function flip(): void {
   root?.querySelector('.face.back')?.setAttribute('tabindex', session.flipped ? '0' : '-1');
   if (session.flipped && getStore().settings.autoplay) {
     const card = cardById.get(session.currentId);
-    if (card) speakCard(card, 'word');
+    if (card) void playCardAudio(card, 'word');
   }
+  preloadCardAudio(session.currentId ? cardById.get(session.currentId) : null);
 }
 
 function speakCurrent(which: string): void {
   if (!session?.currentId) return;
   const card = cardById.get(session.currentId);
   if (!card) return;
-  if (!canSpeak()) {
+  if (!card.audio && !card.audioExample && !canSpeak()) {
     authMessage = 'This browser has no speech voices.';
     return;
   }
-  speakCard(card, which === 'example' ? 'example' : 'word');
+  void playCardAudio(card, which === 'example' ? 'example' : 'word');
+}
+
+function refreshRecorderUi(): void {
+  if (parseHash() !== 'study') return;
+  paint();
 }
 
 async function updateSettings(
@@ -358,6 +403,36 @@ function onClick(event: Event): void {
   if (action === 'speak') {
     event.stopPropagation();
     speakCurrent(actionEl.dataset.which ?? 'word');
+    return;
+  }
+  if (action === 'toggle-photo-test') {
+    writePhotoTest(!photoTest);
+    stopPlayback();
+    recorder.dispose();
+    startSession();
+    paint();
+    armTimer();
+    return;
+  }
+  if (action === 'record-start') {
+    event.stopPropagation();
+    if (!session?.currentId) return;
+    void recorder.start(session.currentId).then(() => refreshRecorderUi());
+    refreshRecorderUi();
+    return;
+  }
+  if (action === 'record-stop') {
+    event.stopPropagation();
+    recorder.stop();
+    window.setTimeout(() => refreshRecorderUi(), 80);
+    return;
+  }
+  if (action === 'record-play') {
+    event.stopPropagation();
+    void recorder.play().catch(() => {
+      recorder.message = 'The recording could not be played.';
+      refreshRecorderUi();
+    });
     return;
   }
   if (action === 'grade') {

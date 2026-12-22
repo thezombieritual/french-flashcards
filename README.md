@@ -10,7 +10,11 @@ The site is a static app. It works on an iPhone and on a Mac, offline, with no a
 
 Open the site in Safari. Tap the share button, then **Add to Home Screen**. The icon opens full screen, like an app, and works without a connection after the first load.
 
-A session shows a picture and the French (nouns include *le, la, l', les*). Tap the card to flip it. The back has the English, an example, and **Hear it**, which speaks the French with a `fr-FR` voice when the phone has one. **Speak on flip** in Settings plays it automatically.
+A session shows a picture and the French (nouns include *le, la, l', les*). Concrete nouns also show a real photo. Tap the card to flip it. The back has the English, an example, and **Hear it**, which plays a bundled French MP3. The current card's audio is preloaded, and the MP3s have the leading silence trimmed, so Hear it and Speak on flip start immediately. **Speak on flip** in Settings plays it automatically. If an MP3 cannot load, the phone's `fr-FR` voice is used.
+
+**Photo test** sits on the French study screen. It keeps only cards that have a photo, shows the photo alone on the front, and asks you to say what it is in French. Flip to see the word with its article, the English, and the audio. The count beside the toggle is how many French noun cards have photos.
+
+**Record**, **Stop**, and **Play back** sit under Hear it on French cards. The recording stays in the browser memory for that card only, so you can compare it with the native audio. Nothing is uploaded.
 
 **Again**, **Hard**, **Good**, and **Easy** schedule the card. The label on each button is the next gap. **Again** brings the card back in the same session and counts a lapse. Ten new cards a day is the default; every card that is already due is included too. Change the daily number in Settings. It applies the next time you start Study.
 
@@ -81,6 +85,10 @@ Decks are JSON files in `decks/`. `decks/index.json` lists the files to ship, in
 | `english` | yes | The meaning. |
 | `example`, `exampleEn` | yes | One short sentence and its English. |
 | `icon` | yes | Path under `public/icons/`, for example `twemoji/1f686.svg` or `custom/table.svg`. |
+| `photo` | no | Path under `public/`, for example `photos/food-pain.webp`. Used by Photo test. |
+| `photoCredit` | no | Attribution for a CC photo. |
+| `audio` | no | Path under `public/`, for example `audio/fr/food-pain.mp3`. |
+| `audioExample` | no | MP3 of the example sentence. |
 | `note` | no | A warning such as a feminine form. |
 
 To add a deck:
@@ -121,11 +129,26 @@ If the phone is offline, the review is saved locally and sent the next time you 
 
 ## Privacy
 
-There is no analytics and no third-party tracker. Pictures, fonts, and decks are part of the site. French audio uses the browser speech API on the device. The only network account is Supabase, and only after you fill in the config and sign in.
+There is no analytics and no third-party tracker. Pictures, photos, audio, fonts, and decks are part of the site. Microphone recordings stay in the browser and are discarded when you change card. The only network account is Supabase, and only after you fill in the config and sign in.
+
+## Asset scripts
+
+Photos and audio are fetched with free, openly licensed sources. No API keys.
+
+```bash
+python3 -m pip install pillow edge-tts
+python3 scripts/fetch_photos.py
+python3 scripts/fetch_audio.py
+python3 scripts/trim_audio.py
+```
+
+`scripts/fetch_photos.py` searches Wikimedia Commons for the concrete nouns listed in `scripts/photo_queries.json`, keeps JPEG/PNG/WebP files with an open license, and writes compressed WebP files to `public/photos/`. `scripts/fetch_audio.py` looks for Lingua Libre French recordings on Commons, then falls back to `edge-tts` (`fr-FR-DeniseNeural`) and writes mono MP3s to `public/audio/fr/`. `scripts/trim_audio.py` removes leading silence from those MP3s without clipping the first sound.
 
 ## Credits
 
 Emoji art is [Twemoji](https://github.com/jdecked/twemoji), © Twitter, Inc. and other contributors, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The files in `public/icons/twemoji/` are unmodified. The license text is beside them.
+
+Noun photos are resized copies of Wikimedia Commons files. Human French pronunciations come from Lingua Libre recordings on Commons. Attribution for each file is in `public/photos/ATTRIBUTION.txt` and `public/audio/fr/ATTRIBUTION.txt`.
 
 Number, weekday, and a few household pictures (table, stairs, fridge, oven, sink, sugar, balcony) were drawn for this app and are in the public domain.
 

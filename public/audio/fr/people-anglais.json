@@ -1,0 +1,9 @@
+{
+  "id": "people-anglais",
+  "french": "Je suis anglais",
+  "audio": "audio/fr/people-anglais.mp3",
+  "audioExample": "audio/fr/people-anglais-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19784
+}

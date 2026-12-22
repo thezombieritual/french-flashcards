@@ -1,0 +1,9 @@
+{
+  "id": "greet-bonjour",
+  "french": "Bonjour",
+  "audio": "audio/fr/greet-bonjour.mp3",
+  "audioExample": "audio/fr/greet-bonjour-ex.mp3",
+  "audioSource": "lingua-libre",
+  "audioCredit": "LL-Q150 (fra)-LoquaxFR-bonjour.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-bonjour.wav",
+  "bytes": 16911
+}

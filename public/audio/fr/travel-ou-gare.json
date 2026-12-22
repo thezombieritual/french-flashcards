@@ -1,0 +1,9 @@
+{
+  "id": "travel-ou-gare",
+  "french": "Où est la gare ?",
+  "audio": "audio/fr/travel-ou-gare.mp3",
+  "audioExample": "audio/fr/travel-ou-gare-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23964
+}

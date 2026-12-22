@@ -58,6 +58,14 @@ export function iconUrl(icon: string): string {
   return `${import.meta.env.BASE_URL}icons/${icon}`;
 }
 
+export function assetUrl(path: string): string {
+  return `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
+}
+
+export function hasPhoto(card: Pick<Card, 'language' | 'photo'>): boolean {
+  return card.language === 'fr' && Boolean(card.photo);
+}
+
 export function greeting(now: Date): string {
   const hour = now.getHours();
   if (hour >= 5 && hour < 18) return 'Bonjour';

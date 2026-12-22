@@ -55,6 +55,28 @@ describe('decks', () => {
       expect(fs.existsSync(file), `${card.id} ${card.icon}`).toBe(true);
       expect(fs.readFileSync(file, 'utf8')).toContain('<svg');
       expect(formatFrench(card).length).toBeGreaterThan(1);
+      expect(card.audio, `${card.id} needs bundled audio`).toBeTruthy();
+      const audioFile = path.join('public', card.audio ?? '');
+      expect(fs.existsSync(audioFile), `${card.id} ${card.audio}`).toBe(true);
+      expect(fs.statSync(audioFile).size).toBeGreaterThan(400);
+      if (card.audioExample) {
+        const exampleFile = path.join('public', card.audioExample);
+        expect(fs.existsSync(exampleFile), `${card.id} ${card.audioExample}`).toBe(true);
+      }
+      if (card.photo) {
+        const photoFile = path.join('public', card.photo);
+        expect(fs.existsSync(photoFile), `${card.id} ${card.photo}`).toBe(true);
+        expect(fs.statSync(photoFile).size).toBeGreaterThan(800);
+      }
+    }
+  });
+
+  it('gives concrete noun cards real photos for Photo test', () => {
+    const photos = cards.filter((card) => card.language === 'fr' && card.photo);
+    expect(photos.length).toBeGreaterThanOrEqual(120);
+    for (const card of photos) {
+      expect(card.photo?.startsWith('photos/')).toBe(true);
+      expect(card.photoCredit?.length).toBeGreaterThan(8);
     }
   });
 

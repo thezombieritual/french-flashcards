@@ -1,0 +1,9 @@
+{
+  "id": "time-tous-les-jours",
+  "french": "tous les jours",
+  "audio": "audio/fr/time-tous-les-jours.mp3",
+  "audioExample": "audio/fr/time-tous-les-jours-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21613
+}

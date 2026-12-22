@@ -13,7 +13,11 @@
       "english": "January",
       "example": "Nous sommes en janvier.",
       "exampleEn": "It is January.",
-      "icon": "custom/month-jan.svg"
+      "icon": "custom/month-jan.svg",
+      "audio": "audio/fr/time-jan.mp3",
+      "audioExample": "audio/fr/time-jan-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-janvier.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-janvier.wav"
     },
     {
       "id": "time-fev",
@@ -23,7 +27,11 @@
       "english": "February",
       "example": "Nous sommes en février.",
       "exampleEn": "It is February.",
-      "icon": "custom/month-fev.svg"
+      "icon": "custom/month-fev.svg",
+      "audio": "audio/fr/time-fev.mp3",
+      "audioExample": "audio/fr/time-fev-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Shareculture-février.wav — Speaker: Shareculture Recorder: Shareculture — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Shareculture-f%C3%A9vrier.wav"
     },
     {
       "id": "time-mar",
@@ -33,7 +41,11 @@
       "english": "March",
       "example": "Nous sommes en mars.",
       "exampleEn": "It is March.",
-      "icon": "custom/month-mar.svg"
+      "icon": "custom/month-mar.svg",
+      "audio": "audio/fr/time-mar.mp3",
+      "audioExample": "audio/fr/time-mar-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Exilexi-Mars.wav — Speaker: Exilexi Recorder: Exilexi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Exilexi-Mars.wav"
     },
     {
       "id": "time-avr",
@@ -43,7 +55,11 @@
       "english": "April",
       "example": "Nous sommes en avril.",
       "exampleEn": "It is April.",
-      "icon": "custom/month-avr.svg"
+      "icon": "custom/month-avr.svg",
+      "audio": "audio/fr/time-avr.mp3",
+      "audioExample": "audio/fr/time-avr-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-avril.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-avril.wav"
     },
     {
       "id": "time-mai",
@@ -53,7 +69,11 @@
       "english": "May",
       "example": "Nous sommes en mai.",
       "exampleEn": "It is May.",
-      "icon": "custom/month-mai.svg"
+      "icon": "custom/month-mai.svg",
+      "audio": "audio/fr/time-mai.mp3",
+      "audioExample": "audio/fr/time-mai-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-mai.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-mai.wav"
     },
     {
       "id": "time-juin",
@@ -63,7 +83,11 @@
       "english": "June",
       "example": "Nous sommes en juin.",
       "exampleEn": "It is June.",
-      "icon": "custom/month-juin.svg"
+      "icon": "custom/month-juin.svg",
+      "audio": "audio/fr/time-juin.mp3",
+      "audioExample": "audio/fr/time-juin-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Helenou66-juin.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-juin.wav"
     },
     {
       "id": "time-juil",
@@ -73,7 +97,11 @@
       "english": "July",
       "example": "Nous sommes en juillet.",
       "exampleEn": "It is July.",
-      "icon": "custom/month-juil.svg"
+      "icon": "custom/month-juil.svg",
+      "audio": "audio/fr/time-juil.mp3",
+      "audioExample": "audio/fr/time-juil-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Shareculture-juillet.wav — Speaker: Shareculture Recorder: Shareculture — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Shareculture-juillet.wav"
     },
     {
       "id": "time-aout",
@@ -83,7 +111,11 @@
       "english": "August",
       "example": "Nous sommes en août.",
       "exampleEn": "It is August.",
-      "icon": "custom/month-aout.svg"
+      "icon": "custom/month-aout.svg",
+      "audio": "audio/fr/time-aout.mp3",
+      "audioExample": "audio/fr/time-aout-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sayoxime-août.wav — Speaker: Sayoxime Recorder: Sayoxime — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sayoxime-ao%C3%BBt.wav"
     },
     {
       "id": "time-sept",
@@ -93,7 +125,11 @@
       "english": "September",
       "example": "Nous sommes en septembre.",
       "exampleEn": "It is September.",
-      "icon": "custom/month-sept.svg"
+      "icon": "custom/month-sept.svg",
+      "audio": "audio/fr/time-sept.mp3",
+      "audioExample": "audio/fr/time-sept-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-septembre.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-septembre.wav"
     },
     {
       "id": "time-oct",
@@ -103,7 +139,11 @@
       "english": "October",
       "example": "Nous sommes en octobre.",
       "exampleEn": "It is October.",
-      "icon": "custom/month-oct.svg"
+      "icon": "custom/month-oct.svg",
+      "audio": "audio/fr/time-oct.mp3",
+      "audioExample": "audio/fr/time-oct-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-octobre.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-octobre.wav"
     },
     {
       "id": "time-nov",
@@ -113,7 +153,11 @@
       "english": "November",
       "example": "Nous sommes en novembre.",
       "exampleEn": "It is November.",
-      "icon": "custom/month-nov.svg"
+      "icon": "custom/month-nov.svg",
+      "audio": "audio/fr/time-nov.mp3",
+      "audioExample": "audio/fr/time-nov-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-novembre.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-novembre.wav"
     },
     {
       "id": "time-dec",
@@ -123,7 +167,11 @@
       "english": "December",
       "example": "Nous sommes en décembre.",
       "exampleEn": "It is December.",
-      "icon": "custom/month-dec.svg"
+      "icon": "custom/month-dec.svg",
+      "audio": "audio/fr/time-dec.mp3",
+      "audioExample": "audio/fr/time-dec-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-décembre.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-d%C3%A9cembre.wav"
     },
     {
       "id": "time-printemps",
@@ -133,7 +181,13 @@
       "english": "spring",
       "example": "Au printemps, il pleut.",
       "exampleEn": "In spring, it rains.",
-      "icon": "twemoji/1f338.svg"
+      "icon": "twemoji/1f338.svg",
+      "photo": "photos/time-printemps.webp",
+      "photoCredit": "Cherry blossom trees in Bemmel.jpg — Lendskaip — CC0 — https://commons.wikimedia.org/wiki/File:Cherry_blossom_trees_in_Bemmel.jpg",
+      "audio": "audio/fr/time-printemps.mp3",
+      "audioExample": "audio/fr/time-printemps-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Guilhelma-printemps.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-printemps.wav"
     },
     {
       "id": "time-ete",
@@ -143,7 +197,13 @@
       "english": "summer",
       "example": "En été, il fait chaud.",
       "exampleEn": "In summer, it is hot.",
-      "icon": "twemoji/2600.svg"
+      "icon": "twemoji/2600.svg",
+      "photo": "photos/time-ete.webp",
+      "photoCredit": "Evening summer sunshine, Peel - geograph.org.uk - 5076631.jpg — Christine Johnstone — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Evening_summer_sunshine,_Peel_-_geograph.org.uk_-_5076631.jpg",
+      "audio": "audio/fr/time-ete.mp3",
+      "audioExample": "audio/fr/time-ete-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Pamputt-été.wav — Speaker: Pamputt Recorder: Pamputt — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Pamputt-%C3%A9t%C3%A9.wav"
     },
     {
       "id": "time-automne",
@@ -153,7 +213,13 @@
       "english": "autumn",
       "example": "En automne, les feuilles tombent.",
       "exampleEn": "In autumn, the leaves fall.",
-      "icon": "twemoji/1f342.svg"
+      "icon": "twemoji/1f342.svg",
+      "photo": "photos/time-automne.webp",
+      "photoCredit": "Autumn park in Quebec City.jpg — Wilfredo Rodríguez (Wilfredor) — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Autumn_park_in_Quebec_City.jpg",
+      "audio": "audio/fr/time-automne.mp3",
+      "audioExample": "audio/fr/time-automne-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-automne.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-automne.wav"
     },
     {
       "id": "time-hiver",
@@ -163,7 +229,13 @@
       "english": "winter",
       "example": "En hiver, il fait froid.",
       "exampleEn": "In winter, it is cold.",
-      "icon": "twemoji/2744.svg"
+      "icon": "twemoji/2744.svg",
+      "photo": "photos/time-hiver.webp",
+      "photoCredit": "Winter Landscape with Snow-covered Trees (SM 535).png — Jacob van Ruisdael — PDM-owner — https://commons.wikimedia.org/wiki/File:Winter_Landscape_with_Snow-covered_Trees_(SM_535).png",
+      "audio": "audio/fr/time-hiver.mp3",
+      "audioExample": "audio/fr/time-hiver-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-WikiLucas00-hiver.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-hiver.wav"
     },
     {
       "id": "time-toujours",
@@ -173,7 +245,11 @@
       "english": "always",
       "example": "Je prends toujours un café.",
       "exampleEn": "I always have a coffee.",
-      "icon": "twemoji/1f501.svg"
+      "icon": "twemoji/1f501.svg",
+      "audio": "audio/fr/time-toujours.mp3",
+      "audioExample": "audio/fr/time-toujours-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-toujours.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-toujours.wav"
     },
     {
       "id": "time-souvent",
@@ -183,7 +259,11 @@
       "english": "often",
       "example": "Nous mangeons souvent à la maison.",
       "exampleEn": "We often eat at home.",
-      "icon": "twemoji/1f4c6.svg"
+      "icon": "twemoji/1f4c6.svg",
+      "audio": "audio/fr/time-souvent.mp3",
+      "audioExample": "audio/fr/time-souvent-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-WikiLucas00-souvent.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-souvent.wav"
     },
     {
       "id": "time-parfois",
@@ -193,7 +273,11 @@
       "english": "sometimes",
       "example": "Parfois, on sort le soir.",
       "exampleEn": "Sometimes we go out in the evening.",
-      "icon": "twemoji/1f4ad.svg"
+      "icon": "twemoji/1f4ad.svg",
+      "audio": "audio/fr/time-parfois.mp3",
+      "audioExample": "audio/fr/time-parfois-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Ben (Mathsou)-parfois.wav — Speaker: Ben Recorder: Mathsou — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ben_(Mathsou)-parfois.wav"
     },
     {
       "id": "time-rarement",
@@ -203,7 +287,11 @@
       "english": "rarely",
       "example": "Je sors rarement le lundi.",
       "exampleEn": "I rarely go out on Monday.",
-      "icon": "twemoji/1f422.svg"
+      "icon": "twemoji/1f422.svg",
+      "audio": "audio/fr/time-rarement.mp3",
+      "audioExample": "audio/fr/time-rarement-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-rarement.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-rarement.wav"
     },
     {
       "id": "time-jamais",
@@ -213,7 +301,11 @@
       "english": "never",
       "example": "Je ne bois jamais de bière.",
       "exampleEn": "I never drink beer.",
-      "icon": "twemoji/274c.svg"
+      "icon": "twemoji/274c.svg",
+      "audio": "audio/fr/time-jamais.mp3",
+      "audioExample": "audio/fr/time-jamais-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Shareculture-Jamais.wav — Speaker: Shareculture Recorder: Shareculture — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Shareculture-Jamais.wav"
     },
     {
       "id": "time-dhabitude",
@@ -223,7 +315,11 @@
       "english": "usually",
       "example": "D'habitude, je me lève à sept heures.",
       "exampleEn": "I usually get up at seven.",
-      "icon": "twemoji/1f5d3.svg"
+      "icon": "twemoji/1f5d3.svg",
+      "audio": "audio/fr/time-dhabitude.mp3",
+      "audioExample": "audio/fr/time-dhabitude-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-WikiLucas00-d’habitude.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-d%E2%80%99habitude.wav"
     },
     {
       "id": "time-tous-les-jours",
@@ -233,7 +329,11 @@
       "english": "every day",
       "example": "Je travaille tous les jours.",
       "exampleEn": "I work every day.",
-      "icon": "twemoji/1f4c5.svg"
+      "icon": "twemoji/1f4c5.svg",
+      "audio": "audio/fr/time-tous-les-jours.mp3",
+      "audioExample": "audio/fr/time-tous-les-jours-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-une-fois",
@@ -243,7 +343,11 @@
       "english": "once",
       "example": "Une fois par semaine.",
       "exampleEn": "Once a week.",
-      "icon": "custom/num-1.svg"
+      "icon": "custom/num-1.svg",
+      "audio": "audio/fr/time-une-fois.mp3",
+      "audioExample": "audio/fr/time-une-fois-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Lyokoï-une fois.wav — Speaker: Lyokoï Recorder: Lyokoï — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lyoko%C3%AF-une_fois.wav"
     },
     {
       "id": "time-et-quart",
@@ -253,7 +357,11 @@
       "english": "quarter past",
       "example": "Il est deux heures et quart.",
       "exampleEn": "It is quarter past two.",
-      "icon": "twemoji/1f552.svg"
+      "icon": "twemoji/1f552.svg",
+      "audio": "audio/fr/time-et-quart.mp3",
+      "audioExample": "audio/fr/time-et-quart-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-et-demie",
@@ -263,7 +371,11 @@
       "english": "half past",
       "example": "Il est huit heures et demie.",
       "exampleEn": "It is half past eight.",
-      "icon": "twemoji/1f555.svg"
+      "icon": "twemoji/1f555.svg",
+      "audio": "audio/fr/time-et-demie.mp3",
+      "audioExample": "audio/fr/time-et-demie-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-moins-le-quart",
@@ -273,7 +385,11 @@
       "english": "quarter to",
       "example": "Il est moins le quart.",
       "exampleEn": "It is quarter to.",
-      "icon": "twemoji/1f55a.svg"
+      "icon": "twemoji/1f55a.svg",
+      "audio": "audio/fr/time-moins-le-quart.mp3",
+      "audioExample": "audio/fr/time-moins-le-quart-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-pile",
@@ -283,7 +399,11 @@
       "english": "exactly / on the dot",
       "example": "Le train part à dix heures pile.",
       "exampleEn": "The train leaves at ten o'clock exactly.",
-      "icon": "twemoji/23f0.svg"
+      "icon": "twemoji/23f0.svg",
+      "audio": "audio/fr/time-pile.mp3",
+      "audioExample": "audio/fr/time-pile-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-pile.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-pile.wav"
     },
     {
       "id": "time-minuit",
@@ -293,7 +413,11 @@
       "english": "midnight",
       "example": "Il est minuit.",
       "exampleEn": "It is midnight.",
-      "icon": "twemoji/1f319.svg"
+      "icon": "twemoji/1f319.svg",
+      "audio": "audio/fr/time-minuit.mp3",
+      "audioExample": "audio/fr/time-minuit-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-minuit.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-minuit.wav"
     },
     {
       "id": "time-une-heure",
@@ -303,7 +427,11 @@
       "english": "It's one o'clock",
       "example": "Il est une heure.",
       "exampleEn": "It's one o'clock.",
-      "icon": "twemoji/1f550.svg"
+      "icon": "twemoji/1f550.svg",
+      "audio": "audio/fr/time-une-heure.mp3",
+      "audioExample": "audio/fr/time-une-heure-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-a-quelle-heure",
@@ -313,7 +441,11 @@
       "english": "At what time?",
       "example": "À quelle heure est le dîner ?",
       "exampleEn": "What time is dinner?",
-      "icon": "twemoji/1f551.svg"
+      "icon": "twemoji/1f551.svg",
+      "audio": "audio/fr/time-a-quelle-heure.mp3",
+      "audioExample": "audio/fr/time-a-quelle-heure-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-à quelle heure.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-%C3%A0_quelle_heure.wav"
     },
     {
       "id": "time-en-retard",
@@ -323,7 +455,11 @@
       "english": "I'm late",
       "example": "Pardon, je suis en retard.",
       "exampleEn": "Sorry, I'm late.",
-      "icon": "twemoji/23f3.svg"
+      "icon": "twemoji/23f3.svg",
+      "audio": "audio/fr/time-en-retard.mp3",
+      "audioExample": "audio/fr/time-en-retard-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-a-lheure",
@@ -333,7 +469,11 @@
       "english": "I'm on time",
       "example": "Je suis à l'heure.",
       "exampleEn": "I'm on time.",
-      "icon": "twemoji/2705.svg"
+      "icon": "twemoji/2705.svg",
+      "audio": "audio/fr/time-a-lheure.mp3",
+      "audioExample": "audio/fr/time-a-lheure-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-dans-cinq",
@@ -343,7 +483,11 @@
       "english": "In five minutes",
       "example": "J'arrive dans cinq minutes.",
       "exampleEn": "I'll be there in five minutes.",
-      "icon": "twemoji/23f1.svg"
+      "icon": "twemoji/23f1.svg",
+      "audio": "audio/fr/time-dans-cinq.mp3",
+      "audioExample": "audio/fr/time-dans-cinq-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-anniversaire",
@@ -353,7 +497,13 @@
       "english": "birthday",
       "example": "C'est l'anniversaire de Paul.",
       "exampleEn": "It's Paul's birthday.",
-      "icon": "twemoji/1f382.svg"
+      "icon": "twemoji/1f382.svg",
+      "photo": "photos/time-anniversaire.webp",
+      "photoCredit": "Italy - birthday cake with candles 5.jpg — Francesca Cesa Bianchi, Milano — CC BY-SA 3.0 it — https://commons.wikimedia.org/wiki/File:Italy_-_birthday_cake_with_candles_5.jpg",
+      "audio": "audio/fr/time-anniversaire.mp3",
+      "audioExample": "audio/fr/time-anniversaire-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines3-anniversaire.wav — Speaker: Aemines3 Recorder: Aemines3 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines3-anniversaire.wav"
     },
     {
       "id": "time-date",
@@ -363,7 +513,11 @@
       "english": "the date",
       "example": "Quelle est la date aujourd'hui ?",
       "exampleEn": "What's the date today?",
-      "icon": "twemoji/1f4c5.svg"
+      "icon": "twemoji/1f4c5.svg",
+      "audio": "audio/fr/time-date.mp3",
+      "audioExample": "audio/fr/time-date-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-date.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-date.wav"
     },
     {
       "id": "time-calendrier",
@@ -373,7 +527,13 @@
       "english": "calendar",
       "example": "Regarde le calendrier.",
       "exampleEn": "Look at the calendar.",
-      "icon": "twemoji/1f5d3.svg"
+      "icon": "twemoji/1f5d3.svg",
+      "photo": "photos/time-calendrier.webp",
+      "photoCredit": "WallCalendar.jpg — Claudio Elias — Public domain — https://commons.wikimedia.org/wiki/File:WallCalendar.jpg",
+      "audio": "audio/fr/time-calendrier.mp3",
+      "audioExample": "audio/fr/time-calendrier-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-calendrier.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-calendrier.wav"
     },
     {
       "id": "time-tot",
@@ -383,7 +543,11 @@
       "english": "early",
       "example": "Je me lève tôt.",
       "exampleEn": "I get up early.",
-      "icon": "twemoji/1f305.svg"
+      "icon": "twemoji/1f305.svg",
+      "audio": "audio/fr/time-tot.mp3",
+      "audioExample": "audio/fr/time-tot-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Estrie-tôt.wav — Speaker: Estrie Recorder: Estrie — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Estrie-t%C3%B4t.wav"
     },
     {
       "id": "time-tard",
@@ -393,7 +557,11 @@
       "english": "late",
       "example": "On dîne tard.",
       "exampleEn": "We have dinner late.",
-      "icon": "twemoji/1f303.svg"
+      "icon": "twemoji/1f303.svg",
+      "audio": "audio/fr/time-tard.mp3",
+      "audioExample": "audio/fr/time-tard-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-GrandCelinien-tard.wav — Speaker: GrandCelinien Recorder: GrandCelinien — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-GrandCelinien-tard.wav"
     },
     {
       "id": "time-bientot",
@@ -403,7 +571,11 @@
       "english": "soon",
       "example": "Le train arrive bientôt.",
       "exampleEn": "The train arrives soon.",
-      "icon": "twemoji/23f3.svg"
+      "icon": "twemoji/23f3.svg",
+      "audio": "audio/fr/time-bientot.mp3",
+      "audioExample": "audio/fr/time-bientot-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Guilhelma-bientôt.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-bient%C3%B4t.wav"
     }
   ]
 }

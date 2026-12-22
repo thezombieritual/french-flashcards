@@ -1,0 +1,9 @@
+{
+  "id": "meals-sur-place",
+  "french": "Sur place",
+  "audio": "audio/fr/meals-sur-place.mp3",
+  "audioExample": "audio/fr/meals-sur-place-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22135
+}

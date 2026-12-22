@@ -1,0 +1,9 @@
+{
+  "id": "travel-retard",
+  "french": "Le train a du retard",
+  "audio": "audio/fr/travel-retard.mp3",
+  "audioExample": "audio/fr/travel-retard-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26054
+}
