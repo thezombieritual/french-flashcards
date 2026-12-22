@@ -1,0 +1,9 @@
+{
+  "id": "house-froid",
+  "french": "Il fait froid",
+  "audio": "audio/fr/house-froid.mp3",
+  "audioExample": "audio/fr/house-froid-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21874
+}

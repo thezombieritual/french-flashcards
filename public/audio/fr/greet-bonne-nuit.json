@@ -1,0 +1,9 @@
+{
+  "id": "greet-bonne-nuit",
+  "french": "Bonne nuit",
+  "audio": "audio/fr/greet-bonne-nuit.mp3",
+  "audioExample": "audio/fr/greet-bonne-nuit-ex.mp3",
+  "audioSource": "lingua-libre",
+  "audioCredit": "LL-Q150 (fra)-XANA000-bonne nuit.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-bonne_nuit.wav",
+  "bytes": 17041
+}

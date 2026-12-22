@@ -1,0 +1,9 @@
+{
+  "id": "meals-emporter",
+  "french": "À emporter",
+  "audio": "audio/fr/meals-emporter.mp3",
+  "audioExample": "audio/fr/meals-emporter-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20176
+}

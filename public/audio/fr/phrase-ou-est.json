@@ -1,0 +1,9 @@
+{
+  "id": "phrase-ou-est",
+  "french": "Où est… ?",
+  "audio": "audio/fr/phrase-ou-est.mp3",
+  "audioExample": "audio/fr/phrase-ou-est-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19784
+}

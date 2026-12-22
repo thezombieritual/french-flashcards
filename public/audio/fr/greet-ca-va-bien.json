@@ -1,0 +1,9 @@
+{
+  "id": "greet-ca-va-bien",
+  "french": "Ça va bien",
+  "audio": "audio/fr/greet-ca-va-bien.mp3",
+  "audioExample": "audio/fr/greet-ca-va-bien-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22396
+}

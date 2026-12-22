@@ -1,0 +1,9 @@
+{
+  "id": "phrase-on-y-va",
+  "french": "On y va",
+  "audio": "audio/fr/phrase-on-y-va.mp3",
+  "audioExample": "audio/fr/phrase-on-y-va-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19784
+}

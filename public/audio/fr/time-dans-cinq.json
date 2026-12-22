@@ -1,0 +1,9 @@
+{
+  "id": "time-dans-cinq",
+  "french": "Dans cinq minutes",
+  "audio": "audio/fr/time-dans-cinq.mp3",
+  "audioExample": "audio/fr/time-dans-cinq-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23441
+}

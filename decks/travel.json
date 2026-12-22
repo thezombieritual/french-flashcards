@@ -13,7 +13,13 @@
       "english": "train",
       "example": "Je prends le train.",
       "exampleEn": "I take the train.",
-      "icon": "twemoji/1f686.svg"
+      "icon": "twemoji/1f686.svg",
+      "photo": "photos/travel-train.webp",
+      "photoCredit": "The Overland passenger train Ararat Victoria.jpg — Tomoyn — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:The_Overland_passenger_train_Ararat_Victoria.jpg",
+      "audio": "audio/fr/travel-train.mp3",
+      "audioExample": "audio/fr/travel-train-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Phmavipe-train.wav — Speaker: Phmavipe Recorder: Phmavipe — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Phmavipe-train.wav"
     },
     {
       "id": "travel-bus",
@@ -23,7 +29,13 @@
       "english": "bus",
       "example": "Le bus est en retard.",
       "exampleEn": "The bus is late.",
-      "icon": "twemoji/1f68c.svg"
+      "icon": "twemoji/1f68c.svg",
+      "photo": "photos/travel-bus.webp",
+      "photoCredit": "Landskrona City bus 1.jpg — Barcaviktor25 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Landskrona_City_bus_1.jpg",
+      "audio": "audio/fr/travel-bus.mp3",
+      "audioExample": "audio/fr/travel-bus-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Phmavipe-bus.wav — Speaker: Phmavipe Recorder: Phmavipe — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Phmavipe-bus.wav"
     },
     {
       "id": "travel-metro",
@@ -33,7 +45,13 @@
       "english": "metro",
       "example": "On prend le métro.",
       "exampleEn": "We take the metro.",
-      "icon": "twemoji/1f687.svg"
+      "icon": "twemoji/1f687.svg",
+      "photo": "photos/travel-metro.webp",
+      "photoCredit": "Metro train at an underground platform, Rio de Janeiro.jpg — Wilfredo Rodríguez (Wilfredor) — CC0 — https://commons.wikimedia.org/wiki/File:Metro_train_at_an_underground_platform,_Rio_de_Janeiro.jpg",
+      "audio": "audio/fr/travel-metro.mp3",
+      "audioExample": "audio/fr/travel-metro-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-WikiLucas00-métro.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-m%C3%A9tro.wav"
     },
     {
       "id": "travel-tram",
@@ -43,7 +61,13 @@
       "english": "tram",
       "example": "Le tramway s'arrête ici.",
       "exampleEn": "The tram stops here.",
-      "icon": "twemoji/1f68b.svg"
+      "icon": "twemoji/1f68b.svg",
+      "photo": "photos/travel-tram.webp",
+      "photoCredit": "Flexity Tram Zürich 4001.jpg — Chme82 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Flexity_Tram_Z%C3%BCrich_4001.jpg",
+      "audio": "audio/fr/travel-tram.mp3",
+      "audioExample": "audio/fr/travel-tram-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-DSwissK-tramway.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-tramway.wav"
     },
     {
       "id": "travel-avion",
@@ -53,7 +77,13 @@
       "english": "plane",
       "example": "L'avion part à midi.",
       "exampleEn": "The plane leaves at noon.",
-      "icon": "twemoji/2708.svg"
+      "icon": "twemoji/2708.svg",
+      "photo": "photos/travel-avion.webp",
+      "photoCredit": "Passenger airplane (Unsplash).jpg — Jordan Sanchez jordaneil — CC0 — https://commons.wikimedia.org/wiki/File:Passenger_airplane_(Unsplash).jpg",
+      "audio": "audio/fr/travel-avion.mp3",
+      "audioExample": "audio/fr/travel-avion-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-avion.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-avion.wav"
     },
     {
       "id": "travel-taxi",
@@ -63,7 +93,13 @@
       "english": "taxi",
       "example": "On prend un taxi ?",
       "exampleEn": "Shall we take a taxi?",
-      "icon": "twemoji/1f695.svg"
+      "icon": "twemoji/1f695.svg",
+      "photo": "photos/travel-taxi.webp",
+      "photoCredit": "New York Checker Cab at King's Cross Classic Car Show - 21975559165.jpg — Matt Kieffer — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:New_York_Checker_Cab_at_King%27s_Cross_Classic_Car_Show_-_21975559165.jpg",
+      "audio": "audio/fr/travel-taxi.mp3",
+      "audioExample": "audio/fr/travel-taxi-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines4-taxi.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-taxi.wav"
     },
     {
       "id": "travel-velo",
@@ -73,7 +109,13 @@
       "english": "bicycle",
       "example": "Je vais au travail à vélo.",
       "exampleEn": "I cycle to work.",
-      "icon": "twemoji/1f6b2.svg"
+      "icon": "twemoji/1f6b2.svg",
+      "photo": "photos/travel-velo.webp",
+      "photoCredit": "Parked bicycle with graffitied building facade and doors in Amsterdam.jpg — Basile Morin — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Parked_bicycle_with_graffitied_building_facade_and_doors_in_Amsterdam.jpg",
+      "audio": "audio/fr/travel-velo.mp3",
+      "audioExample": "audio/fr/travel-velo-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-vélo.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-v%C3%A9lo.wav"
     },
     {
       "id": "travel-voiture",
@@ -83,7 +125,13 @@
       "english": "car",
       "example": "La voiture est au garage.",
       "exampleEn": "The car is in the garage.",
-      "icon": "twemoji/1f697.svg"
+      "icon": "twemoji/1f697.svg",
+      "photo": "photos/travel-voiture.webp",
+      "photoCredit": "Car park with unusual parked car - geograph.org.uk - 1021335.jpg — ceridwen — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Car_park_with_unusual_parked_car_-_geograph.org.uk_-_1021335.jpg",
+      "audio": "audio/fr/travel-voiture.mp3",
+      "audioExample": "audio/fr/travel-voiture-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Origamimi38-voiture.wav — Speaker: Origamimi38 Recorder: Origamimi38 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Origamimi38-voiture.wav"
     },
     {
       "id": "travel-moto",
@@ -93,7 +141,13 @@
       "english": "motorbike",
       "example": "Il a une moto.",
       "exampleEn": "He has a motorbike.",
-      "icon": "twemoji/1f3cd.svg"
+      "icon": "twemoji/1f3cd.svg",
+      "photo": "photos/travel-moto.webp",
+      "photoCredit": "Motorcycle parked on the side of the street.jpg — mycurrency.com — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Motorcycle_parked_on_the_side_of_the_street.jpg",
+      "audio": "audio/fr/travel-moto.mp3",
+      "audioExample": "audio/fr/travel-moto-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-moto.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-moto.wav"
     },
     {
       "id": "travel-a-pied",
@@ -103,7 +157,11 @@
       "english": "on foot",
       "example": "J'y vais à pied.",
       "exampleEn": "I'm going on foot.",
-      "icon": "twemoji/1f6b6.svg"
+      "icon": "twemoji/1f6b6.svg",
+      "audio": "audio/fr/travel-a-pied.mp3",
+      "audioExample": "audio/fr/travel-a-pied-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-WikiLucas00-à pied.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-%C3%A0_pied.wav"
     },
     {
       "id": "travel-billet",
@@ -113,7 +171,13 @@
       "english": "ticket",
       "example": "Un billet pour Lyon, s'il vous plaît.",
       "exampleEn": "A ticket to Lyon, please.",
-      "icon": "twemoji/1f3ab.svg"
+      "icon": "twemoji/1f3ab.svg",
+      "photo": "photos/travel-billet.webp",
+      "photoCredit": "Ticket SNCF-TER.jpg — Tangopaso — Public domain — https://commons.wikimedia.org/wiki/File:Ticket_SNCF-TER.jpg",
+      "audio": "audio/fr/travel-billet.mp3",
+      "audioExample": "audio/fr/travel-billet-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines4-billet.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-billet.wav"
     },
     {
       "id": "travel-quai",
@@ -123,7 +187,13 @@
       "english": "platform",
       "example": "Le train est au quai deux.",
       "exampleEn": "The train is at platform two.",
-      "icon": "custom/platform.svg"
+      "icon": "custom/platform.svg",
+      "photo": "photos/travel-quai.webp",
+      "photoCredit": "Platform no.2 of Eluru Railway station (01).jpg — iMahesh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Platform_no.2_of_Eluru_Railway_station_(01).jpg",
+      "audio": "audio/fr/travel-quai.mp3",
+      "audioExample": "audio/fr/travel-quai-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-quai.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-quai.wav"
     },
     {
       "id": "travel-gare",
@@ -133,7 +203,13 @@
       "english": "train station",
       "example": "La gare est près d'ici.",
       "exampleEn": "The station is nearby.",
-      "icon": "twemoji/1f689.svg"
+      "icon": "twemoji/1f689.svg",
+      "photo": "photos/travel-gare.webp",
+      "photoCredit": "Railway Station Building Corniglia Sep23 A7C 07061.jpg — This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract. — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Railway_Station_Building_Corniglia_Sep23_A7C_07061.jpg",
+      "audio": "audio/fr/travel-gare.mp3",
+      "audioExample": "audio/fr/travel-gare-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Estrie-gare.wav — Speaker: Estrie Recorder: Estrie — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Estrie-gare.wav"
     },
     {
       "id": "travel-aeroport",
@@ -143,7 +219,13 @@
       "english": "airport",
       "example": "L'aéroport est loin.",
       "exampleEn": "The airport is far.",
-      "icon": "twemoji/1f6eb.svg"
+      "icon": "twemoji/1f6eb.svg",
+      "photo": "photos/travel-aeroport.webp",
+      "photoCredit": "Berlin Brandenburg Airport Terminal 1.jpg — Arne Müseler — CC BY-SA 3.0 de — https://commons.wikimedia.org/wiki/File:Berlin_Brandenburg_Airport_Terminal_1.jpg",
+      "audio": "audio/fr/travel-aeroport.mp3",
+      "audioExample": "audio/fr/travel-aeroport-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-aéroport.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-a%C3%A9roport.wav"
     },
     {
       "id": "travel-station",
@@ -153,7 +235,13 @@
       "english": "station (metro)",
       "example": "Quelle est la prochaine station ?",
       "exampleEn": "What is the next station?",
-      "icon": "twemoji/1f687.svg"
+      "icon": "twemoji/1f687.svg",
+      "photo": "photos/travel-station.webp",
+      "photoCredit": "Metro station entrance (édicule Guimard) Porte Dauphine Paris 16e 002.jpg — Moonik — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Metro_station_entrance_(%C3%A9dicule_Guimard)_Porte_Dauphine_Paris_16e_002.jpg",
+      "audio": "audio/fr/travel-station.mp3",
+      "audioExample": "audio/fr/travel-station-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-station.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-station.wav"
     },
     {
       "id": "travel-arret",
@@ -163,7 +251,13 @@
       "english": "stop",
       "example": "L'arrêt de bus est là.",
       "exampleEn": "The bus stop is there.",
-      "icon": "twemoji/1f68f.svg"
+      "icon": "twemoji/1f68f.svg",
+      "photo": "photos/travel-arret.webp",
+      "photoCredit": "Bus shelter and stop at Millfield Shopping Centre, Clonard Road, Balbriggan - geograph.org.uk - 4020301.jpg — P L Chadwick — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Bus_shelter_and_stop_at_Millfield_Shopping_Centre,_Clonard_Road,_Balbriggan_-_geograph.org.uk_-_4020301.jpg",
+      "audio": "audio/fr/travel-arret.mp3",
+      "audioExample": "audio/fr/travel-arret-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-arrêt.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-arr%C3%AAt.wav"
     },
     {
       "id": "travel-passeport",
@@ -173,7 +267,13 @@
       "english": "passport",
       "example": "J'ai mon passeport.",
       "exampleEn": "I have my passport.",
-      "icon": "twemoji/1f4c7.svg"
+      "icon": "twemoji/1f4c7.svg",
+      "photo": "photos/travel-passeport.webp",
+      "photoCredit": "US old and new passport booklet cover versions.png — Department of State — Public domain — https://commons.wikimedia.org/wiki/File:US_old_and_new_passport_booklet_cover_versions.png",
+      "audio": "audio/fr/travel-passeport.mp3",
+      "audioExample": "audio/fr/travel-passeport-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Mathieu Kappler-passeport.wav — Speaker: Mathieu Kappler Recorder: Mathieu Kappler — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mathieu_Kappler-passeport.wav"
     },
     {
       "id": "travel-valise",
@@ -183,7 +283,13 @@
       "english": "suitcase",
       "example": "La valise est lourde.",
       "exampleEn": "The suitcase is heavy.",
-      "icon": "twemoji/1f9f3.svg"
+      "icon": "twemoji/1f9f3.svg",
+      "photo": "photos/travel-valise.webp",
+      "photoCredit": "Suitcase BW 2025-08-17 14-54-11.jpg — Berthold Werner — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Suitcase_BW_2025-08-17_14-54-11.jpg",
+      "audio": "audio/fr/travel-valise.mp3",
+      "audioExample": "audio/fr/travel-valise-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-valise.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-valise.wav"
     },
     {
       "id": "travel-sac",
@@ -193,7 +299,13 @@
       "english": "bag",
       "example": "Mon sac est sous le siège.",
       "exampleEn": "My bag is under the seat.",
-      "icon": "twemoji/1f392.svg"
+      "icon": "twemoji/1f392.svg",
+      "photo": "photos/travel-sac.webp",
+      "photoCredit": "Jack Kerouac's traveling bag (detail).jpg — Prosopee — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Jack_Kerouac%27s_traveling_bag_(detail).jpg",
+      "audio": "audio/fr/travel-sac.mp3",
+      "audioExample": "audio/fr/travel-sac-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-sac.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-sac.wav"
     },
     {
       "id": "travel-plan",
@@ -203,7 +315,13 @@
       "english": "map",
       "example": "Tu as un plan de la ville ?",
       "exampleEn": "Do you have a map of the city?",
-      "icon": "twemoji/1f5fa.svg"
+      "icon": "twemoji/1f5fa.svg",
+      "photo": "photos/travel-plan.webp",
+      "photoCredit": "Bristol City Council paper map.jpg — Updw1234 — CC0 — https://commons.wikimedia.org/wiki/File:Bristol_City_Council_paper_map.jpg",
+      "audio": "audio/fr/travel-plan.mp3",
+      "audioExample": "audio/fr/travel-plan-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Lunagrouh-plan.wav — Speaker: Lunagrouh Recorder: Lunagrouh — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lunagrouh-plan.wav"
     },
     {
       "id": "travel-gauche",
@@ -213,7 +331,11 @@
       "english": "on the left",
       "example": "Tournez à gauche.",
       "exampleEn": "Turn left.",
-      "icon": "twemoji/2b05.svg"
+      "icon": "twemoji/2b05.svg",
+      "audio": "audio/fr/travel-gauche.mp3",
+      "audioExample": "audio/fr/travel-gauche-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-DSwissK-à gauche.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-%C3%A0_gauche.wav"
     },
     {
       "id": "travel-droite",
@@ -223,7 +345,11 @@
       "english": "on the right",
       "example": "C'est à droite.",
       "exampleEn": "It's on the right.",
-      "icon": "twemoji/27a1.svg"
+      "icon": "twemoji/27a1.svg",
+      "audio": "audio/fr/travel-droite.mp3",
+      "audioExample": "audio/fr/travel-droite-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Mecanautes-à droite.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-%C3%A0_droite.wav"
     },
     {
       "id": "travel-tout-droit",
@@ -233,7 +359,11 @@
       "english": "straight ahead",
       "example": "Allez tout droit.",
       "exampleEn": "Go straight ahead.",
-      "icon": "twemoji/2b06.svg"
+      "icon": "twemoji/2b06.svg",
+      "audio": "audio/fr/travel-tout-droit.mp3",
+      "audioExample": "audio/fr/travel-tout-droit-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-tout droit.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-tout_droit.wav"
     },
     {
       "id": "travel-pres",
@@ -243,7 +373,11 @@
       "english": "near",
       "example": "C'est près de la gare.",
       "exampleEn": "It's near the station.",
-      "icon": "twemoji/1f4cd.svg"
+      "icon": "twemoji/1f4cd.svg",
+      "audio": "audio/fr/travel-pres.mp3",
+      "audioExample": "audio/fr/travel-pres-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-XANA000-près.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-pr%C3%A8s.wav"
     },
     {
       "id": "travel-loin",
@@ -253,7 +387,11 @@
       "english": "far",
       "example": "C'est loin d'ici ?",
       "exampleEn": "Is it far from here?",
-      "icon": "twemoji/1f30d.svg"
+      "icon": "twemoji/1f30d.svg",
+      "audio": "audio/fr/travel-loin.mp3",
+      "audioExample": "audio/fr/travel-loin-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-ClasseNoes-loin.wav — Speaker: ClasseNoes Recorder: ClasseNoes — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-ClasseNoes-loin.wav"
     },
     {
       "id": "travel-hotel",
@@ -263,7 +401,13 @@
       "english": "hotel",
       "example": "L'hôtel est au centre.",
       "exampleEn": "The hotel is in the centre.",
-      "icon": "twemoji/1f3e8.svg"
+      "icon": "twemoji/1f3e8.svg",
+      "photo": "photos/travel-hotel.webp",
+      "photoCredit": "HARD HOTEL partial view of the text ORCHARD HOTEL written on the facade of the building in Orchard Road Singapore.jpg — Basile Morin — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HARD_HOTEL_partial_view_of_the_text_ORCHARD_HOTEL_written_on_the_facade_of_the_building_in_Orchard_Road_Singapore.jpg",
+      "audio": "audio/fr/travel-hotel.mp3",
+      "audioExample": "audio/fr/travel-hotel-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-GrandCelinien-hôtel.wav — Speaker: GrandCelinien Recorder: GrandCelinien — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-GrandCelinien-h%C3%B4tel.wav"
     },
     {
       "id": "travel-reservation",
@@ -273,7 +417,11 @@
       "english": "booking",
       "example": "J'ai une réservation.",
       "exampleEn": "I have a booking.",
-      "icon": "twemoji/1f4c5.svg"
+      "icon": "twemoji/1f4c5.svg",
+      "audio": "audio/fr/travel-reservation.mp3",
+      "audioExample": "audio/fr/travel-reservation-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-WikiLucas00-réservation.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-r%C3%A9servation.wav"
     },
     {
       "id": "travel-depart",
@@ -283,7 +431,11 @@
       "english": "departure",
       "example": "Le départ est à neuf heures.",
       "exampleEn": "Departure is at nine.",
-      "icon": "twemoji/1f6eb.svg"
+      "icon": "twemoji/1f6eb.svg",
+      "audio": "audio/fr/travel-depart.mp3",
+      "audioExample": "audio/fr/travel-depart-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-départ.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-d%C3%A9part.wav"
     },
     {
       "id": "travel-arrivee",
@@ -293,7 +445,11 @@
       "english": "arrival",
       "example": "L'arrivée est à midi.",
       "exampleEn": "Arrival is at noon.",
-      "icon": "twemoji/1f6ec.svg"
+      "icon": "twemoji/1f6ec.svg",
+      "audio": "audio/fr/travel-arrivee.mp3",
+      "audioExample": "audio/fr/travel-arrivee-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-arrivée.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-arriv%C3%A9e.wav"
     },
     {
       "id": "travel-perdu",
@@ -304,7 +460,11 @@
       "example": "Pardon, je suis perdu.",
       "exampleEn": "Sorry, I'm lost.",
       "icon": "twemoji/1f914.svg",
-      "note": "Said by a man. A woman says « je suis perdue »."
+      "note": "Said by a man. A woman says « je suis perdue ».",
+      "audio": "audio/fr/travel-perdu.mp3",
+      "audioExample": "audio/fr/travel-perdu-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-aller-retour",
@@ -314,7 +474,11 @@
       "english": "a return ticket",
       "example": "Un aller-retour, s'il vous plaît.",
       "exampleEn": "A return ticket, please.",
-      "icon": "twemoji/1f501.svg"
+      "icon": "twemoji/1f501.svg",
+      "audio": "audio/fr/travel-aller-retour.mp3",
+      "audioExample": "audio/fr/travel-aller-retour-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-cest-loin",
@@ -324,7 +488,11 @@
       "english": "Is it far?",
       "example": "C'est loin, la gare ?",
       "exampleEn": "Is the station far?",
-      "icon": "twemoji/2753.svg"
+      "icon": "twemoji/2753.svg",
+      "audio": "audio/fr/travel-cest-loin.mp3",
+      "audioExample": "audio/fr/travel-cest-loin-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-ou-gare",
@@ -334,7 +502,11 @@
       "english": "Where is the station?",
       "example": "Excusez-moi, où est la gare ?",
       "exampleEn": "Excuse me, where is the station?",
-      "icon": "twemoji/1f689.svg"
+      "icon": "twemoji/1f689.svg",
+      "audio": "audio/fr/travel-ou-gare.mp3",
+      "audioExample": "audio/fr/travel-ou-gare-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-retard",
@@ -344,7 +516,11 @@
       "english": "The train is delayed",
       "example": "Le train a dix minutes de retard.",
       "exampleEn": "The train is ten minutes late.",
-      "icon": "twemoji/23f0.svg"
+      "icon": "twemoji/23f0.svg",
+      "audio": "audio/fr/travel-retard.mp3",
+      "audioExample": "audio/fr/travel-retard-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "travel-rue",
@@ -354,7 +530,13 @@
       "english": "street",
       "example": "La rue est à droite.",
       "exampleEn": "The street is on the right.",
-      "icon": "twemoji/1f6e3.svg"
+      "icon": "twemoji/1f6e3.svg",
+      "photo": "photos/travel-rue.webp",
+      "photoCredit": "Saxon Street - City Road - geograph.org.uk - 1583369.jpg — Betty Longbottom — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Saxon_Street_-_City_Road_-_geograph.org.uk_-_1583369.jpg",
+      "audio": "audio/fr/travel-rue.mp3",
+      "audioExample": "audio/fr/travel-rue-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Origamimi38-rue.wav — Speaker: Origamimi38 Recorder: Origamimi38 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Origamimi38-rue.wav"
     },
     {
       "id": "travel-pont",
@@ -364,7 +546,13 @@
       "english": "bridge",
       "example": "Le pont est devant vous.",
       "exampleEn": "The bridge is in front of you.",
-      "icon": "twemoji/1f309.svg"
+      "icon": "twemoji/1f309.svg",
+      "photo": "photos/travel-pont.webp",
+      "photoCredit": "Stone Bridge over the River Doon (geograph 6607527).jpg — Andy Waddington — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Stone_Bridge_over_the_River_Doon_(geograph_6607527).jpg",
+      "audio": "audio/fr/travel-pont.mp3",
+      "audioExample": "audio/fr/travel-pont-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Yug-pont.wav — Speaker: Yug Recorder: Yug — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Yug-pont.wav"
     },
     {
       "id": "travel-parking",
@@ -374,7 +562,13 @@
       "english": "car park",
       "example": "Le parking est complet.",
       "exampleEn": "The car park is full.",
-      "icon": "twemoji/1f17f.svg"
+      "icon": "twemoji/1f17f.svg",
+      "photo": "photos/travel-parking.webp",
+      "photoCredit": "Aerial view of an empty car parking lot.jpg — Gabriel Picard — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Aerial_view_of_an_empty_car_parking_lot.jpg",
+      "audio": "audio/fr/travel-parking.mp3",
+      "audioExample": "audio/fr/travel-parking-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Shareculture-parking.wav — Speaker: Shareculture Recorder: Shareculture — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Shareculture-parking.wav"
     },
     {
       "id": "travel-place",
@@ -384,7 +578,13 @@
       "english": "seat / square",
       "example": "Une place côté fenêtre.",
       "exampleEn": "A window seat.",
-      "icon": "twemoji/1f4ba.svg"
+      "icon": "twemoji/1f4ba.svg",
+      "photo": "photos/travel-place.webp",
+      "photoCredit": "MV Spokane empty passenger cabin during COVID crisis.jpg — Bri — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MV_Spokane_empty_passenger_cabin_during_COVID_crisis.jpg",
+      "audio": "audio/fr/travel-place.mp3",
+      "audioExample": "audio/fr/travel-place-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Lepticed7-place.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-place.wav"
     }
   ]
 }

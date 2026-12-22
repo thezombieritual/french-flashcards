@@ -53,7 +53,21 @@ function parseCard(raw: unknown, deckId: string, index: number, deckLanguage: La
     exampleEn,
     icon: typeof icon === 'string' ? icon : '',
     ...(typeof note === 'string' && note ? { note } : {}),
+    ...optionalMedia(card),
     ...extra,
+  };
+}
+
+function optionalMedia(card: Record<string, unknown>): Pick<Card, 'photo' | 'photoCredit' | 'audio' | 'audioExample' | 'audioSource' | 'audioCredit'> {
+  const take = (key: 'photo' | 'photoCredit' | 'audio' | 'audioExample' | 'audioSource' | 'audioCredit') =>
+    typeof card[key] === 'string' && card[key] ? { [key]: card[key] } : {};
+  return {
+    ...take('photo'),
+    ...take('photoCredit'),
+    ...take('audio'),
+    ...take('audioExample'),
+    ...take('audioSource'),
+    ...take('audioCredit'),
   };
 }
 

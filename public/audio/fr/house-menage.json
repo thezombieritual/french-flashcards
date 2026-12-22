@@ -1,0 +1,9 @@
+{
+  "id": "house-menage",
+  "french": "On fait le ménage",
+  "audio": "audio/fr/house-menage.mp3",
+  "audioExample": "audio/fr/house-menage-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23310
+}

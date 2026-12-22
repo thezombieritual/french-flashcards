@@ -13,7 +13,13 @@
       "english": "vegetable",
       "example": "Les légumes sont frais.",
       "exampleEn": "The vegetables are fresh.",
-      "icon": "twemoji/1f966.svg"
+      "icon": "twemoji/1f966.svg",
+      "photo": "photos/meals-legume.webp",
+      "photoCredit": "A vibrant assortment of fresh vegetables.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:A_vibrant_assortment_of_fresh_vegetables.jpg",
+      "audio": "audio/fr/meals-legume.mp3",
+      "audioExample": "audio/fr/meals-legume-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines6-légume.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-l%C3%A9gume.wav"
     },
     {
       "id": "meals-carotte",
@@ -23,7 +29,13 @@
       "english": "carrot",
       "example": "Une carotte, s'il te plaît.",
       "exampleEn": "A carrot, please.",
-      "icon": "twemoji/1f955.svg"
+      "icon": "twemoji/1f955.svg",
+      "photo": "photos/meals-carotte.webp",
+      "photoCredit": "Carrots of many colors.jpg — Stephen Ausmus — Public domain — https://commons.wikimedia.org/wiki/File:Carrots_of_many_colors.jpg",
+      "audio": "audio/fr/meals-carotte.mp3",
+      "audioExample": "audio/fr/meals-carotte-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines5-carotte.wav — Speaker: Aemines5 Recorder: Aemines5 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines5-carotte.wav"
     },
     {
       "id": "meals-tomate",
@@ -33,7 +45,13 @@
       "english": "tomato",
       "example": "La tomate est mûre.",
       "exampleEn": "The tomato is ripe.",
-      "icon": "twemoji/1f345.svg"
+      "icon": "twemoji/1f345.svg",
+      "photo": "photos/meals-tomate.webp",
+      "photoCredit": "Tomato plant 2026 G2.jpg — George Chernilevsky — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Tomato_plant_2026_G2.jpg",
+      "audio": "audio/fr/meals-tomate.mp3",
+      "audioExample": "audio/fr/meals-tomate-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-tomate.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-tomate.wav"
     },
     {
       "id": "meals-pomme-de-terre",
@@ -43,7 +61,13 @@
       "english": "potato",
       "example": "Les pommes de terre sont cuites.",
       "exampleEn": "The potatoes are cooked.",
-      "icon": "twemoji/1f954.svg"
+      "icon": "twemoji/1f954.svg",
+      "photo": "photos/meals-pomme-de-terre.webp",
+      "photoCredit": "HK WC 灣仔道 Road market shop vegetable potato night October 2023 R12S.jpg — Samsing Haui MAENMIN Haujng — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HK_WC_%E7%81%A3%E4%BB%94%E9%81%93_Road_market_shop_vegetable_potato_night_October_2023_R12S.jpg",
+      "audio": "audio/fr/meals-pomme-de-terre.mp3",
+      "audioExample": "audio/fr/meals-pomme-de-terre-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-C. (Hildepont)-pomme de terre.wav — Speaker: C. Recorder: Hildepont — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-C._(Hildepont)-pomme_de_terre.wav"
     },
     {
       "id": "meals-oignon",
@@ -53,7 +77,13 @@
       "english": "onion",
       "example": "L'oignon est dans la soupe.",
       "exampleEn": "The onion is in the soup.",
-      "icon": "twemoji/1f9c5.svg"
+      "icon": "twemoji/1f9c5.svg",
+      "photo": "photos/meals-oignon.webp",
+      "photoCredit": "Mixed onions.jpg — Colin — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg",
+      "audio": "audio/fr/meals-oignon.mp3",
+      "audioExample": "audio/fr/meals-oignon-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-WikiLucas00-oignon.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-oignon.wav"
     },
     {
       "id": "meals-ail",
@@ -63,7 +93,13 @@
       "english": "garlic",
       "example": "J'aime l'ail.",
       "exampleEn": "I like garlic.",
-      "icon": "twemoji/1f9c4.svg"
+      "icon": "twemoji/1f9c4.svg",
+      "photo": "photos/meals-ail.webp",
+      "photoCredit": "Garlic bulbs and cloves.jpg — Ivar Leidus — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg",
+      "audio": "audio/fr/meals-ail.mp3",
+      "audioExample": "audio/fr/meals-ail-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Helenou66-ail.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-ail.wav"
     },
     {
       "id": "meals-champignon",
@@ -73,7 +109,13 @@
       "english": "mushroom",
       "example": "Un champignon, s'il vous plaît.",
       "exampleEn": "A mushroom, please.",
-      "icon": "twemoji/1f344.svg"
+      "icon": "twemoji/1f344.svg",
+      "photo": "photos/meals-champignon.webp",
+      "photoCredit": "Dried mushrooms.jpg — André Karwath aka Aka — CC BY-SA 2.5 — https://commons.wikimedia.org/wiki/File:Dried_mushrooms.jpg",
+      "audio": "audio/fr/meals-champignon.mp3",
+      "audioExample": "audio/fr/meals-champignon-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-0x010C-champignon.wav — Speaker: 0x010C Recorder: 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-champignon.wav"
     },
     {
       "id": "meals-fraise",
@@ -83,7 +125,13 @@
       "english": "strawberry",
       "example": "Les fraises sont sucrées.",
       "exampleEn": "The strawberries are sweet.",
-      "icon": "twemoji/1f353.svg"
+      "icon": "twemoji/1f353.svg",
+      "photo": "photos/meals-fraise.webp",
+      "photoCredit": "Strawberry-10.jpg — 些細な日常 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Strawberry-10.jpg",
+      "audio": "audio/fr/meals-fraise.mp3",
+      "audioExample": "audio/fr/meals-fraise-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-fraise.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-fraise.wav"
     },
     {
       "id": "meals-raisin",
@@ -93,7 +141,13 @@
       "english": "grape",
       "example": "Le raisin est bon.",
       "exampleEn": "The grapes are good.",
-      "icon": "twemoji/1f347.svg"
+      "icon": "twemoji/1f347.svg",
+      "photo": "photos/meals-raisin.webp",
+      "photoCredit": "Javier shows part of the grape harvest in his Lysekil vineyard 1 - cropped.jpg — W.carter — CC0 — https://commons.wikimedia.org/wiki/File:Javier_shows_part_of_the_grape_harvest_in_his_Lysekil_vineyard_1_-_cropped.jpg",
+      "audio": "audio/fr/meals-raisin.mp3",
+      "audioExample": "audio/fr/meals-raisin-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-raisin.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-raisin.wav"
     },
     {
       "id": "meals-citron",
@@ -103,7 +157,13 @@
       "english": "lemon",
       "example": "Un peu de citron ?",
       "exampleEn": "A little lemon?",
-      "icon": "twemoji/1f34b.svg"
+      "icon": "twemoji/1f34b.svg",
+      "photo": "photos/meals-citron.webp",
+      "photoCredit": "Lemon.jpg — André Karwath aka Aka — CC BY-SA 2.5 — https://commons.wikimedia.org/wiki/File:Lemon.jpg",
+      "audio": "audio/fr/meals-citron.mp3",
+      "audioExample": "audio/fr/meals-citron-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Fhala.K-citron.wav — Speaker: Fhala.K Recorder: Fhala.K — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Fhala.K-citron.wav"
     },
     {
       "id": "meals-jus",
@@ -113,7 +173,13 @@
       "english": "juice",
       "example": "Un jus d'orange, s'il te plaît.",
       "exampleEn": "An orange juice, please.",
-      "icon": "twemoji/1f9c3.svg"
+      "icon": "twemoji/1f9c3.svg",
+      "photo": "photos/meals-jus.webp",
+      "photoCredit": "Orange juice in the glass flask.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Orange_juice_in_the_glass_flask.jpg",
+      "audio": "audio/fr/meals-jus.mp3",
+      "audioExample": "audio/fr/meals-jus-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Bananax47-jus.wav — Speaker: Bananax47 Recorder: Bananax47 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Bananax47-jus.wav"
     },
     {
       "id": "meals-biere",
@@ -123,7 +189,13 @@
       "english": "beer",
       "example": "Une bière, s'il vous plaît.",
       "exampleEn": "A beer, please.",
-      "icon": "twemoji/1f37a.svg"
+      "icon": "twemoji/1f37a.svg",
+      "photo": "photos/meals-biere.webp",
+      "photoCredit": "Beer and pizza on display in a restaurant on a rustic table with focus on the glass of beer.jpg — Nenad Stojkovic — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Beer_and_pizza_on_display_in_a_restaurant_on_a_rustic_table_with_focus_on_the_glass_of_beer.jpg",
+      "audio": "audio/fr/meals-biere.mp3",
+      "audioExample": "audio/fr/meals-biere-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Phmavipe-bière.wav — Speaker: Phmavipe Recorder: Phmavipe — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Phmavipe-bi%C3%A8re.wav"
     },
     {
       "id": "meals-miel",
@@ -133,7 +205,13 @@
       "english": "honey",
       "example": "Du miel sur le pain.",
       "exampleEn": "Honey on the bread.",
-      "icon": "twemoji/1f36f.svg"
+      "icon": "twemoji/1f36f.svg",
+      "photo": "photos/meals-miel.webp",
+      "photoCredit": "Three French monofloral honey jars.jpg — Hayden Soloviev — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Three_French_monofloral_honey_jars.jpg",
+      "audio": "audio/fr/meals-miel.mp3",
+      "audioExample": "audio/fr/meals-miel-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-miel.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-miel.wav"
     },
     {
       "id": "meals-jambon",
@@ -143,7 +221,13 @@
       "english": "ham",
       "example": "Un sandwich au jambon.",
       "exampleEn": "A ham sandwich.",
-      "icon": "twemoji/1f953.svg"
+      "icon": "twemoji/1f953.svg",
+      "photo": "photos/meals-jambon.webp",
+      "photoCredit": "Sliced cooked ham.jpg — Anna.Massini — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Sliced_cooked_ham.jpg",
+      "audio": "audio/fr/meals-jambon.mp3",
+      "audioExample": "audio/fr/meals-jambon-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-jambon.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-jambon.wav"
     },
     {
       "id": "meals-huile",
@@ -153,7 +237,13 @@
       "english": "oil",
       "example": "De l'huile d'olive.",
       "exampleEn": "Some olive oil.",
-      "icon": "custom/oil.svg"
+      "icon": "custom/oil.svg",
+      "photo": "photos/meals-huile.webp",
+      "photoCredit": "Olive oil bottle Bertolli Riserva Premium.jpg — Badagnani (talk) — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Olive_oil_bottle_Bertolli_Riserva_Premium.jpg",
+      "audio": "audio/fr/meals-huile.mp3",
+      "audioExample": "audio/fr/meals-huile-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Bananax47-huile.wav — Speaker: Bananax47 Recorder: Bananax47 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Bananax47-huile.wav"
     },
     {
       "id": "meals-poivre",
@@ -163,7 +253,13 @@
       "english": "pepper",
       "example": "Tu passes le poivre ?",
       "exampleEn": "Can you pass the pepper?",
-      "icon": "twemoji/1f336.svg"
+      "icon": "twemoji/1f336.svg",
+      "photo": "photos/meals-poivre.webp",
+      "photoCredit": "Black peppercorns gn.jpg — Gnangcomapp — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Black_peppercorns_gn.jpg",
+      "audio": "audio/fr/meals-poivre.mp3",
+      "audioExample": "audio/fr/meals-poivre-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Helenou66-poivre.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-poivre.wav"
     },
     {
       "id": "meals-chocolat",
@@ -173,7 +269,13 @@
       "english": "chocolate",
       "example": "J'aime le chocolat.",
       "exampleEn": "I like chocolate.",
-      "icon": "twemoji/1f36b.svg"
+      "icon": "twemoji/1f36b.svg",
+      "photo": "photos/meals-chocolat.webp",
+      "photoCredit": "Green and Black's dark chocolate bar 2.jpg — Mx. Granger — CC0 — https://commons.wikimedia.org/wiki/File:Green_and_Black%27s_dark_chocolate_bar_2.jpg",
+      "audio": "audio/fr/meals-chocolat.mp3",
+      "audioExample": "audio/fr/meals-chocolat-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Ekane-chocolat.wav — Speaker: Ekane Recorder: Ekane — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ekane-chocolat.wav"
     },
     {
       "id": "meals-glace",
@@ -183,7 +285,13 @@
       "english": "ice cream",
       "example": "Une glace à la vanille.",
       "exampleEn": "A vanilla ice cream.",
-      "icon": "twemoji/1f366.svg"
+      "icon": "twemoji/1f366.svg",
+      "photo": "photos/meals-glace.webp",
+      "photoCredit": "Ice cream and coffee as dessert.jpg — JIP — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ice_cream_and_coffee_as_dessert.jpg",
+      "audio": "audio/fr/meals-glace.mp3",
+      "audioExample": "audio/fr/meals-glace-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LuneMarine (DSwissK)-glace.wav — Speaker: LuneMarine Recorder: DSwissK — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LuneMarine_(DSwissK)-glace.wav"
     },
     {
       "id": "meals-croissant",
@@ -193,7 +301,13 @@
       "english": "croissant",
       "example": "Un croissant et un café.",
       "exampleEn": "A croissant and a coffee.",
-      "icon": "twemoji/1f950.svg"
+      "icon": "twemoji/1f950.svg",
+      "photo": "photos/meals-croissant.webp",
+      "photoCredit": "Photography by David Adam Kess, Croissant in Madrid A croissant is a buttery, flaky, viennoiserie-pastry named for its well-known crescent shape.jpg — David Adam Kess — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Photography_by_David_Adam_Kess,_Croissant_in_Madrid_A_croissant_is_a_buttery,_flaky,_viennoiserie-pastry_named_for_its_well-known_crescent_shape.jpg",
+      "audio": "audio/fr/meals-croissant.mp3",
+      "audioExample": "audio/fr/meals-croissant-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Helenou66-croissant.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-croissant.wav"
     },
     {
       "id": "meals-baguette",
@@ -203,7 +317,13 @@
       "english": "baguette",
       "example": "Une baguette, s'il vous plaît.",
       "exampleEn": "A baguette, please.",
-      "icon": "twemoji/1f956.svg"
+      "icon": "twemoji/1f956.svg",
+      "photo": "photos/meals-baguette.webp",
+      "photoCredit": "French baguette - bread art.jpg — Pmsarangi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:French_baguette_-_bread_art.jpg",
+      "audio": "audio/fr/meals-baguette.mp3",
+      "audioExample": "audio/fr/meals-baguette-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-GamissimoYT-baguette.wav — Speaker: GamissimoYT Recorder: GamissimoYT — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-GamissimoYT-baguette.wav"
     },
     {
       "id": "meals-sandwich",
@@ -213,7 +333,13 @@
       "english": "sandwich",
       "example": "Je prends un sandwich.",
       "exampleEn": "I'll have a sandwich.",
-      "icon": "twemoji/1f96a.svg"
+      "icon": "twemoji/1f96a.svg",
+      "photo": "photos/meals-sandwich.webp",
+      "photoCredit": "Bologna sandwich.jpg — Diderot's dreams — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Bologna_sandwich.jpg",
+      "audio": "audio/fr/meals-sandwich.mp3",
+      "audioExample": "audio/fr/meals-sandwich-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-DSwissK-sandwich.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-sandwich.wav"
     },
     {
       "id": "meals-dessert",
@@ -223,7 +349,13 @@
       "english": "dessert",
       "example": "Et comme dessert ?",
       "exampleEn": "And for dessert?",
-      "icon": "twemoji/1f36e.svg"
+      "icon": "twemoji/1f36e.svg",
+      "photo": "photos/meals-dessert.webp",
+      "photoCredit": "Dessert fruit and cake.jpg — Rebeccananonof — CC0 — https://commons.wikimedia.org/wiki/File:Dessert_fruit_and_cake.jpg",
+      "audio": "audio/fr/meals-dessert.mp3",
+      "audioExample": "audio/fr/meals-dessert-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-dessert.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-dessert.wav"
     },
     {
       "id": "meals-entree",
@@ -233,7 +365,13 @@
       "english": "starter",
       "example": "Je prends une entrée.",
       "exampleEn": "I'll have a starter.",
-      "icon": "twemoji/1f959.svg"
+      "icon": "twemoji/1f959.svg",
+      "photo": "photos/meals-entree.webp",
+      "photoCredit": "Salad as starter at restaurant Vltava.jpg — JIP — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Salad_as_starter_at_restaurant_Vltava.jpg",
+      "audio": "audio/fr/meals-entree.mp3",
+      "audioExample": "audio/fr/meals-entree-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-entrée.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-entr%C3%A9e.wav"
     },
     {
       "id": "meals-assiette",
@@ -243,7 +381,13 @@
       "english": "plate",
       "example": "L'assiette est chaude.",
       "exampleEn": "The plate is hot.",
-      "icon": "twemoji/1f37d.svg"
+      "icon": "twemoji/1f37d.svg",
+      "photo": "photos/meals-assiette.webp",
+      "photoCredit": "Full Argentine meal with hamburgers, chicken burger-style sandwiches, french fries, and pickled gherkins on a set dinner table.jpg — Horacio Cambeiro — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Full_Argentine_meal_with_hamburgers,_chicken_burger-style_sandwiches,_french_fries,_and_pickled_gherkins_on_a_set_dinner_table.jpg",
+      "audio": "audio/fr/meals-assiette.mp3",
+      "audioExample": "audio/fr/meals-assiette-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Mecanautes-assiette.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-assiette.wav"
     },
     {
       "id": "meals-verre",
@@ -253,7 +397,13 @@
       "english": "glass",
       "example": "Un verre d'eau.",
       "exampleEn": "A glass of water.",
-      "icon": "twemoji/1f943.svg"
+      "icon": "twemoji/1f943.svg",
+      "photo": "photos/meals-verre.webp",
+      "photoCredit": "Engraved drinking glass 07.jpg — Kritzolina — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Engraved_drinking_glass_07.jpg",
+      "audio": "audio/fr/meals-verre.mp3",
+      "audioExample": "audio/fr/meals-verre-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-DSwissK-verre.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-verre.wav"
     },
     {
       "id": "meals-tasse",
@@ -263,7 +413,13 @@
       "english": "cup",
       "example": "La tasse est vide.",
       "exampleEn": "The cup is empty.",
-      "icon": "twemoji/1f375.svg"
+      "icon": "twemoji/1f375.svg",
+      "photo": "photos/meals-tasse.webp",
+      "photoCredit": "Coffee-cup-mug-spoon (23957007159).jpg — www.Pixel.la Free Stock Photos — CC0 — https://commons.wikimedia.org/wiki/File:Coffee-cup-mug-spoon_(23957007159).jpg",
+      "audio": "audio/fr/meals-tasse.mp3",
+      "audioExample": "audio/fr/meals-tasse-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-0x010C-tasse.wav — Speaker: 0x010C Recorder: 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-tasse.wav"
     },
     {
       "id": "meals-bouteille",
@@ -273,7 +429,13 @@
       "english": "bottle",
       "example": "Une bouteille d'eau.",
       "exampleEn": "A bottle of water.",
-      "icon": "twemoji/1f37e.svg"
+      "icon": "twemoji/1f37e.svg",
+      "photo": "photos/meals-bouteille.webp",
+      "photoCredit": "Water fills a plastic bottle at an outdoor tap in a garden setting.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Water_fills_a_plastic_bottle_at_an_outdoor_tap_in_a_garden_setting.jpg",
+      "audio": "audio/fr/meals-bouteille.mp3",
+      "audioExample": "audio/fr/meals-bouteille-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-bouteille.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-bouteille.wav"
     },
     {
       "id": "meals-fourchette",
@@ -283,7 +445,13 @@
       "english": "fork",
       "example": "La fourchette est à gauche.",
       "exampleEn": "The fork is on the left.",
-      "icon": "custom/fork.svg"
+      "icon": "custom/fork.svg",
+      "photo": "photos/meals-fourchette.webp",
+      "photoCredit": "Cutlery, knife & fork (51368794896).jpg — Auckland Museum Collections from Auckland, Aotearoa New Zealand — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Cutlery,_knife_%26_fork_(51368794896).jpg",
+      "audio": "audio/fr/meals-fourchette.mp3",
+      "audioExample": "audio/fr/meals-fourchette-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-fourchette.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-fourchette.wav"
     },
     {
       "id": "meals-couteau",
@@ -293,7 +461,13 @@
       "english": "knife",
       "example": "Le couteau est à droite.",
       "exampleEn": "The knife is on the right.",
-      "icon": "custom/knife.svg"
+      "icon": "custom/knife.svg",
+      "photo": "photos/meals-couteau.webp",
+      "photoCredit": "Kitchen knife made of stainless steel with sliced white cabbage.jpg — Marc-Lautenbacher — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kitchen_knife_made_of_stainless_steel_with_sliced_white_cabbage.jpg",
+      "audio": "audio/fr/meals-couteau.mp3",
+      "audioExample": "audio/fr/meals-couteau-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Bananax47-couteau.wav — Speaker: Bananax47 Recorder: Bananax47 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Bananax47-couteau.wav"
     },
     {
       "id": "meals-cuillere",
@@ -303,7 +477,13 @@
       "english": "spoon",
       "example": "Une cuillère pour la soupe.",
       "exampleEn": "A spoon for the soup.",
-      "icon": "custom/spoon.svg"
+      "icon": "custom/spoon.svg",
+      "photo": "photos/meals-cuillere.webp",
+      "photoCredit": "Spoon (454673126).jpg — bongo vongo — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Spoon_(454673126).jpg",
+      "audio": "audio/fr/meals-cuillere.mp3",
+      "audioExample": "audio/fr/meals-cuillere-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines4-cuillère.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-cuill%C3%A8re.wav"
     },
     {
       "id": "meals-serveur",
@@ -313,7 +493,11 @@
       "english": "waiter",
       "example": "Le serveur, s'il vous plaît.",
       "exampleEn": "The waiter, please.",
-      "icon": "twemoji/1f468.svg"
+      "icon": "twemoji/1f468.svg",
+      "audio": "audio/fr/meals-serveur.mp3",
+      "audioExample": "audio/fr/meals-serveur-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Lepticed7-serveur.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-serveur.wav"
     },
     {
       "id": "meals-serveuse",
@@ -323,7 +507,11 @@
       "english": "waitress",
       "example": "La serveuse apporte l'eau.",
       "exampleEn": "The waitress brings the water.",
-      "icon": "twemoji/1f469.svg"
+      "icon": "twemoji/1f469.svg",
+      "audio": "audio/fr/meals-serveuse.mp3",
+      "audioExample": "audio/fr/meals-serveuse-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Guilhelma-serveuse.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-serveuse.wav"
     },
     {
       "id": "meals-menu",
@@ -333,7 +521,13 @@
       "english": "menu",
       "example": "Le menu, s'il vous plaît.",
       "exampleEn": "The menu, please.",
-      "icon": "twemoji/1f4cb.svg"
+      "icon": "twemoji/1f4cb.svg",
+      "photo": "photos/meals-menu.webp",
+      "photoCredit": "Scandia Restaurant Menu - DPLA - f9cbf97231a8e69e70dfd445eb14e390 (page 1).jpg — This file was contributed to Wikimedia Commons by Hennepin County Library as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Minnesota Digital Library. Record in source catalog DPLA identifier: f9cbf97231a8e69e70dfd445eb14e390 — Public domain — https://commons.wikimedia.org/wiki/File:Scandia_Restaurant_Menu_-_DPLA_-_f9cbf97231a8e69e70dfd445eb14e390_(page_1).jpg",
+      "audio": "audio/fr/meals-menu.mp3",
+      "audioExample": "audio/fr/meals-menu-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-menu.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-menu.wav"
     },
     {
       "id": "meals-trop-sale",
@@ -343,7 +537,11 @@
       "english": "It's too salty",
       "example": "C'est trop salé pour moi.",
       "exampleEn": "It's too salty for me.",
-      "icon": "twemoji/1f9c2.svg"
+      "icon": "twemoji/1f9c2.svg",
+      "audio": "audio/fr/meals-trop-sale.mp3",
+      "audioExample": "audio/fr/meals-trop-sale-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-emporter",
@@ -353,7 +551,11 @@
       "english": "To take away",
       "example": "C'est à emporter.",
       "exampleEn": "It's to take away.",
-      "icon": "twemoji/1f6cd.svg"
+      "icon": "twemoji/1f6cd.svg",
+      "audio": "audio/fr/meals-emporter.mp3",
+      "audioExample": "audio/fr/meals-emporter-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-sur-place",
@@ -363,7 +565,11 @@
       "english": "To eat here",
       "example": "Je mange sur place.",
       "exampleEn": "I'll eat here.",
-      "icon": "twemoji/1fa91.svg"
+      "icon": "twemoji/1fa91.svg",
+      "audio": "audio/fr/meals-sur-place.mp3",
+      "audioExample": "audio/fr/meals-sur-place-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-vegetarien",
@@ -374,7 +580,11 @@
       "example": "Je suis végétarien.",
       "exampleEn": "I am vegetarian.",
       "icon": "twemoji/1f966.svg",
-      "note": "Said by a man. A woman says « je suis végétarienne »."
+      "note": "Said by a man. A woman says « je suis végétarienne ».",
+      "audio": "audio/fr/meals-vegetarien.mp3",
+      "audioExample": "audio/fr/meals-vegetarien-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "meals-table-deux",
@@ -384,7 +594,11 @@
       "english": "A table for two",
       "example": "Une table pour deux, s'il vous plaît.",
       "exampleEn": "A table for two, please.",
-      "icon": "twemoji/1f37d.svg"
+      "icon": "twemoji/1f37d.svg",
+      "audio": "audio/fr/meals-table-deux.mp3",
+      "audioExample": "audio/fr/meals-table-deux-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     }
   ]
 }

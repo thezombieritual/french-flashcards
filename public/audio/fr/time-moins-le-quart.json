@@ -1,0 +1,9 @@
+{
+  "id": "time-moins-le-quart",
+  "french": "moins le quart",
+  "audio": "audio/fr/time-moins-le-quart.mp3",
+  "audioExample": "audio/fr/time-moins-le-quart-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20307
+}

@@ -1,0 +1,288 @@
+French flashcards audio
+Human recordings come from Lingua Libre / Wikimedia Commons.
+Other cards use free neural TTS (edge-tts, fr-FR-DeniseNeural) as a fallback.
+Example sentences are neural TTS.
+
+Human recordings: 280
+Neural fallback: 43
+
+day-dimanche: LL-Q150 (fra)-Lepticed7-dimanche.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-dimanche.wav
+day-jeudi: LL-Q150 (fra)-Poslovitch-jeudi.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-jeudi.wav
+day-lundi: LL-Q150 (fra)-Sartus85-lundi.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-lundi.wav
+day-mardi: LL-Q150 (fra)-Jules78120-mardi.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-mardi.wav
+day-mercredi: LL-Q150 (fra)-Jules78120-mercredi.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-mercredi.wav
+day-samedi: LL-Q150 (fra)-Poslovitch-samedi.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-samedi.wav
+day-vendredi: LL-Q150 (fra)-Helenou66-vendredi.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-vendredi.wav
+family-bebe: LL-Q150 (fra)-DSwissK-bébé.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-b%C3%A9b%C3%A9.wav
+family-cousin: LL-Q150 (fra)-Guilhelma-cousin.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-cousin.wav
+family-cousine: LL-Q150 (fra)-Sartus85-cousine.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-cousine.wav
+family-enfant: LL-Q150 (fra)-XANA000-enfant.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-enfant.wav
+family-enfants: LL-Q150 (fra)-Mecanautes-enfants.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-enfants.wav
+family-famille: LL-Q150 (fra)-Sartus85-famille.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-famille.wav
+family-femme: LL-Q150 (fra)-Mecanautes-femme.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-femme.wav
+family-fille: LL-Q150 (fra)-Lunagrouh-fille.wav — Speaker: Lunagrouh Recorder: Lunagrouh — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lunagrouh-fille.wav
+family-fils: LL-Q150 (fra)-Sartus85-fils.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-fils.wav
+family-frere: LL-Q150 (fra)-Helenou66-frère.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-fr%C3%A8re.wav
+family-grand-mere: LL-Q150 (fra)-WikiLucas00-grand-mère.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-grand-m%C3%A8re.wav
+family-grand-pere: LL-Q150 (fra)-Poslovitch-grand-père.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-grand-p%C3%A8re.wav
+family-grands-parents: LL-Q150 (fra)-Pamputt-grands-parents.wav — Speaker: Pamputt Recorder: Pamputt — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Pamputt-grands-parents.wav
+family-mari: LL-Q150 (fra)-Loizbec-mari.wav — Speaker: Loizbec Recorder: Loizbec — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Loizbec-mari.wav
+family-mere: LL-Q150 (fra)-Loizbec-mère.wav — Speaker: Loizbec Recorder: Loizbec — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Loizbec-m%C3%A8re.wav
+family-neveu: LL-Q150 (fra)-Helenou66-neveu.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-neveu.wav
+family-niece: LL-Q150 (fra)-Selakant-nièce.wav — Speaker: Selakant Recorder: Selakant — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Selakant-ni%C3%A8ce.wav
+family-oncle: LL-Q150 (fra)-Poslovitch-oncle.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-oncle.wav
+family-parents: LL-Q150 (fra)-Ben (Mathsou)-parents.wav — Speaker: Ben Recorder: Mathsou — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ben_(Mathsou)-parents.wav
+family-pere: LL-Q150 (fra)-Opsylac-père.wav — Speaker: Opsylac Recorder: Opsylac — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Opsylac-p%C3%A8re.wav
+family-soeur: LL-Q150 (fra)-Lunagrouh-sœur.wav — Speaker: Lunagrouh Recorder: Lunagrouh — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lunagrouh-s%C5%93ur.wav
+family-tante: LL-Q150 (fra)-Fhala.K-tante.wav — Speaker: Fhala.K Recorder: Fhala.K — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Fhala.K-tante.wav
+food-a-table: LL-Q150 (fra)-LoquaxFR-à table.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-%C3%A0_table.wav
+food-addition: LL-Q150 (fra)-Lepticed7-addition.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-addition.wav
+food-banane: LL-Q150 (fra)-Aemines6-banane.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-banane.wav
+food-beurre: LL-Q150 (fra)-Axel toualy-beurre.wav — Speaker: Axel toualy Recorder: Axel toualy — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Axel_toualy-beurre.wav
+food-cafe: LL-Q150 (fra)-Aemines5-café.wav — Speaker: Aemines5 Recorder: Aemines5 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines5-caf%C3%A9.wav
+food-dejeuner: LL-Q150 (fra)-Loumaju-déjeuner.wav — Speaker: Loumaju Recorder: Loumaju — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Loumaju-d%C3%A9jeuner.wav
+food-diner: LL-Q150 (fra)-LoquaxFR-dîner.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-d%C3%AEner.wav
+food-eau: LL-Q150 (fra)-XANA000-eau.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-eau.wav
+food-faim: LL-Q150 (fra)-Justforoc-J'ai faim.wav — Speaker: Justforoc Recorder: Justforoc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Justforoc-J%27ai_faim.wav
+food-fromage: LL-Q150 (fra)-Poslovitch-fromage.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-fromage.wav
+food-gateau: LL-Q150 (fra)-GrandCelinien-gâteau.wav — Speaker: GrandCelinien Recorder: GrandCelinien — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-GrandCelinien-g%C3%A2teau.wav
+food-lait: LL-Q150 (fra)-Aemines6-lait.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-lait.wav
+food-oeuf: LL-Q150 (fra)-Mecanautes-œuf.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-%C5%93uf.wav
+food-orange: LL-Q150 (fra)-Aemines1-orange.wav — Speaker: Aemines1 Recorder: Aemines1 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines1-orange.wav
+food-pain: LL-Q150 (fra)-Aemines1-pain.wav — Speaker: Aemines1 Recorder: Aemines1 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines1-pain.wav
+food-pates: LL-Q150 (fra)-Sartus85-pâtes.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-p%C3%A2tes.wav
+food-petit-dejeuner: LL-Q150 (fra)-Lyokoï-petit-déjeuner.wav — Speaker: Lyokoï Recorder: Lyokoï — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lyoko%C3%AF-petit-d%C3%A9jeuner.wav
+food-poisson: LL-Q150 (fra)-Aemines4-poisson.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-poisson.wav
+food-pomme: LL-Q150 (fra)-Hazealiotrope-pomme.wav — Speaker: Hazealiotrope Recorder: Hazealiotrope — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Hazealiotrope-pomme.wav
+food-poulet: LL-Q150 (fra)-Mathsou-poulet.wav — Speaker: Mathsou Recorder: Mathsou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mathsou-poulet.wav
+food-repas: LL-Q150 (fra)-LoquaxFR-repas.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-repas.wav
+food-riz: LL-Q150 (fra)-Exilexi-riz.wav — Speaker: Exilexi Recorder: Exilexi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Exilexi-riz.wav
+food-salade: LL-Q150 (fra)-Fhala.K-salade.wav — Speaker: Fhala.K Recorder: Fhala.K — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Fhala.K-salade.wav
+food-sel: LL-Q150 (fra)-WikiLucas00-sel.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-sel.wav
+food-soif: LL-Q150 (fra)-Justforoc-J'ai soif.wav — Speaker: Justforoc Recorder: Justforoc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Justforoc-J%27ai_soif.wav
+food-soupe: LL-Q150 (fra)-Poslovitch-soupe.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-soupe.wav
+food-sucre: LL-Q150 (fra)-Justforoc-sucre.wav — Speaker: Justforoc Recorder: Justforoc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Justforoc-sucre.wav
+food-the: LL-Q150 (fra)-DSwissK-thé.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-th%C3%A9.wav
+food-viande: LL-Q150 (fra)-Johanboss-viande.wav — Speaker: Johanboss Recorder: Johanboss — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Johanboss-viande.wav
+food-vin: LL-Q150 (fra)-LoquaxFR-vin.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-vin.wav
+greet-a-bientot: LL-Q150 (fra)-Justforoc-à bientôt.wav — Speaker: Justforoc Recorder: Justforoc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Justforoc-%C3%A0_bient%C3%B4t.wav
+greet-a-demain: LL-Q150 (fra)-WikiLucas00-à demain.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-%C3%A0_demain.wav
+greet-a-tout-a-lheure: LL-Q150 (fra)-WikiLucas00-à tout à l’heure.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-%C3%A0_tout_%C3%A0_l%E2%80%99heure.wav
+greet-au-revoir: LL-Q150 (fra)-Helenou66-au revoir.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-au_revoir.wav
+greet-bienvenue: LL-Q150 (fra)-LoquaxFR-bienvenue.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-bienvenue.wav
+greet-bon-appetit: LL-Q150 (fra)-LoquaxFR-bon appétit.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-bon_app%C3%A9tit.wav
+greet-bonjour: LL-Q150 (fra)-LoquaxFR-bonjour.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-bonjour.wav
+greet-bonne-journee: LL-Q150 (fra)-WikiLucas00-bonne journée.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-bonne_journ%C3%A9e.wav
+greet-bonne-nuit: LL-Q150 (fra)-XANA000-bonne nuit.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-bonne_nuit.wav
+greet-bonsoir: LL-Q150 (fra)-Punsisil-bonsoir.wav — Speaker: Punsisil Recorder: Punsisil — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Punsisil-bonsoir.wav
+greet-ca-va: LL-Q150 (fra)-Poslovitch-ça va.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-%C3%A7a_va.wav
+greet-comment-allez-vous: LL-Q150 (fra)-XANA000-comment allez-vous ?.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-comment_allez-vous_%3F.wav
+greet-de-rien: LL-Q150 (fra)-XANA000-de rien.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-de_rien.wav
+greet-enchante: LL-Q150 (fra)-XANA000-enchanté.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-enchant%C3%A9.wav
+greet-excusez-moi: LL-Q150 (fra)-LoquaxFR-excusez-moi.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-excusez-moi.wav
+greet-madame: LL-Q150 (fra)-Sartus85-Madame.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-Madame.wav
+greet-merci: LL-Q150 (fra)-Punsisil-merci.wav — Speaker: Punsisil Recorder: Punsisil — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Punsisil-merci.wav
+greet-merci-beaucoup: LL-Q150 (fra)-Justforoc-merci beaucoup.wav — Speaker: Justforoc Recorder: Justforoc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Justforoc-merci_beaucoup.wav
+greet-monsieur: LL-Q150 (fra)-0x010C-monsieur.wav — Speaker: 0x010C Recorder: 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-monsieur.wav
+greet-non: LL-Q150 (fra)-Shareculture-Non.wav — Speaker: Shareculture Recorder: Shareculture — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Shareculture-Non.wav
+greet-oui: LL-Q150 (fra)-LoquaxFR-Oui.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-Oui.wav
+greet-pardon: LL-Q150 (fra)-Sartus85-pardon.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-pardon.wav
+greet-salut: LL-Q150 (fra)-Mylou (Mathsou)-salut.wav — Speaker: Mylou Recorder: Mathsou — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mylou_(Mathsou)-salut.wav
+greet-stp: LL-Q150 (fra)-LoquaxFR-s’il te plaît.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-s%E2%80%99il_te_pla%C3%AEt.wav
+greet-svp: LL-Q150 (fra)-DenisdeShawi-s’il vous plaît.wav — Speaker: DenisdeShawi Recorder: DenisdeShawi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DenisdeShawi-s%E2%80%99il_vous_pla%C3%AEt.wav
+home-appartement: LL-Q150 (fra)-Althea81-appartement.wav — Speaker: Althea81 Recorder: Althea81 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Althea81-appartement.wav
+home-balcon: LL-Q150 (fra)-Fabricio Cardenas (Culex)-balcon.wav — Speaker: Fabricio Cardenas Recorder: Culex — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Fabricio_Cardenas_(Culex)-balcon.wav
+home-canape: LL-Q150 (fra)-Baptiste C. (BiblioCanet66)-canapé.wav — Speaker: Baptiste C. Recorder: BiblioCanet66 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Baptiste_C._(BiblioCanet66)-canap%C3%A9.wav
+home-chaise: LL-Q150 (fra)-Helenou66-chaise.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-chaise.wav
+home-chambre: LL-Q150 (fra)-Aemines2-chambre.wav — Speaker: Aemines2 Recorder: Aemines2 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines2-chambre.wav
+home-cle: LL-Q150 (fra)-Helenou66-clé.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-cl%C3%A9.wav
+home-cuisine: LL-Q150 (fra)-Bananax47-cuisine.wav — Speaker: Bananax47 Recorder: Bananax47 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Bananax47-cuisine.wav
+home-douche: LL-Q150 (fra)-Sartus85-douche.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-douche.wav
+home-escalier: LL-Q150 (fra)-Aemines6-escalier.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-escalier.wav
+home-evier: LL-Q150 (fra)-LoquaxFR-évier.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-%C3%A9vier.wav
+home-fenetre: LL-Q150 (fra)-Aemines3-fenêtre.wav — Speaker: Aemines3 Recorder: Aemines3 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines3-fen%C3%AAtre.wav
+home-four: LL-Q150 (fra)-Aemines4-four.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-four.wav
+home-frigo: LL-Q150 (fra)-Sartus85-réfrigérateur.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-r%C3%A9frig%C3%A9rateur.wav
+home-jardin: LL-Q150 (fra)-Antochkat-jardin.wav — Speaker: Antochkat Recorder: Antochkat — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Antochkat-jardin.wav
+home-lampe: LL-Q150 (fra)-Aemines2-lampe.wav — Speaker: Aemines2 Recorder: Aemines2 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines2-lampe.wav
+home-lit: LL-Q150 (fra)-Aemines2-lit.wav — Speaker: Aemines2 Recorder: Aemines2 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines2-lit.wav
+home-maison: LL-Q150 (fra)-Aemines3-maison.wav — Speaker: Aemines3 Recorder: Aemines3 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines3-maison.wav
+home-porte: LL-Q150 (fra)-Aemines6-porte.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-porte.wav
+home-salle-de-bain: LL-Q150 (fra)-Lyokoï-salle de bain.wav — Speaker: Lyokoï Recorder: Lyokoï — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lyoko%C3%AF-salle_de_bain.wav
+home-salon: LL-Q150 (fra)-Poslovitch-salon.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-salon.wav
+home-table: LL-Q150 (fra)-Helenou66-table.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-table.wav
+home-toilettes: LL-Q150 (fra)-Justforoc-toilettes.wav — Speaker: Justforoc Recorder: Justforoc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Justforoc-toilettes.wav
+house-armoire: LL-Q150 (fra)-Helenou66-armoire.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-armoire.wav
+house-aspirateur: LL-Q150 (fra)-Lyokoï-aspirateur.wav — Speaker: Lyokoï Recorder: Lyokoï — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lyoko%C3%AF-aspirateur.wav
+house-baignoire: LL-Q150 (fra)-Mykeyto79-baignoire.wav — Speaker: Mykeyto79 Recorder: Mykeyto79 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mykeyto79-baignoire.wav
+house-balai: LL-Q150 (fra)-Benoît Prieur-balai.wav — Speaker: Benoît Prieur Recorder: Benoît Prieur — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Beno%C3%AEt_Prieur-balai.wav
+house-bureau: LL-Q150 (fra)-Mecanautes-bureau.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-bureau.wav
+house-chauffage: LL-Q150 (fra)-LoquaxFR-chauffage.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-chauffage.wav
+house-couloir: LL-Q150 (fra)-WikiLucas00-couloir.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-couloir.wav
+house-couverture: LL-Q150 (fra)-Mecanautes-couverture.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-couverture.wav
+house-etagere: LL-Q150 (fra)-Lepticed7-étagère.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-%C3%A9tag%C3%A8re.wav
+house-garage: LL-Q150 (fra)-Althea81-garage.wav — Speaker: Althea81 Recorder: Althea81 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Althea81-garage.wav
+house-interrupteur: LL-Q150 (fra)-Mecanautes-interrupteur.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-interrupteur.wav
+house-lavabo: LL-Q150 (fra)-LoquaxFR-lavabo.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-lavabo.wav
+house-linge: LL-Q150 (fra)-Poslovitch-linge.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-linge.wav
+house-loyer: LL-Q150 (fra)-Eihel-loyer.wav — Speaker: Eihel Recorder: Eihel — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Eihel-loyer.wav
+house-machine: LL-Q150 (fra)-Lepticed7-machine à laver.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-machine_%C3%A0_laver.wav
+house-miroir: LL-Q150 (fra)-LoquaxFR-miroir.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-miroir.wav
+house-mur: LL-Q150 (fra)-Eihel-Mur.wav — Speaker: Eihel Recorder: Eihel — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Eihel-Mur.wav
+house-ordinateur: LL-Q150 (fra)-Sartus85-ordinateur.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-ordinateur.wav
+house-oreiller: LL-Q150 (fra)-Poslovitch-oreiller.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-oreiller.wav
+house-plafond: LL-Q150 (fra)-Poslovitch-plafond.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-plafond.wav
+house-poubelle: LL-Q150 (fra)-Poslovitch-poubelle.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-poubelle.wav
+house-prise: LL-Q150 (fra)-Helenou66-prise.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-prise.wav
+house-rideau: LL-Q150 (fra)-Aemines2-rideau.wav — Speaker: Aemines2 Recorder: Aemines2 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines2-rideau.wav
+house-savon: LL-Q150 (fra)-ProjetSamantha (Mathsou)-savon.wav — Speaker: ProjetSamantha Recorder: Mathsou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-ProjetSamantha_(Mathsou)-savon.wav
+house-serviette: LL-Q150 (fra)-Sartus85-serviette.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-serviette.wav
+house-shampooing: LL-Q150 (fra)-WikiLucas00-shampooing.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-shampooing.wav
+house-sol: LL-Q150 (fra)-Aemines3-sol.wav — Speaker: Aemines3 Recorder: Aemines3 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines3-sol.wav
+house-tapis: LL-Q150 (fra)-Poslovitch-tapis.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-tapis.wav
+house-telecommande: LL-Q150 (fra)-DSwissK-télécommande.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-t%C3%A9l%C3%A9commande.wav
+house-telephone: LL-Q150 (fra)-Poslovitch-téléphone.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-t%C3%A9l%C3%A9phone.wav
+house-tiroir: LL-Q150 (fra)-Poslovitch-tiroir.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-tiroir.wav
+house-voisin: LL-Q150 (fra)-Origamimi38-voisin.wav — Speaker: Origamimi38 Recorder: Origamimi38 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Origamimi38-voisin.wav
+meals-ail: LL-Q150 (fra)-Helenou66-ail.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-ail.wav
+meals-assiette: LL-Q150 (fra)-Mecanautes-assiette.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-assiette.wav
+meals-baguette: LL-Q150 (fra)-GamissimoYT-baguette.wav — Speaker: GamissimoYT Recorder: GamissimoYT — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-GamissimoYT-baguette.wav
+meals-biere: LL-Q150 (fra)-Phmavipe-bière.wav — Speaker: Phmavipe Recorder: Phmavipe — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Phmavipe-bi%C3%A8re.wav
+meals-bouteille: LL-Q150 (fra)-Sartus85-bouteille.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-bouteille.wav
+meals-carotte: LL-Q150 (fra)-Aemines5-carotte.wav — Speaker: Aemines5 Recorder: Aemines5 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines5-carotte.wav
+meals-champignon: LL-Q150 (fra)-0x010C-champignon.wav — Speaker: 0x010C Recorder: 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-champignon.wav
+meals-chocolat: LL-Q150 (fra)-Ekane-chocolat.wav — Speaker: Ekane Recorder: Ekane — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ekane-chocolat.wav
+meals-citron: LL-Q150 (fra)-Fhala.K-citron.wav — Speaker: Fhala.K Recorder: Fhala.K — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Fhala.K-citron.wav
+meals-couteau: LL-Q150 (fra)-Bananax47-couteau.wav — Speaker: Bananax47 Recorder: Bananax47 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Bananax47-couteau.wav
+meals-croissant: LL-Q150 (fra)-Helenou66-croissant.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-croissant.wav
+meals-cuillere: LL-Q150 (fra)-Aemines4-cuillère.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-cuill%C3%A8re.wav
+meals-dessert: LL-Q150 (fra)-Poslovitch-dessert.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-dessert.wav
+meals-entree: LL-Q150 (fra)-Sartus85-entrée.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-entr%C3%A9e.wav
+meals-fourchette: LL-Q150 (fra)-Poslovitch-fourchette.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-fourchette.wav
+meals-fraise: LL-Q150 (fra)-Poslovitch-fraise.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-fraise.wav
+meals-glace: LL-Q150 (fra)-LuneMarine (DSwissK)-glace.wav — Speaker: LuneMarine Recorder: DSwissK — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LuneMarine_(DSwissK)-glace.wav
+meals-huile: LL-Q150 (fra)-Bananax47-huile.wav — Speaker: Bananax47 Recorder: Bananax47 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Bananax47-huile.wav
+meals-jambon: LL-Q150 (fra)-LoquaxFR-jambon.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-jambon.wav
+meals-jus: LL-Q150 (fra)-Bananax47-jus.wav — Speaker: Bananax47 Recorder: Bananax47 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Bananax47-jus.wav
+meals-legume: LL-Q150 (fra)-Aemines6-légume.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-l%C3%A9gume.wav
+meals-menu: LL-Q150 (fra)-Poslovitch-menu.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-menu.wav
+meals-miel: LL-Q150 (fra)-Sartus85-miel.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-miel.wav
+meals-oignon: LL-Q150 (fra)-WikiLucas00-oignon.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-oignon.wav
+meals-poivre: LL-Q150 (fra)-Helenou66-poivre.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-poivre.wav
+meals-pomme-de-terre: LL-Q150 (fra)-C. (Hildepont)-pomme de terre.wav — Speaker: C. Recorder: Hildepont — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-C._(Hildepont)-pomme_de_terre.wav
+meals-raisin: LL-Q150 (fra)-Sartus85-raisin.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-raisin.wav
+meals-sandwich: LL-Q150 (fra)-DSwissK-sandwich.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-sandwich.wav
+meals-serveur: LL-Q150 (fra)-Lepticed7-serveur.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-serveur.wav
+meals-serveuse: LL-Q150 (fra)-Guilhelma-serveuse.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-serveuse.wav
+meals-tasse: LL-Q150 (fra)-0x010C-tasse.wav — Speaker: 0x010C Recorder: 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-tasse.wav
+meals-tomate: LL-Q150 (fra)-Sartus85-tomate.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-tomate.wav
+meals-verre: LL-Q150 (fra)-DSwissK-verre.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-verre.wav
+num-cent: LL-Q150 (fra)-DSwissK-cent.wav — Speaker: DSwissK Recorder: DSwissK — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-cent.wav
+num-cinq: LL-Q150 (fra)-Sagnamadr-cinq.wav — Speaker: Sagnamadr Recorder: Sagnamadr — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sagnamadr-cinq.wav
+num-deux: LL-Q150 (fra)-Aemines6-deux.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-deux.wav
+num-dix: LL-Q150 (fra)-GrandCelinien-dix.wav — Speaker: GrandCelinien Recorder: GrandCelinien — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-GrandCelinien-dix.wav
+num-huit: LL-Q150 (fra)-Ainul (Schweetzyy)-huit.wav — Speaker: Ainul Recorder: Schweetzyy — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ainul_(Schweetzyy)-huit.wav
+num-neuf: LL-Q150 (fra)-Jules78120-neuf.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-neuf.wav
+num-quatre: LL-Q150 (fra)-Mecanautes-quatre.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-quatre.wav
+num-sept: LL-Q150 (fra)-Aemines6-sept.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-sept.wav
+num-six: LL-Q150 (fra)-Aemines5-six.wav — Speaker: Aemines5 Recorder: Aemines5 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines5-six.wav
+num-trois: LL-Q150 (fra)-Aemines6-trois.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-trois.wav
+num-un: LL-Q150 (fra)-Orion1256987-un.wav — Speaker: Orion1256987 Recorder: Orion1256987 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Orion1256987-un.wav
+num-vingt: LL-Q150 (fra)-AureaCapra-vingt.wav — Speaker: AureaCapra Recorder: AureaCapra — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-AureaCapra-vingt.wav
+people-ami: LL-Q150 (fra)-Ʃouer-ami.wav — Speaker: Ʃouer Recorder: Ʃouer — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-%C6%A9ouer-ami.wav
+people-amie: LL-Q150 (fra)-0x010C-amie.wav — Speaker: 0x010C Recorder: 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-amie.wav
+people-je-mappelle: LL-Q150 (fra)-XANA000-je m’appelle.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-je_m%E2%80%99appelle.wav
+phrase-anniversaire: LL-Q150 (fra)-LoquaxFR-joyeux anniversaire.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-joyeux_anniversaire.wav
+phrase-cest-bon: LL-Q150 (fra)-Poslovitch-c’est bon.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-c%E2%80%99est_bon.wav
+phrase-je-taime: LL-Q150 (fra)-Mathieu Kappler-je t’aime.wav — Speaker: Mathieu Kappler Recorder: Mathieu Kappler — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mathieu_Kappler-je_t%E2%80%99aime.wav
+time-a-quelle-heure: LL-Q150 (fra)-LoquaxFR-à quelle heure.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-%C3%A0_quelle_heure.wav
+time-annee: LL-Q150 (fra)-Jules78120-année.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-ann%C3%A9e.wav
+time-anniversaire: LL-Q150 (fra)-Aemines3-anniversaire.wav — Speaker: Aemines3 Recorder: Aemines3 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines3-anniversaire.wav
+time-aout: LL-Q150 (fra)-Sayoxime-août.wav — Speaker: Sayoxime Recorder: Sayoxime — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sayoxime-ao%C3%BBt.wav
+time-apres-midi: LL-Q150 (fra)-Helenou66-après-midi.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-apr%C3%A8s-midi.wav
+time-aujourdhui: LL-Q150 (fra)-Poslovitch-aujourd’hui.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-aujourd%E2%80%99hui.wav
+time-automne: LL-Q150 (fra)-Poslovitch-automne.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-automne.wav
+time-avr: LL-Q150 (fra)-Poslovitch-avril.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-avril.wav
+time-bientot: LL-Q150 (fra)-Guilhelma-bientôt.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-bient%C3%B4t.wav
+time-calendrier: LL-Q150 (fra)-Poslovitch-calendrier.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-calendrier.wav
+time-date: LL-Q150 (fra)-Sartus85-date.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-date.wav
+time-dec: LL-Q150 (fra)-LoquaxFR-décembre.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-d%C3%A9cembre.wav
+time-demain: LL-Q150 (fra)-Lepticed7-demain.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-demain.wav
+time-dhabitude: LL-Q150 (fra)-WikiLucas00-d’habitude.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-d%E2%80%99habitude.wav
+time-ete: LL-Q150 (fra)-Pamputt-été.wav — Speaker: Pamputt Recorder: Pamputt — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Pamputt-%C3%A9t%C3%A9.wav
+time-fev: LL-Q150 (fra)-Shareculture-février.wav — Speaker: Shareculture Recorder: Shareculture — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Shareculture-f%C3%A9vrier.wav
+time-hier: LL-Q150 (fra)-WikiLucas00-hier.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-hier.wav
+time-hiver: LL-Q150 (fra)-WikiLucas00-hiver.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-hiver.wav
+time-jamais: LL-Q150 (fra)-Shareculture-Jamais.wav — Speaker: Shareculture Recorder: Shareculture — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Shareculture-Jamais.wav
+time-jan: LL-Q150 (fra)-Poslovitch-janvier.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-janvier.wav
+time-juil: LL-Q150 (fra)-Shareculture-juillet.wav — Speaker: Shareculture Recorder: Shareculture — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Shareculture-juillet.wav
+time-juin: LL-Q150 (fra)-Helenou66-juin.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-juin.wav
+time-mai: LL-Q150 (fra)-Poslovitch-mai.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-mai.wav
+time-maintenant: LL-Q150 (fra)-Ahlamine-maintenant.wav — Speaker: Ahlamine Recorder: Ahlamine — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ahlamine-maintenant.wav
+time-mar: LL-Q150 (fra)-Exilexi-Mars.wav — Speaker: Exilexi Recorder: Exilexi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Exilexi-Mars.wav
+time-matin: LL-Q150 (fra)-Lepticed7-matin.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-matin.wav
+time-minuit: LL-Q150 (fra)-LoquaxFR-minuit.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-minuit.wav
+time-mois: LL-Q150 (fra)-Poslovitch-mois.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-mois.wav
+time-nov: LL-Q150 (fra)-LoquaxFR-novembre.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-novembre.wav
+time-oct: LL-Q150 (fra)-LoquaxFR-octobre.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-octobre.wav
+time-parfois: LL-Q150 (fra)-Ben (Mathsou)-parfois.wav — Speaker: Ben Recorder: Mathsou — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ben_(Mathsou)-parfois.wav
+time-pile: LL-Q150 (fra)-Sartus85-pile.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-pile.wav
+time-printemps: LL-Q150 (fra)-Guilhelma-printemps.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-printemps.wav
+time-rarement: LL-Q150 (fra)-Sartus85-rarement.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-rarement.wav
+time-semaine: LL-Q150 (fra)-LoquaxFR-semaine.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-semaine.wav
+time-sept: LL-Q150 (fra)-LoquaxFR-septembre.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-septembre.wav
+time-soir: LL-Q150 (fra)-Jules78120-soir.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-soir.wav
+time-souvent: LL-Q150 (fra)-WikiLucas00-souvent.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-souvent.wav
+time-tard: LL-Q150 (fra)-GrandCelinien-tard.wav — Speaker: GrandCelinien Recorder: GrandCelinien — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-GrandCelinien-tard.wav
+time-tot: LL-Q150 (fra)-Estrie-tôt.wav — Speaker: Estrie Recorder: Estrie — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Estrie-t%C3%B4t.wav
+time-toujours: LL-Q150 (fra)-LoquaxFR-toujours.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-toujours.wav
+time-une-fois: LL-Q150 (fra)-Lyokoï-une fois.wav — Speaker: Lyokoï Recorder: Lyokoï — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lyoko%C3%AF-une_fois.wav
+time-weekend: LL-Q150 (fra)-Guilhelma-week-end.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-week-end.wav
+travel-a-pied: LL-Q150 (fra)-WikiLucas00-à pied.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-%C3%A0_pied.wav
+travel-aeroport: LL-Q150 (fra)-Poslovitch-aéroport.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-a%C3%A9roport.wav
+travel-arret: LL-Q150 (fra)-Poslovitch-arrêt.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-arr%C3%AAt.wav
+travel-arrivee: LL-Q150 (fra)-Poslovitch-arrivée.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-arriv%C3%A9e.wav
+travel-avion: LL-Q150 (fra)-Poslovitch-avion.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-avion.wav
+travel-billet: LL-Q150 (fra)-Aemines4-billet.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-billet.wav
+travel-bus: LL-Q150 (fra)-Phmavipe-bus.wav — Speaker: Phmavipe Recorder: Phmavipe — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Phmavipe-bus.wav
+travel-depart: LL-Q150 (fra)-Poslovitch-départ.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-d%C3%A9part.wav
+travel-droite: LL-Q150 (fra)-Mecanautes-à droite.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-%C3%A0_droite.wav
+travel-gare: LL-Q150 (fra)-Estrie-gare.wav — Speaker: Estrie Recorder: Estrie — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Estrie-gare.wav
+travel-gauche: LL-Q150 (fra)-DSwissK-à gauche.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-%C3%A0_gauche.wav
+travel-hotel: LL-Q150 (fra)-GrandCelinien-hôtel.wav — Speaker: GrandCelinien Recorder: GrandCelinien — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-GrandCelinien-h%C3%B4tel.wav
+travel-loin: LL-Q150 (fra)-ClasseNoes-loin.wav — Speaker: ClasseNoes Recorder: ClasseNoes — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-ClasseNoes-loin.wav
+travel-metro: LL-Q150 (fra)-WikiLucas00-métro.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-m%C3%A9tro.wav
+travel-moto: LL-Q150 (fra)-Poslovitch-moto.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-moto.wav
+travel-parking: LL-Q150 (fra)-Shareculture-parking.wav — Speaker: Shareculture Recorder: Shareculture — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Shareculture-parking.wav
+travel-passeport: LL-Q150 (fra)-Mathieu Kappler-passeport.wav — Speaker: Mathieu Kappler Recorder: Mathieu Kappler — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mathieu_Kappler-passeport.wav
+travel-place: LL-Q150 (fra)-Lepticed7-place.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-place.wav
+travel-plan: LL-Q150 (fra)-Lunagrouh-plan.wav — Speaker: Lunagrouh Recorder: Lunagrouh — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lunagrouh-plan.wav
+travel-pont: LL-Q150 (fra)-Yug-pont.wav — Speaker: Yug Recorder: Yug — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Yug-pont.wav
+travel-pres: LL-Q150 (fra)-XANA000-près.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-pr%C3%A8s.wav
+travel-quai: LL-Q150 (fra)-Sartus85-quai.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-quai.wav
+travel-reservation: LL-Q150 (fra)-WikiLucas00-réservation.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-r%C3%A9servation.wav
+travel-rue: LL-Q150 (fra)-Origamimi38-rue.wav — Speaker: Origamimi38 Recorder: Origamimi38 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Origamimi38-rue.wav
+travel-sac: LL-Q150 (fra)-LoquaxFR-sac.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-sac.wav
+travel-station: LL-Q150 (fra)-Sartus85-station.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-station.wav
+travel-taxi: LL-Q150 (fra)-Aemines4-taxi.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-taxi.wav
+travel-tout-droit: LL-Q150 (fra)-Poslovitch-tout droit.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-tout_droit.wav
+travel-train: LL-Q150 (fra)-Phmavipe-train.wav — Speaker: Phmavipe Recorder: Phmavipe — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Phmavipe-train.wav
+travel-tram: LL-Q150 (fra)-DSwissK-tramway.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-tramway.wav
+travel-valise: LL-Q150 (fra)-Poslovitch-valise.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-valise.wav
+travel-velo: LL-Q150 (fra)-Sartus85-vélo.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-v%C3%A9lo.wav
+travel-voiture: LL-Q150 (fra)-Origamimi38-voiture.wav — Speaker: Origamimi38 Recorder: Origamimi38 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Origamimi38-voiture.wav
+verb-aimer: LL-Q150 (fra)-Guilhelma-aimer.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-aimer.wav
+verb-aller: LL-Q150 (fra)-Shareculture-Aller.wav — Speaker: Shareculture Recorder: Shareculture — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Shareculture-Aller.wav
+verb-avoir: LL-Q150 (fra)-Merlin (Yug)-avoir.wav — Speaker: Merlin Recorder: Merlin — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Merlin_(Yug)-avoir.wav
+verb-boire: LL-Q150 (fra)-Eihel-boire.wav — Speaker: Eihel Recorder: Eihel — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Eihel-boire.wav
+verb-comprendre: LL-Q150 (fra)-Guilhelma-comprendre.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-comprendre.wav
+verb-dormir: LL-Q150 (fra)-val (Eavq)-dormir.wav — Speaker: val Recorder: Eavq — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-val_(Eavq)-dormir.wav
+verb-ecouter: LL-Q150 (fra)-Pamputt-écouter.wav — Speaker: Pamputt Recorder: Pamputt — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Pamputt-%C3%A9couter.wav
+verb-etre: LL-Q150 (fra)-Poslovitch-être.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-%C3%AAtre.wav
+verb-faire: LL-Q150 (fra)-WikiLucas00-faire.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-faire.wav
+verb-habiter: LL-Q150 (fra)-Antochkat-habiter.wav — Speaker: Antochkat Recorder: Antochkat — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Antochkat-habiter.wav
+verb-manger: LL-Q150 (fra)-Poslovitch-manger.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-manger.wav
+verb-parler: LL-Q150 (fra)-Pamputt-parler.wav — Speaker: Pamputt Recorder: Pamputt — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Pamputt-parler.wav
+verb-pouvoir: LL-Q150 (fra)-Guilhelma-pouvoir.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-pouvoir.wav
+verb-travailler: LL-Q150 (fra)-Lepticed7-travailler.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-travailler.wav
+verb-vouloir: LL-Q150 (fra)-Sartus85-vouloir.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-vouloir.wav

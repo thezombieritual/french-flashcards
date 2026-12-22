@@ -1,0 +1,9 @@
+{
+  "id": "house-lumiere",
+  "french": "J'éteins la lumière",
+  "audio": "audio/fr/house-lumiere.mp3",
+  "audioExample": "audio/fr/house-lumiere-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22136
+}

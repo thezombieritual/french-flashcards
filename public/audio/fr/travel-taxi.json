@@ -1,0 +1,9 @@
+{
+  "id": "travel-taxi",
+  "french": "taxi",
+  "audio": "audio/fr/travel-taxi.mp3",
+  "audioExample": "audio/fr/travel-taxi-ex.mp3",
+  "audioSource": "lingua-libre",
+  "audioCredit": "LL-Q150 (fra)-Aemines4-taxi.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-taxi.wav",
+  "bytes": 15997
+}

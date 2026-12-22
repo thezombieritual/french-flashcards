@@ -1,0 +1,9 @@
+{
+  "id": "time-et-demie",
+  "french": "et demie",
+  "audio": "audio/fr/time-et-demie.mp3",
+  "audioExample": "audio/fr/time-et-demie-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21352
+}

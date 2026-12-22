@@ -1,0 +1,9 @@
+{
+  "id": "greet-bonsoir",
+  "french": "Bonsoir",
+  "audio": "audio/fr/greet-bonsoir.mp3",
+  "audioExample": "audio/fr/greet-bonsoir-ex.mp3",
+  "audioSource": "lingua-libre",
+  "audioCredit": "LL-Q150 (fra)-Punsisil-bonsoir.wav — Speaker: Punsisil Recorder: Punsisil — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Punsisil-bonsoir.wav",
+  "bytes": 20046
+}

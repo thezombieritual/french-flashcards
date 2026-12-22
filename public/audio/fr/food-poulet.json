@@ -1,0 +1,9 @@
+{
+  "id": "food-poulet",
+  "french": "poulet",
+  "audio": "audio/fr/food-poulet.mp3",
+  "audioExample": "audio/fr/food-poulet-ex.mp3",
+  "audioSource": "lingua-libre",
+  "audioCredit": "LL-Q150 (fra)-Mathsou-poulet.wav — Speaker: Mathsou Recorder: Mathsou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mathsou-poulet.wav",
+  "bytes": 17695
+}

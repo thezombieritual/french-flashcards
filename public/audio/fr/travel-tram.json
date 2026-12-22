@@ -1,0 +1,9 @@
+{
+  "id": "travel-tram",
+  "french": "tramway",
+  "audio": "audio/fr/travel-tram.mp3",
+  "audioExample": "audio/fr/travel-tram-ex.mp3",
+  "audioSource": "lingua-libre",
+  "audioCredit": "LL-Q150 (fra)-DSwissK-tramway.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-tramway.wav",
+  "bytes": 17825
+}

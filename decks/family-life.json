@@ -13,7 +13,11 @@
       "english": "Hello / good morning",
       "example": "Bonjour, Paul.",
       "exampleEn": "Hello, Paul.",
-      "icon": "twemoji/1f44b.svg"
+      "icon": "twemoji/1f44b.svg",
+      "audio": "audio/fr/greet-bonjour.mp3",
+      "audioExample": "audio/fr/greet-bonjour-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-bonjour.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-bonjour.wav"
     },
     {
       "id": "greet-bonsoir",
@@ -23,7 +27,11 @@
       "english": "Good evening",
       "example": "Bonsoir, madame.",
       "exampleEn": "Good evening, madam.",
-      "icon": "twemoji/1f307.svg"
+      "icon": "twemoji/1f307.svg",
+      "audio": "audio/fr/greet-bonsoir.mp3",
+      "audioExample": "audio/fr/greet-bonsoir-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Punsisil-bonsoir.wav — Speaker: Punsisil Recorder: Punsisil — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Punsisil-bonsoir.wav"
     },
     {
       "id": "greet-bonne-nuit",
@@ -33,7 +41,11 @@
       "english": "Good night",
       "example": "Bonne nuit, dors bien.",
       "exampleEn": "Good night, sleep well.",
-      "icon": "twemoji/1f319.svg"
+      "icon": "twemoji/1f319.svg",
+      "audio": "audio/fr/greet-bonne-nuit.mp3",
+      "audioExample": "audio/fr/greet-bonne-nuit-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-XANA000-bonne nuit.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-bonne_nuit.wav"
     },
     {
       "id": "greet-salut",
@@ -44,7 +56,11 @@
       "example": "Salut, ça va ?",
       "exampleEn": "Hi, how are you?",
       "icon": "twemoji/270c.svg",
-      "note": "Fine with your wife and with friends."
+      "note": "Fine with your wife and with friends.",
+      "audio": "audio/fr/greet-salut.mp3",
+      "audioExample": "audio/fr/greet-salut-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Mylou (Mathsou)-salut.wav — Speaker: Mylou Recorder: Mathsou — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mylou_(Mathsou)-salut.wav"
     },
     {
       "id": "greet-au-revoir",
@@ -54,7 +70,11 @@
       "english": "Goodbye",
       "example": "Au revoir, à demain.",
       "exampleEn": "Goodbye, see you tomorrow.",
-      "icon": "twemoji/1f6aa.svg"
+      "icon": "twemoji/1f6aa.svg",
+      "audio": "audio/fr/greet-au-revoir.mp3",
+      "audioExample": "audio/fr/greet-au-revoir-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Helenou66-au revoir.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-au_revoir.wav"
     },
     {
       "id": "greet-a-bientot",
@@ -64,7 +84,11 @@
       "english": "See you soon",
       "example": "À bientôt !",
       "exampleEn": "See you soon!",
-      "icon": "twemoji/23f3.svg"
+      "icon": "twemoji/23f3.svg",
+      "audio": "audio/fr/greet-a-bientot.mp3",
+      "audioExample": "audio/fr/greet-a-bientot-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Justforoc-à bientôt.wav — Speaker: Justforoc Recorder: Justforoc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Justforoc-%C3%A0_bient%C3%B4t.wav"
     },
     {
       "id": "greet-a-demain",
@@ -74,7 +98,11 @@
       "english": "See you tomorrow",
       "example": "À demain, Paul.",
       "exampleEn": "See you tomorrow, Paul.",
-      "icon": "twemoji/1f4c6.svg"
+      "icon": "twemoji/1f4c6.svg",
+      "audio": "audio/fr/greet-a-demain.mp3",
+      "audioExample": "audio/fr/greet-a-demain-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-WikiLucas00-à demain.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-%C3%A0_demain.wav"
     },
     {
       "id": "greet-a-tout-a-lheure",
@@ -84,7 +112,11 @@
       "english": "See you later today",
       "example": "À tout à l'heure, je rentre.",
       "exampleEn": "See you later, I am coming home.",
-      "icon": "twemoji/1f552.svg"
+      "icon": "twemoji/1f552.svg",
+      "audio": "audio/fr/greet-a-tout-a-lheure.mp3",
+      "audioExample": "audio/fr/greet-a-tout-a-lheure-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-WikiLucas00-à tout à l’heure.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-%C3%A0_tout_%C3%A0_l%E2%80%99heure.wav"
     },
     {
       "id": "greet-merci",
@@ -94,7 +126,11 @@
       "english": "Thank you",
       "example": "Merci beaucoup.",
       "exampleEn": "Thank you very much.",
-      "icon": "twemoji/1f64f.svg"
+      "icon": "twemoji/1f64f.svg",
+      "audio": "audio/fr/greet-merci.mp3",
+      "audioExample": "audio/fr/greet-merci-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Punsisil-merci.wav — Speaker: Punsisil Recorder: Punsisil — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Punsisil-merci.wav"
     },
     {
       "id": "greet-merci-beaucoup",
@@ -104,7 +140,11 @@
       "english": "Thank you very much",
       "example": "Merci beaucoup pour le café.",
       "exampleEn": "Thank you very much for the coffee.",
-      "icon": "twemoji/1f381.svg"
+      "icon": "twemoji/1f381.svg",
+      "audio": "audio/fr/greet-merci-beaucoup.mp3",
+      "audioExample": "audio/fr/greet-merci-beaucoup-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Justforoc-merci beaucoup.wav — Speaker: Justforoc Recorder: Justforoc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Justforoc-merci_beaucoup.wav"
     },
     {
       "id": "greet-svp",
@@ -115,7 +155,11 @@
       "example": "Un café, s'il vous plaît.",
       "exampleEn": "A coffee, please.",
       "icon": "twemoji/1f454.svg",
-      "note": "Use this with people you don't know, and with your wife's family until they invite « tu »."
+      "note": "Use this with people you don't know, and with your wife's family until they invite « tu ».",
+      "audio": "audio/fr/greet-svp.mp3",
+      "audioExample": "audio/fr/greet-svp-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-DenisdeShawi-s’il vous plaît.wav — Speaker: DenisdeShawi Recorder: DenisdeShawi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DenisdeShawi-s%E2%80%99il_vous_pla%C3%AEt.wav"
     },
     {
       "id": "greet-stp",
@@ -126,7 +170,11 @@
       "example": "De l'eau, s'il te plaît.",
       "exampleEn": "Some water, please.",
       "icon": "twemoji/1f917.svg",
-      "note": "Fine with your wife and with friends."
+      "note": "Fine with your wife and with friends.",
+      "audio": "audio/fr/greet-stp.mp3",
+      "audioExample": "audio/fr/greet-stp-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-s’il te plaît.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-s%E2%80%99il_te_pla%C3%AEt.wav"
     },
     {
       "id": "greet-pardon",
@@ -136,7 +184,11 @@
       "english": "Sorry / excuse me",
       "example": "Pardon, je ne comprends pas.",
       "exampleEn": "Sorry, I don't understand.",
-      "icon": "twemoji/1f647.svg"
+      "icon": "twemoji/1f647.svg",
+      "audio": "audio/fr/greet-pardon.mp3",
+      "audioExample": "audio/fr/greet-pardon-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-pardon.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-pardon.wav"
     },
     {
       "id": "greet-excusez-moi",
@@ -146,7 +198,11 @@
       "english": "Excuse me (formal)",
       "example": "Excusez-moi, où sont les toilettes ?",
       "exampleEn": "Excuse me, where is the toilet?",
-      "icon": "twemoji/1f64b.svg"
+      "icon": "twemoji/1f64b.svg",
+      "audio": "audio/fr/greet-excusez-moi.mp3",
+      "audioExample": "audio/fr/greet-excusez-moi-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-excusez-moi.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-excusez-moi.wav"
     },
     {
       "id": "greet-de-rien",
@@ -156,7 +212,11 @@
       "english": "You're welcome",
       "example": "Merci. — De rien.",
       "exampleEn": "Thank you. — You're welcome.",
-      "icon": "twemoji/1f60a.svg"
+      "icon": "twemoji/1f60a.svg",
+      "audio": "audio/fr/greet-de-rien.mp3",
+      "audioExample": "audio/fr/greet-de-rien-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-XANA000-de rien.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-de_rien.wav"
     },
     {
       "id": "greet-oui",
@@ -166,7 +226,11 @@
       "english": "Yes",
       "example": "Oui, ça va bien.",
       "exampleEn": "Yes, I'm fine.",
-      "icon": "twemoji/2705.svg"
+      "icon": "twemoji/2705.svg",
+      "audio": "audio/fr/greet-oui.mp3",
+      "audioExample": "audio/fr/greet-oui-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-Oui.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-Oui.wav"
     },
     {
       "id": "greet-non",
@@ -176,7 +240,11 @@
       "english": "No",
       "example": "Non, merci.",
       "exampleEn": "No, thank you.",
-      "icon": "twemoji/274c.svg"
+      "icon": "twemoji/274c.svg",
+      "audio": "audio/fr/greet-non.mp3",
+      "audioExample": "audio/fr/greet-non-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Shareculture-Non.wav — Speaker: Shareculture Recorder: Shareculture — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Shareculture-Non.wav"
     },
     {
       "id": "greet-comment-allez-vous",
@@ -187,7 +255,11 @@
       "example": "Bonjour, comment allez-vous ?",
       "exampleEn": "Hello, how are you?",
       "icon": "twemoji/1f4ac.svg",
-      "note": "The formal question. With your wife, « Ça va ? » is enough."
+      "note": "The formal question. With your wife, « Ça va ? » is enough.",
+      "audio": "audio/fr/greet-comment-allez-vous.mp3",
+      "audioExample": "audio/fr/greet-comment-allez-vous-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-XANA000-comment allez-vous ?.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-comment_allez-vous_%3F.wav"
     },
     {
       "id": "greet-ca-va",
@@ -197,7 +269,11 @@
       "english": "How's it going?",
       "example": "Salut, ça va ?",
       "exampleEn": "Hi, how's it going?",
-      "icon": "twemoji/1f44d.svg"
+      "icon": "twemoji/1f44d.svg",
+      "audio": "audio/fr/greet-ca-va.mp3",
+      "audioExample": "audio/fr/greet-ca-va-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-ça va.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-%C3%A7a_va.wav"
     },
     {
       "id": "greet-ca-va-bien",
@@ -207,7 +283,11 @@
       "english": "I'm fine",
       "example": "Ça va bien, merci.",
       "exampleEn": "I'm fine, thank you.",
-      "icon": "twemoji/1f60a.svg"
+      "icon": "twemoji/1f60a.svg",
+      "audio": "audio/fr/greet-ca-va-bien.mp3",
+      "audioExample": "audio/fr/greet-ca-va-bien-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "greet-enchante",
@@ -218,7 +298,11 @@
       "example": "Enchanté, je m'appelle Paul.",
       "exampleEn": "Nice to meet you, my name is Paul.",
       "icon": "twemoji/1f91d.svg",
-      "note": "Said by a man. A woman says « enchantée »."
+      "note": "Said by a man. A woman says « enchantée ».",
+      "audio": "audio/fr/greet-enchante.mp3",
+      "audioExample": "audio/fr/greet-enchante-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-XANA000-enchanté.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-enchant%C3%A9.wav"
     },
     {
       "id": "greet-bienvenue",
@@ -228,7 +312,11 @@
       "english": "Welcome",
       "example": "Bienvenue à la maison.",
       "exampleEn": "Welcome home.",
-      "icon": "twemoji/1f3e0.svg"
+      "icon": "twemoji/1f3e0.svg",
+      "audio": "audio/fr/greet-bienvenue.mp3",
+      "audioExample": "audio/fr/greet-bienvenue-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-bienvenue.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-bienvenue.wav"
     },
     {
       "id": "greet-bonne-journee",
@@ -238,7 +326,11 @@
       "english": "Have a good day",
       "example": "Merci, bonne journée.",
       "exampleEn": "Thank you, have a good day.",
-      "icon": "twemoji/2600.svg"
+      "icon": "twemoji/2600.svg",
+      "audio": "audio/fr/greet-bonne-journee.mp3",
+      "audioExample": "audio/fr/greet-bonne-journee-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-WikiLucas00-bonne journée.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-bonne_journ%C3%A9e.wav"
     },
     {
       "id": "greet-bon-appetit",
@@ -248,7 +340,11 @@
       "english": "Enjoy your meal",
       "example": "Bon appétit !",
       "exampleEn": "Enjoy your meal!",
-      "icon": "twemoji/1f374.svg"
+      "icon": "twemoji/1f374.svg",
+      "audio": "audio/fr/greet-bon-appetit.mp3",
+      "audioExample": "audio/fr/greet-bon-appetit-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-bon appétit.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-bon_app%C3%A9tit.wav"
     },
     {
       "id": "greet-monsieur",
@@ -258,7 +354,11 @@
       "english": "Sir / Mr",
       "example": "Bonjour, monsieur.",
       "exampleEn": "Hello, sir.",
-      "icon": "twemoji/1f468.svg"
+      "icon": "twemoji/1f468.svg",
+      "audio": "audio/fr/greet-monsieur.mp3",
+      "audioExample": "audio/fr/greet-monsieur-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-0x010C-monsieur.wav — Speaker: 0x010C Recorder: 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-monsieur.wav"
     },
     {
       "id": "greet-madame",
@@ -268,7 +368,11 @@
       "english": "Madam / Mrs",
       "example": "Bonjour, madame.",
       "exampleEn": "Hello, madam.",
-      "icon": "twemoji/1f469.svg"
+      "icon": "twemoji/1f469.svg",
+      "audio": "audio/fr/greet-madame.mp3",
+      "audioExample": "audio/fr/greet-madame-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-Madame.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-Madame.wav"
     },
     {
       "id": "people-je-mappelle",
@@ -278,7 +382,11 @@
       "english": "My name is…",
       "example": "Je m'appelle Paul.",
       "exampleEn": "My name is Paul.",
-      "icon": "twemoji/1f4db.svg"
+      "icon": "twemoji/1f4db.svg",
+      "audio": "audio/fr/people-je-mappelle.mp3",
+      "audioExample": "audio/fr/people-je-mappelle-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-XANA000-je m’appelle.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-je_m%E2%80%99appelle.wav"
     },
     {
       "id": "people-tu-tappelles",
@@ -288,7 +396,11 @@
       "english": "What's your name? (informal)",
       "example": "Comment tu t'appelles ?",
       "exampleEn": "What's your name?",
-      "icon": "twemoji/2753.svg"
+      "icon": "twemoji/2753.svg",
+      "audio": "audio/fr/people-tu-tappelles.mp3",
+      "audioExample": "audio/fr/people-tu-tappelles-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "people-vous-appelez",
@@ -298,7 +410,11 @@
       "english": "What's your name? (formal)",
       "example": "Comment vous appelez-vous ?",
       "exampleEn": "What's your name?",
-      "icon": "twemoji/1f4ac.svg"
+      "icon": "twemoji/1f4ac.svg",
+      "audio": "audio/fr/people-vous-appelez.mp3",
+      "audioExample": "audio/fr/people-vous-appelez-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "people-anglais",
@@ -309,7 +425,11 @@
       "example": "Je suis anglais.",
       "exampleEn": "I am English.",
       "icon": "twemoji/1f1ec-1f1e7.svg",
-      "note": "Said by a man. A woman says « je suis anglaise »."
+      "note": "Said by a man. A woman says « je suis anglaise ».",
+      "audio": "audio/fr/people-anglais.mp3",
+      "audioExample": "audio/fr/people-anglais-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "people-un-peu",
@@ -319,7 +439,11 @@
       "english": "I speak a little French",
       "example": "Je parle un peu français.",
       "exampleEn": "I speak a little French.",
-      "icon": "twemoji/1f1eb-1f1f7.svg"
+      "icon": "twemoji/1f1eb-1f1f7.svg",
+      "audio": "audio/fr/people-un-peu.mp3",
+      "audioExample": "audio/fr/people-un-peu-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "people-comprends-pas",
@@ -329,7 +453,11 @@
       "english": "I don't understand",
       "example": "Pardon, je ne comprends pas.",
       "exampleEn": "Sorry, I don't understand.",
-      "icon": "twemoji/1f937.svg"
+      "icon": "twemoji/1f937.svg",
+      "audio": "audio/fr/people-comprends-pas.mp3",
+      "audioExample": "audio/fr/people-comprends-pas-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "people-sais-pas",
@@ -339,7 +467,11 @@
       "english": "I don't know",
       "example": "Je ne sais pas.",
       "exampleEn": "I don't know.",
-      "icon": "twemoji/1f914.svg"
+      "icon": "twemoji/1f914.svg",
+      "audio": "audio/fr/people-sais-pas.mp3",
+      "audioExample": "audio/fr/people-sais-pas-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "people-repeter",
@@ -349,7 +481,11 @@
       "english": "Can you repeat that?",
       "example": "Pouvez-vous répéter, s'il vous plaît ?",
       "exampleEn": "Can you repeat that, please?",
-      "icon": "twemoji/1f501.svg"
+      "icon": "twemoji/1f501.svg",
+      "audio": "audio/fr/people-repeter.mp3",
+      "audioExample": "audio/fr/people-repeter-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "people-lentement",
@@ -359,7 +495,11 @@
       "english": "Speak more slowly",
       "example": "Parlez plus lentement, s'il vous plaît.",
       "exampleEn": "Speak more slowly, please.",
-      "icon": "twemoji/1f422.svg"
+      "icon": "twemoji/1f422.svg",
+      "audio": "audio/fr/people-lentement.mp3",
+      "audioExample": "audio/fr/people-lentement-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "people-ami",
@@ -369,7 +509,11 @@
       "english": "friend (man)",
       "example": "C'est un ami.",
       "exampleEn": "He's a friend.",
-      "icon": "twemoji/1f9d1.svg"
+      "icon": "twemoji/1f9d1.svg",
+      "audio": "audio/fr/people-ami.mp3",
+      "audioExample": "audio/fr/people-ami-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Ʃouer-ami.wav — Speaker: Ʃouer Recorder: Ʃouer — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-%C6%A9ouer-ami.wav"
     },
     {
       "id": "people-amie",
@@ -379,7 +523,11 @@
       "english": "friend (woman)",
       "example": "C'est une amie.",
       "exampleEn": "She's a friend.",
-      "icon": "twemoji/1f469.svg"
+      "icon": "twemoji/1f469.svg",
+      "audio": "audio/fr/people-amie.mp3",
+      "audioExample": "audio/fr/people-amie-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-0x010C-amie.wav — Speaker: 0x010C Recorder: 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-amie.wav"
     },
     {
       "id": "family-famille",
@@ -389,7 +537,11 @@
       "english": "family",
       "example": "Ma famille est en Angleterre.",
       "exampleEn": "My family is in England.",
-      "icon": "twemoji/1f46a.svg"
+      "icon": "twemoji/1f46a.svg",
+      "audio": "audio/fr/family-famille.mp3",
+      "audioExample": "audio/fr/family-famille-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-famille.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-famille.wav"
     },
     {
       "id": "family-femme",
@@ -399,7 +551,11 @@
       "english": "wife; woman",
       "example": "Ma femme est française.",
       "exampleEn": "My wife is French.",
-      "icon": "twemoji/1f491.svg"
+      "icon": "twemoji/1f491.svg",
+      "audio": "audio/fr/family-femme.mp3",
+      "audioExample": "audio/fr/family-femme-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Mecanautes-femme.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-femme.wav"
     },
     {
       "id": "family-mari",
@@ -409,7 +565,11 @@
       "english": "husband",
       "example": "Son mari arrive ce soir.",
       "exampleEn": "Her husband arrives this evening.",
-      "icon": "twemoji/1f468.svg"
+      "icon": "twemoji/1f468.svg",
+      "audio": "audio/fr/family-mari.mp3",
+      "audioExample": "audio/fr/family-mari-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Loizbec-mari.wav — Speaker: Loizbec Recorder: Loizbec — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Loizbec-mari.wav"
     },
     {
       "id": "family-mere",
@@ -419,7 +579,11 @@
       "english": "mother",
       "example": "Maman est dans la cuisine.",
       "exampleEn": "Mum is in the kitchen.",
-      "icon": "twemoji/1f469.svg"
+      "icon": "twemoji/1f469.svg",
+      "audio": "audio/fr/family-mere.mp3",
+      "audioExample": "audio/fr/family-mere-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Loizbec-mère.wav — Speaker: Loizbec Recorder: Loizbec — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Loizbec-m%C3%A8re.wav"
     },
     {
       "id": "family-pere",
@@ -429,7 +593,11 @@
       "english": "father",
       "example": "Papa fait le café.",
       "exampleEn": "Dad is making the coffee.",
-      "icon": "twemoji/1f468.svg"
+      "icon": "twemoji/1f468.svg",
+      "audio": "audio/fr/family-pere.mp3",
+      "audioExample": "audio/fr/family-pere-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Opsylac-père.wav — Speaker: Opsylac Recorder: Opsylac — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Opsylac-p%C3%A8re.wav"
     },
     {
       "id": "family-parents",
@@ -439,7 +607,11 @@
       "english": "parents",
       "example": "Mes parents habitent en Angleterre.",
       "exampleEn": "My parents live in England.",
-      "icon": "twemoji/1f46b.svg"
+      "icon": "twemoji/1f46b.svg",
+      "audio": "audio/fr/family-parents.mp3",
+      "audioExample": "audio/fr/family-parents-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Ben (Mathsou)-parents.wav — Speaker: Ben Recorder: Mathsou — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ben_(Mathsou)-parents.wav"
     },
     {
       "id": "family-enfant",
@@ -449,7 +621,11 @@
       "english": "child",
       "example": "L'enfant dort.",
       "exampleEn": "The child is sleeping.",
-      "icon": "twemoji/1f9d2.svg"
+      "icon": "twemoji/1f9d2.svg",
+      "audio": "audio/fr/family-enfant.mp3",
+      "audioExample": "audio/fr/family-enfant-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-XANA000-enfant.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-enfant.wav"
     },
     {
       "id": "family-enfants",
@@ -459,7 +635,11 @@
       "english": "children",
       "example": "Les enfants sont à la maison.",
       "exampleEn": "The children are at home.",
-      "icon": "twemoji/1f466.svg"
+      "icon": "twemoji/1f466.svg",
+      "audio": "audio/fr/family-enfants.mp3",
+      "audioExample": "audio/fr/family-enfants-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Mecanautes-enfants.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-enfants.wav"
     },
     {
       "id": "family-fils",
@@ -469,7 +649,11 @@
       "english": "son",
       "example": "Leur fils a dix ans.",
       "exampleEn": "Their son is ten.",
-      "icon": "twemoji/1f466.svg"
+      "icon": "twemoji/1f466.svg",
+      "audio": "audio/fr/family-fils.mp3",
+      "audioExample": "audio/fr/family-fils-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-fils.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-fils.wav"
     },
     {
       "id": "family-fille",
@@ -479,7 +663,11 @@
       "english": "daughter; girl",
       "example": "Ma fille aime le gâteau.",
       "exampleEn": "My daughter likes cake.",
-      "icon": "twemoji/1f467.svg"
+      "icon": "twemoji/1f467.svg",
+      "audio": "audio/fr/family-fille.mp3",
+      "audioExample": "audio/fr/family-fille-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Lunagrouh-fille.wav — Speaker: Lunagrouh Recorder: Lunagrouh — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lunagrouh-fille.wav"
     },
     {
       "id": "family-bebe",
@@ -489,7 +677,11 @@
       "english": "baby",
       "example": "Le bébé dort.",
       "exampleEn": "The baby is sleeping.",
-      "icon": "twemoji/1f476.svg"
+      "icon": "twemoji/1f476.svg",
+      "audio": "audio/fr/family-bebe.mp3",
+      "audioExample": "audio/fr/family-bebe-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-DSwissK-bébé.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-b%C3%A9b%C3%A9.wav"
     },
     {
       "id": "family-frere",
@@ -499,7 +691,11 @@
       "english": "brother",
       "example": "J'ai un frère.",
       "exampleEn": "I have a brother.",
-      "icon": "twemoji/1f466.svg"
+      "icon": "twemoji/1f466.svg",
+      "audio": "audio/fr/family-frere.mp3",
+      "audioExample": "audio/fr/family-frere-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Helenou66-frère.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-fr%C3%A8re.wav"
     },
     {
       "id": "family-soeur",
@@ -509,7 +705,11 @@
       "english": "sister",
       "example": "Ma sœur habite ici.",
       "exampleEn": "My sister lives here.",
-      "icon": "twemoji/1f467.svg"
+      "icon": "twemoji/1f467.svg",
+      "audio": "audio/fr/family-soeur.mp3",
+      "audioExample": "audio/fr/family-soeur-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Lunagrouh-sœur.wav — Speaker: Lunagrouh Recorder: Lunagrouh — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lunagrouh-s%C5%93ur.wav"
     },
     {
       "id": "family-grand-mere",
@@ -519,7 +719,11 @@
       "english": "grandmother",
       "example": "Grand-mère fait la soupe.",
       "exampleEn": "Grandma is making the soup.",
-      "icon": "twemoji/1f475.svg"
+      "icon": "twemoji/1f475.svg",
+      "audio": "audio/fr/family-grand-mere.mp3",
+      "audioExample": "audio/fr/family-grand-mere-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-WikiLucas00-grand-mère.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-grand-m%C3%A8re.wav"
     },
     {
       "id": "family-grand-pere",
@@ -529,7 +733,11 @@
       "english": "grandfather",
       "example": "Grand-père est dans le jardin.",
       "exampleEn": "Grandpa is in the garden.",
-      "icon": "twemoji/1f474.svg"
+      "icon": "twemoji/1f474.svg",
+      "audio": "audio/fr/family-grand-pere.mp3",
+      "audioExample": "audio/fr/family-grand-pere-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-grand-père.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-grand-p%C3%A8re.wav"
     },
     {
       "id": "family-grands-parents",
@@ -539,7 +747,11 @@
       "english": "grandparents",
       "example": "Les grands-parents arrivent dimanche.",
       "exampleEn": "The grandparents arrive on Sunday.",
-      "icon": "twemoji/1f9d3.svg"
+      "icon": "twemoji/1f9d3.svg",
+      "audio": "audio/fr/family-grands-parents.mp3",
+      "audioExample": "audio/fr/family-grands-parents-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Pamputt-grands-parents.wav — Speaker: Pamputt Recorder: Pamputt — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Pamputt-grands-parents.wav"
     },
     {
       "id": "family-oncle",
@@ -549,7 +761,11 @@
       "english": "uncle",
       "example": "L'oncle est dans le salon.",
       "exampleEn": "Uncle is in the living room.",
-      "icon": "twemoji/1f468.svg"
+      "icon": "twemoji/1f468.svg",
+      "audio": "audio/fr/family-oncle.mp3",
+      "audioExample": "audio/fr/family-oncle-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-oncle.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-oncle.wav"
     },
     {
       "id": "family-tante",
@@ -559,7 +775,11 @@
       "english": "aunt",
       "example": "Ma tante aime le fromage.",
       "exampleEn": "My aunt likes cheese.",
-      "icon": "twemoji/1f469.svg"
+      "icon": "twemoji/1f469.svg",
+      "audio": "audio/fr/family-tante.mp3",
+      "audioExample": "audio/fr/family-tante-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Fhala.K-tante.wav — Speaker: Fhala.K Recorder: Fhala.K — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Fhala.K-tante.wav"
     },
     {
       "id": "family-cousin",
@@ -569,7 +789,11 @@
       "english": "cousin (man)",
       "example": "Mon cousin parle anglais.",
       "exampleEn": "My cousin speaks English.",
-      "icon": "twemoji/1f9d1.svg"
+      "icon": "twemoji/1f9d1.svg",
+      "audio": "audio/fr/family-cousin.mp3",
+      "audioExample": "audio/fr/family-cousin-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Guilhelma-cousin.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-cousin.wav"
     },
     {
       "id": "family-cousine",
@@ -579,7 +803,11 @@
       "english": "cousin (woman)",
       "example": "Ma cousine habite à Paris.",
       "exampleEn": "My cousin lives in Paris.",
-      "icon": "twemoji/1f469.svg"
+      "icon": "twemoji/1f469.svg",
+      "audio": "audio/fr/family-cousine.mp3",
+      "audioExample": "audio/fr/family-cousine-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-cousine.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-cousine.wav"
     },
     {
       "id": "family-neveu",
@@ -589,7 +817,11 @@
       "english": "nephew",
       "example": "Son neveu a cinq ans.",
       "exampleEn": "His nephew is five.",
-      "icon": "twemoji/1f466.svg"
+      "icon": "twemoji/1f466.svg",
+      "audio": "audio/fr/family-neveu.mp3",
+      "audioExample": "audio/fr/family-neveu-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Helenou66-neveu.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-neveu.wav"
     },
     {
       "id": "family-niece",
@@ -599,7 +831,11 @@
       "english": "niece",
       "example": "Sa nièce aime le pain.",
       "exampleEn": "His niece likes bread.",
-      "icon": "twemoji/1f467.svg"
+      "icon": "twemoji/1f467.svg",
+      "audio": "audio/fr/family-niece.mp3",
+      "audioExample": "audio/fr/family-niece-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Selakant-nièce.wav — Speaker: Selakant Recorder: Selakant — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Selakant-ni%C3%A8ce.wav"
     },
     {
       "id": "home-maison",
@@ -609,7 +845,13 @@
       "english": "house",
       "example": "La maison est petite.",
       "exampleEn": "The house is small.",
-      "icon": "twemoji/1f3e0.svg"
+      "icon": "twemoji/1f3e0.svg",
+      "photo": "photos/home-maison.webp",
+      "photoCredit": "Litecon AAC House Exterior.jpg — Amon-Litecon — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Litecon_AAC_House_Exterior.jpg",
+      "audio": "audio/fr/home-maison.mp3",
+      "audioExample": "audio/fr/home-maison-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines3-maison.wav — Speaker: Aemines3 Recorder: Aemines3 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines3-maison.wav"
     },
     {
       "id": "home-appartement",
@@ -619,7 +861,13 @@
       "english": "flat / apartment",
       "example": "L'appartement est au centre.",
       "exampleEn": "The flat is in the centre.",
-      "icon": "twemoji/1f3e2.svg"
+      "icon": "twemoji/1f3e2.svg",
+      "photo": "photos/home-appartement.webp",
+      "photoCredit": "Pink apartment building facade, Rio de Janeiro.jpg — Wilfredo Rodríguez (Wilfredor) — CC0 — https://commons.wikimedia.org/wiki/File:Pink_apartment_building_facade,_Rio_de_Janeiro.jpg",
+      "audio": "audio/fr/home-appartement.mp3",
+      "audioExample": "audio/fr/home-appartement-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Althea81-appartement.wav — Speaker: Althea81 Recorder: Althea81 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Althea81-appartement.wav"
     },
     {
       "id": "home-chambre",
@@ -629,7 +877,13 @@
       "english": "bedroom",
       "example": "La chambre est en haut.",
       "exampleEn": "The bedroom is upstairs.",
-      "icon": "twemoji/1f6cc.svg"
+      "icon": "twemoji/1f6cc.svg",
+      "photo": "photos/home-chambre.webp",
+      "photoCredit": "Bedroom furniture by Charles Rennie Mackintosh.jpg — Karora — Public domain — https://commons.wikimedia.org/wiki/File:Bedroom_furniture_by_Charles_Rennie_Mackintosh.jpg",
+      "audio": "audio/fr/home-chambre.mp3",
+      "audioExample": "audio/fr/home-chambre-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines2-chambre.wav — Speaker: Aemines2 Recorder: Aemines2 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines2-chambre.wav"
     },
     {
       "id": "home-salon",
@@ -639,7 +893,13 @@
       "english": "living room",
       "example": "Nous sommes dans le salon.",
       "exampleEn": "We are in the living room.",
-      "icon": "twemoji/1f4fa.svg"
+      "icon": "twemoji/1f4fa.svg",
+      "photo": "photos/home-salon.webp",
+      "photoCredit": "Stylish living room features a comfortable gray sofa and wooden paneling under a high ceiling.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Stylish_living_room_features_a_comfortable_gray_sofa_and_wooden_paneling_under_a_high_ceiling.jpg",
+      "audio": "audio/fr/home-salon.mp3",
+      "audioExample": "audio/fr/home-salon-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-salon.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-salon.wav"
     },
     {
       "id": "home-cuisine",
@@ -649,7 +909,13 @@
       "english": "kitchen",
       "example": "Elle est dans la cuisine.",
       "exampleEn": "She is in the kitchen.",
-      "icon": "twemoji/1f373.svg"
+      "icon": "twemoji/1f373.svg",
+      "photo": "photos/home-cuisine.webp",
+      "photoCredit": "Home Kitchen in Belize City, 1975 Stove.jpg — Infrogmation of New Orleans — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Home_Kitchen_in_Belize_City,_1975_Stove.jpg",
+      "audio": "audio/fr/home-cuisine.mp3",
+      "audioExample": "audio/fr/home-cuisine-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Bananax47-cuisine.wav — Speaker: Bananax47 Recorder: Bananax47 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Bananax47-cuisine.wav"
     },
     {
       "id": "home-salle-de-bain",
@@ -659,7 +925,13 @@
       "english": "bathroom",
       "example": "La salle de bain est occupée.",
       "exampleEn": "The bathroom is busy.",
-      "icon": "twemoji/1f6c1.svg"
+      "icon": "twemoji/1f6c1.svg",
+      "photo": "photos/home-salle-de-bain.webp",
+      "photoCredit": "Fin bathroom in Fin garden, Kashan, Iran.jpg — Amir Pashaei — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Fin_bathroom_in_Fin_garden,_Kashan,_Iran.jpg",
+      "audio": "audio/fr/home-salle-de-bain.mp3",
+      "audioExample": "audio/fr/home-salle-de-bain-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Lyokoï-salle de bain.wav — Speaker: Lyokoï Recorder: Lyokoï — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lyoko%C3%AF-salle_de_bain.wav"
     },
     {
       "id": "home-toilettes",
@@ -669,7 +941,13 @@
       "english": "toilet",
       "example": "Où sont les toilettes ?",
       "exampleEn": "Where is the toilet?",
-      "icon": "twemoji/1f6bd.svg"
+      "icon": "twemoji/1f6bd.svg",
+      "photo": "photos/home-toilettes.webp",
+      "photoCredit": "Premier Inn bathroom toilet, Horsham, West Sussex.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Premier_Inn_bathroom_toilet,_Horsham,_West_Sussex.jpg",
+      "audio": "audio/fr/home-toilettes.mp3",
+      "audioExample": "audio/fr/home-toilettes-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Justforoc-toilettes.wav — Speaker: Justforoc Recorder: Justforoc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Justforoc-toilettes.wav"
     },
     {
       "id": "home-douche",
@@ -679,7 +957,13 @@
       "english": "shower",
       "example": "Je prends une douche.",
       "exampleEn": "I am taking a shower.",
-      "icon": "twemoji/1f6bf.svg"
+      "icon": "twemoji/1f6bf.svg",
+      "photo": "photos/home-douche.webp",
+      "photoCredit": "Maple Street, Carrollton, New Orleans - Bathroom Cabinet and Shower Curtain.jpg — Infrogmation of New Orleans — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Maple_Street,_Carrollton,_New_Orleans_-_Bathroom_Cabinet_and_Shower_Curtain.jpg",
+      "audio": "audio/fr/home-douche.mp3",
+      "audioExample": "audio/fr/home-douche-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-douche.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-douche.wav"
     },
     {
       "id": "home-jardin",
@@ -689,7 +973,13 @@
       "english": "garden",
       "example": "Le jardin est beau.",
       "exampleEn": "The garden is beautiful.",
-      "icon": "twemoji/1f333.svg"
+      "icon": "twemoji/1f333.svg",
+      "photo": "photos/home-jardin.webp",
+      "photoCredit": "StateLibQld 2 170015 Backyard garden patch with a mixture of vegetables and flowers, Brisbane, 1912.jpg — Ball, L. C. — Public domain — https://commons.wikimedia.org/wiki/File:StateLibQld_2_170015_Backyard_garden_patch_with_a_mixture_of_vegetables_and_flowers,_Brisbane,_1912.jpg",
+      "audio": "audio/fr/home-jardin.mp3",
+      "audioExample": "audio/fr/home-jardin-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Antochkat-jardin.wav — Speaker: Antochkat Recorder: Antochkat — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Antochkat-jardin.wav"
     },
     {
       "id": "home-porte",
@@ -699,7 +989,13 @@
       "english": "door",
       "example": "La porte est ouverte.",
       "exampleEn": "The door is open.",
-      "icon": "twemoji/1f6aa.svg"
+      "icon": "twemoji/1f6aa.svg",
+      "photo": "photos/home-porte.webp",
+      "photoCredit": "Front door refinishing.jpg — Brian C Murray — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Front_door_refinishing.jpg",
+      "audio": "audio/fr/home-porte.mp3",
+      "audioExample": "audio/fr/home-porte-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines6-porte.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-porte.wav"
     },
     {
       "id": "home-fenetre",
@@ -709,7 +1005,13 @@
       "english": "window",
       "example": "Ouvre la fenêtre.",
       "exampleEn": "Open the window.",
-      "icon": "twemoji/1fa9f.svg"
+      "icon": "twemoji/1fa9f.svg",
+      "photo": "photos/home-fenetre.webp",
+      "photoCredit": "Wooden house (window shutters), Riga.jpg — Photograph: Radomianin — Public domain — https://commons.wikimedia.org/wiki/File:Wooden_house_(window_shutters),_Riga.jpg",
+      "audio": "audio/fr/home-fenetre.mp3",
+      "audioExample": "audio/fr/home-fenetre-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines3-fenêtre.wav — Speaker: Aemines3 Recorder: Aemines3 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines3-fen%C3%AAtre.wav"
     },
     {
       "id": "home-table",
@@ -719,7 +1021,13 @@
       "english": "table",
       "example": "Le pain est sur la table.",
       "exampleEn": "The bread is on the table.",
-      "icon": "custom/table.svg"
+      "icon": "custom/table.svg",
+      "photo": "photos/home-table.webp",
+      "photoCredit": "Wooden-dining-table-set-design-in-walnut-finish.jpg — Neelamsharma101 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Wooden-dining-table-set-design-in-walnut-finish.jpg",
+      "audio": "audio/fr/home-table.mp3",
+      "audioExample": "audio/fr/home-table-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Helenou66-table.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-table.wav"
     },
     {
       "id": "home-chaise",
@@ -729,7 +1037,13 @@
       "english": "chair",
       "example": "Une chaise, s'il te plaît.",
       "exampleEn": "A chair, please.",
-      "icon": "twemoji/1fa91.svg"
+      "icon": "twemoji/1fa91.svg",
+      "photo": "photos/home-chaise.webp",
+      "photoCredit": "Wooden table and chairs over the Mekong at sunrise in Don Det Si Phan Don Laos.jpg — Basile Morin — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Wooden_table_and_chairs_over_the_Mekong_at_sunrise_in_Don_Det_Si_Phan_Don_Laos.jpg",
+      "audio": "audio/fr/home-chaise.mp3",
+      "audioExample": "audio/fr/home-chaise-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Helenou66-chaise.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-chaise.wav"
     },
     {
       "id": "home-lit",
@@ -739,7 +1053,13 @@
       "english": "bed",
       "example": "Le lit est grand.",
       "exampleEn": "The bed is big.",
-      "icon": "twemoji/1f6cf.svg"
+      "icon": "twemoji/1f6cf.svg",
+      "photo": "photos/home-lit.webp",
+      "photoCredit": "44 Made bed with richly decorated pillows and ornate bedspread.jpg — Marek Ślusarczyk (Tupungato) Photo portfolio — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:44_Made_bed_with_richly_decorated_pillows_and_ornate_bedspread.jpg",
+      "audio": "audio/fr/home-lit.mp3",
+      "audioExample": "audio/fr/home-lit-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines2-lit.wav — Speaker: Aemines2 Recorder: Aemines2 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines2-lit.wav"
     },
     {
       "id": "home-canape",
@@ -749,7 +1069,13 @@
       "english": "sofa",
       "example": "Il dort sur le canapé.",
       "exampleEn": "He is sleeping on the sofa.",
-      "icon": "twemoji/1f6cb.svg"
+      "icon": "twemoji/1f6cb.svg",
+      "photo": "photos/home-canape.webp",
+      "photoCredit": "Couch-furniture-living-room-sofa (24300293356).jpg — www.Pixel.la Free Stock Photos — CC0 — https://commons.wikimedia.org/wiki/File:Couch-furniture-living-room-sofa_(24300293356).jpg",
+      "audio": "audio/fr/home-canape.mp3",
+      "audioExample": "audio/fr/home-canape-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Baptiste C. (BiblioCanet66)-canapé.wav — Speaker: Baptiste C. Recorder: BiblioCanet66 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Baptiste_C._(BiblioCanet66)-canap%C3%A9.wav"
     },
     {
       "id": "home-lampe",
@@ -759,7 +1085,13 @@
       "english": "lamp",
       "example": "La lampe est allumée.",
       "exampleEn": "The lamp is on.",
-      "icon": "twemoji/1f4a1.svg"
+      "icon": "twemoji/1f4a1.svg",
+      "photo": "photos/home-lampe.webp",
+      "photoCredit": "Postmodern children's ceramic table lamp with light bulb, unknown designer, 2024, ceramic, polyvinyl chloride, copper, linen, 26 X 12.5 X 12.5 cm, at Zara Home in the ParkLake Mall in Bucharest.jpg — Neoclassicism Enthusiast — CC0 — https://commons.wikimedia.org/wiki/File:Postmodern_children%27s_ceramic_table_lamp_with_light_bulb,_unknown_designer,_2024,_ceramic,_polyvinyl_chloride,_copper,_linen,_26_X_12.5_X_12.5_cm,_at_Zara_Home_in_the_ParkLake_Mall_in_Bucharest.jpg",
+      "audio": "audio/fr/home-lampe.mp3",
+      "audioExample": "audio/fr/home-lampe-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines2-lampe.wav — Speaker: Aemines2 Recorder: Aemines2 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines2-lampe.wav"
     },
     {
       "id": "home-cle",
@@ -769,7 +1101,13 @@
       "english": "key",
       "example": "Tu as la clé ?",
       "exampleEn": "Do you have the key?",
-      "icon": "twemoji/1f511.svg"
+      "icon": "twemoji/1f511.svg",
+      "photo": "photos/home-cle.webp",
+      "photoCredit": "A key is inserted in a door lock.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:A_key_is_inserted_in_a_door_lock.jpg",
+      "audio": "audio/fr/home-cle.mp3",
+      "audioExample": "audio/fr/home-cle-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Helenou66-clé.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-cl%C3%A9.wav"
     },
     {
       "id": "home-escalier",
@@ -779,7 +1117,13 @@
       "english": "stairs",
       "example": "L'escalier est à droite.",
       "exampleEn": "The stairs are on the right.",
-      "icon": "custom/stairs.svg"
+      "icon": "custom/stairs.svg",
+      "photo": "photos/home-escalier.webp",
+      "photoCredit": "Indoor staircase of Casa Tribunal de Patnongon - 2.jpg — Office of Senator Loren Legarda — Public domain — https://commons.wikimedia.org/wiki/File:Indoor_staircase_of_Casa_Tribunal_de_Patnongon_-_2.jpg",
+      "audio": "audio/fr/home-escalier.mp3",
+      "audioExample": "audio/fr/home-escalier-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines6-escalier.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-escalier.wav"
     },
     {
       "id": "home-balcon",
@@ -789,7 +1133,13 @@
       "english": "balcony",
       "example": "On déjeune sur le balcon.",
       "exampleEn": "We have lunch on the balcony.",
-      "icon": "custom/balcony.svg"
+      "icon": "custom/balcony.svg",
+      "photo": "photos/home-balcon.webp",
+      "photoCredit": "Apartment balconies and promenade at Broadstairs Kent England.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Apartment_balconies_and_promenade_at_Broadstairs_Kent_England.jpg",
+      "audio": "audio/fr/home-balcon.mp3",
+      "audioExample": "audio/fr/home-balcon-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Fabricio Cardenas (Culex)-balcon.wav — Speaker: Fabricio Cardenas Recorder: Culex — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Fabricio_Cardenas_(Culex)-balcon.wav"
     },
     {
       "id": "home-frigo",
@@ -800,7 +1150,13 @@
       "example": "Le lait est dans le frigo.",
       "exampleEn": "The milk is in the fridge.",
       "icon": "custom/fridge.svg",
-      "note": "In the house, people usually say « le frigo »."
+      "note": "In the house, people usually say « le frigo ».",
+      "photo": "photos/home-frigo.webp",
+      "photoCredit": "Whirlpool Stainless Steel Refrigerator - Kitchen Appliances (53075130097).jpg — Tony Webster — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Whirlpool_Stainless_Steel_Refrigerator_-_Kitchen_Appliances_(53075130097).jpg",
+      "audio": "audio/fr/home-frigo.mp3",
+      "audioExample": "audio/fr/home-frigo-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-réfrigérateur.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-r%C3%A9frig%C3%A9rateur.wav"
     },
     {
       "id": "home-four",
@@ -810,7 +1166,13 @@
       "english": "oven",
       "example": "Le gâteau est dans le four.",
       "exampleEn": "The cake is in the oven.",
-      "icon": "custom/oven.svg"
+      "icon": "custom/oven.svg",
+      "photo": "photos/home-four.webp",
+      "photoCredit": "Castle de Haar (1892-1913) 09 - Kitchen - Oven heated on coal.jpg — Txllxt TxllxT — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Castle_de_Haar_(1892-1913)_09_-_Kitchen_-_Oven_heated_on_coal.jpg",
+      "audio": "audio/fr/home-four.mp3",
+      "audioExample": "audio/fr/home-four-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines4-four.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-four.wav"
     },
     {
       "id": "home-evier",
@@ -820,7 +1182,13 @@
       "english": "sink",
       "example": "Les verres sont dans l'évier.",
       "exampleEn": "The glasses are in the sink.",
-      "icon": "custom/sink.svg"
+      "icon": "custom/sink.svg",
+      "photo": "photos/home-evier.webp",
+      "photoCredit": "Messy kitchen sink.jpg — W.carter — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Messy_kitchen_sink.jpg",
+      "audio": "audio/fr/home-evier.mp3",
+      "audioExample": "audio/fr/home-evier-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-évier.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-%C3%A9vier.wav"
     },
     {
       "id": "food-eau",
@@ -830,7 +1198,13 @@
       "english": "water",
       "example": "Je voudrais de l'eau.",
       "exampleEn": "I would like some water.",
-      "icon": "twemoji/1f4a7.svg"
+      "icon": "twemoji/1f4a7.svg",
+      "photo": "photos/food-eau.webp",
+      "photoCredit": "Boy drinks water from glass in a cozy home environment.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Boy_drinks_water_from_glass_in_a_cozy_home_environment.jpg",
+      "audio": "audio/fr/food-eau.mp3",
+      "audioExample": "audio/fr/food-eau-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-XANA000-eau.wav — Speaker: XANA000 Recorder: XANA000 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-XANA000-eau.wav"
     },
     {
       "id": "food-pain",
@@ -840,7 +1214,13 @@
       "english": "bread",
       "example": "Le pain est sur la table.",
       "exampleEn": "The bread is on the table.",
-      "icon": "twemoji/1f35e.svg"
+      "icon": "twemoji/1f35e.svg",
+      "photo": "photos/food-pain.webp",
+      "photoCredit": "Vegan no-knead whole wheat bread loaf, sliced, September 2010.jpg — Veganbaking.net — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Vegan_no-knead_whole_wheat_bread_loaf,_sliced,_September_2010.jpg",
+      "audio": "audio/fr/food-pain.mp3",
+      "audioExample": "audio/fr/food-pain-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines1-pain.wav — Speaker: Aemines1 Recorder: Aemines1 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines1-pain.wav"
     },
     {
       "id": "food-lait",
@@ -850,7 +1230,13 @@
       "english": "milk",
       "example": "Le bébé boit du lait.",
       "exampleEn": "The baby drinks milk.",
-      "icon": "twemoji/1f95b.svg"
+      "icon": "twemoji/1f95b.svg",
+      "photo": "photos/food-lait.webp",
+      "photoCredit": "A glass of milk.jpg — Ngophuongthanh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_glass_of_milk.jpg",
+      "audio": "audio/fr/food-lait.mp3",
+      "audioExample": "audio/fr/food-lait-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines6-lait.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-lait.wav"
     },
     {
       "id": "food-cafe",
@@ -860,7 +1246,13 @@
       "english": "coffee",
       "example": "Un café, s'il te plaît.",
       "exampleEn": "A coffee, please.",
-      "icon": "twemoji/2615.svg"
+      "icon": "twemoji/2615.svg",
+      "photo": "photos/food-cafe.webp",
+      "photoCredit": "A small cup of coffee.JPG — Julius Schorzman — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG",
+      "audio": "audio/fr/food-cafe.mp3",
+      "audioExample": "audio/fr/food-cafe-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines5-café.wav — Speaker: Aemines5 Recorder: Aemines5 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines5-caf%C3%A9.wav"
     },
     {
       "id": "food-the",
@@ -870,7 +1262,13 @@
       "english": "tea",
       "example": "Tu veux un thé ?",
       "exampleEn": "Do you want a tea?",
-      "icon": "twemoji/1f375.svg"
+      "icon": "twemoji/1f375.svg",
+      "photo": "photos/food-the.webp",
+      "photoCredit": "Cup of black tea.JPG — AntanO — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Cup_of_black_tea.JPG",
+      "audio": "audio/fr/food-the.mp3",
+      "audioExample": "audio/fr/food-the-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-DSwissK-thé.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-th%C3%A9.wav"
     },
     {
       "id": "food-vin",
@@ -880,7 +1278,13 @@
       "english": "wine",
       "example": "Un verre de vin, s'il vous plaît.",
       "exampleEn": "A glass of wine, please.",
-      "icon": "twemoji/1f377.svg"
+      "icon": "twemoji/1f377.svg",
+      "photo": "photos/food-vin.webp",
+      "photoCredit": "Red Wine Glass.jpg — André Karwath aka Aka — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Red_Wine_Glass.jpg",
+      "audio": "audio/fr/food-vin.mp3",
+      "audioExample": "audio/fr/food-vin-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-vin.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-vin.wav"
     },
     {
       "id": "food-fromage",
@@ -890,7 +1294,13 @@
       "english": "cheese",
       "example": "J'aime le fromage.",
       "exampleEn": "I like cheese.",
-      "icon": "twemoji/1f9c0.svg"
+      "icon": "twemoji/1f9c0.svg",
+      "photo": "photos/food-fromage.webp",
+      "photoCredit": "Camembert.jpg — Unknown — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Camembert.jpg",
+      "audio": "audio/fr/food-fromage.mp3",
+      "audioExample": "audio/fr/food-fromage-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-fromage.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-fromage.wav"
     },
     {
       "id": "food-pomme",
@@ -900,7 +1310,13 @@
       "english": "apple",
       "example": "Une pomme, s'il te plaît.",
       "exampleEn": "An apple, please.",
-      "icon": "twemoji/1f34e.svg"
+      "icon": "twemoji/1f34e.svg",
+      "photo": "photos/food-pomme.webp",
+      "photoCredit": "Red Apple.jpg — Abhijit Tembhekar from Mumbai, India — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Red_Apple.jpg",
+      "audio": "audio/fr/food-pomme.mp3",
+      "audioExample": "audio/fr/food-pomme-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Hazealiotrope-pomme.wav — Speaker: Hazealiotrope Recorder: Hazealiotrope — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Hazealiotrope-pomme.wav"
     },
     {
       "id": "food-banane",
@@ -910,7 +1326,13 @@
       "english": "banana",
       "example": "La banane est pour le bébé.",
       "exampleEn": "The banana is for the baby.",
-      "icon": "twemoji/1f34c.svg"
+      "icon": "twemoji/1f34c.svg",
+      "photo": "photos/food-banane.webp",
+      "photoCredit": "Cavendish banana from Maracaibo.jpg — Wilfredo Rodríguez (Wilfredor) — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Cavendish_banana_from_Maracaibo.jpg",
+      "audio": "audio/fr/food-banane.mp3",
+      "audioExample": "audio/fr/food-banane-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines6-banane.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-banane.wav"
     },
     {
       "id": "food-orange",
@@ -920,7 +1342,13 @@
       "english": "orange",
       "example": "L'orange est sur la table.",
       "exampleEn": "The orange is on the table.",
-      "icon": "twemoji/1f34a.svg"
+      "icon": "twemoji/1f34a.svg",
+      "photo": "photos/food-orange.webp",
+      "photoCredit": "Oranges - whole-halved-segment.jpg — Ivar Leidus — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+      "audio": "audio/fr/food-orange.mp3",
+      "audioExample": "audio/fr/food-orange-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines1-orange.wav — Speaker: Aemines1 Recorder: Aemines1 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines1-orange.wav"
     },
     {
       "id": "food-oeuf",
@@ -930,7 +1358,13 @@
       "english": "egg",
       "example": "Deux œufs, s'il te plaît.",
       "exampleEn": "Two eggs, please.",
-      "icon": "twemoji/1f95a.svg"
+      "icon": "twemoji/1f95a.svg",
+      "photo": "photos/food-oeuf.webp",
+      "photoCredit": "Chicken Egg without Eggshell 5859.jpg — Biswarup Ganguly — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Chicken_Egg_without_Eggshell_5859.jpg",
+      "audio": "audio/fr/food-oeuf.mp3",
+      "audioExample": "audio/fr/food-oeuf-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Mecanautes-œuf.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-%C5%93uf.wav"
     },
     {
       "id": "food-viande",
@@ -940,7 +1374,13 @@
       "english": "meat",
       "example": "Je ne mange pas de viande.",
       "exampleEn": "I don't eat meat.",
-      "icon": "twemoji/1f356.svg"
+      "icon": "twemoji/1f356.svg",
+      "photo": "photos/food-viande.webp",
+      "photoCredit": "SZ 深圳 Shenzhen 光明新區 Guangming N 次方公園商場 N Square Park Mall shop 聖琼韓式烤肉自助餐廳 Saint Joan Korean Barbecue Beef Buffet Restaurant raw meat November 2025 R12S 09.jpg — BEien Sahwo TAoo MMP — CC0 — https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E6%96%B0%E5%8D%80_Guangming_N_%E6%AC%A1%E6%96%B9%E5%85%AC%E5%9C%92%E5%95%86%E5%A0%B4_N_Square_Park_Mall_shop_%E8%81%96%E7%90%BC%E9%9F%93%E5%BC%8F%E7%83%A4%E8%82%89%E8%87%AA%E5%8A%A9%E9%A4%90%E5%BB%B3_Saint_Joan_Korean_Barbecue_Beef_Buffet_Restaurant_raw_meat_November_2025_R12S_09.jpg",
+      "audio": "audio/fr/food-viande.mp3",
+      "audioExample": "audio/fr/food-viande-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Johanboss-viande.wav — Speaker: Johanboss Recorder: Johanboss — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Johanboss-viande.wav"
     },
     {
       "id": "food-poulet",
@@ -950,7 +1390,13 @@
       "english": "chicken",
       "example": "Ce soir, c'est du poulet.",
       "exampleEn": "Tonight it's chicken.",
-      "icon": "twemoji/1f357.svg"
+      "icon": "twemoji/1f357.svg",
+      "photo": "photos/food-poulet.webp",
+      "photoCredit": "Max's Roasted Chicken - Evan Swigart.jpg — Evan Swigart from Chicago, USA — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg",
+      "audio": "audio/fr/food-poulet.mp3",
+      "audioExample": "audio/fr/food-poulet-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Mathsou-poulet.wav — Speaker: Mathsou Recorder: Mathsou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mathsou-poulet.wav"
     },
     {
       "id": "food-poisson",
@@ -960,7 +1406,13 @@
       "english": "fish",
       "example": "Le poisson est bon.",
       "exampleEn": "The fish is good.",
-      "icon": "twemoji/1f41f.svg"
+      "icon": "twemoji/1f41f.svg",
+      "photo": "photos/food-poisson.webp",
+      "photoCredit": "Seasoned Rice with Whole Fish and Green stew.jpg — Johnnybam — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Seasoned_Rice_with_Whole_Fish_and_Green_stew.jpg",
+      "audio": "audio/fr/food-poisson.mp3",
+      "audioExample": "audio/fr/food-poisson-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines4-poisson.wav — Speaker: Aemines4 Recorder: Aemines4 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines4-poisson.wav"
     },
     {
       "id": "food-riz",
@@ -970,7 +1422,13 @@
       "english": "rice",
       "example": "Du riz, s'il te plaît.",
       "exampleEn": "Some rice, please.",
-      "icon": "twemoji/1f35a.svg"
+      "icon": "twemoji/1f35a.svg",
+      "photo": "photos/food-riz.webp",
+      "photoCredit": "Bowl of Cooked Brown Rice.jpg — Ceeseven — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bowl_of_Cooked_Brown_Rice.jpg",
+      "audio": "audio/fr/food-riz.mp3",
+      "audioExample": "audio/fr/food-riz-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Exilexi-riz.wav — Speaker: Exilexi Recorder: Exilexi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Exilexi-riz.wav"
     },
     {
       "id": "food-pates",
@@ -980,7 +1438,13 @@
       "english": "pasta",
       "example": "Les pâtes sont prêtes.",
       "exampleEn": "The pasta is ready.",
-      "icon": "twemoji/1f35d.svg"
+      "icon": "twemoji/1f35d.svg",
+      "photo": "photos/food-pates.webp",
+      "photoCredit": "A plate of red sauce pasta.jpg — Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I would very much like to get a note from you. Thanks! — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_plate_of_red_sauce_pasta.jpg",
+      "audio": "audio/fr/food-pates.mp3",
+      "audioExample": "audio/fr/food-pates-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-pâtes.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-p%C3%A2tes.wav"
     },
     {
       "id": "food-soupe",
@@ -990,7 +1454,13 @@
       "english": "soup",
       "example": "La soupe est chaude.",
       "exampleEn": "The soup is hot.",
-      "icon": "twemoji/1f372.svg"
+      "icon": "twemoji/1f372.svg",
+      "photo": "photos/food-soupe.webp",
+      "photoCredit": "Soup Bowl MET DP258773.jpg — Union Porcelain Works — CC0 — https://commons.wikimedia.org/wiki/File:Soup_Bowl_MET_DP258773.jpg",
+      "audio": "audio/fr/food-soupe.mp3",
+      "audioExample": "audio/fr/food-soupe-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-soupe.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-soupe.wav"
     },
     {
       "id": "food-salade",
@@ -1000,7 +1470,13 @@
       "english": "salad",
       "example": "Une salade, s'il vous plaît.",
       "exampleEn": "A salad, please.",
-      "icon": "twemoji/1f957.svg"
+      "icon": "twemoji/1f957.svg",
+      "photo": "photos/food-salade.webp",
+      "photoCredit": "Green Salad - Flat Iron 2026-02-24.jpg — Andy Li — CC0 — https://commons.wikimedia.org/wiki/File:Green_Salad_-_Flat_Iron_2026-02-24.jpg",
+      "audio": "audio/fr/food-salade.mp3",
+      "audioExample": "audio/fr/food-salade-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Fhala.K-salade.wav — Speaker: Fhala.K Recorder: Fhala.K — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Fhala.K-salade.wav"
     },
     {
       "id": "food-gateau",
@@ -1010,7 +1486,13 @@
       "english": "cake",
       "example": "Le gâteau est délicieux.",
       "exampleEn": "The cake is delicious.",
-      "icon": "twemoji/1f370.svg"
+      "icon": "twemoji/1f370.svg",
+      "photo": "photos/food-gateau.webp",
+      "photoCredit": "A slice of birthday cake.jpg — Kskhh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_slice_of_birthday_cake.jpg",
+      "audio": "audio/fr/food-gateau.mp3",
+      "audioExample": "audio/fr/food-gateau-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-GrandCelinien-gâteau.wav — Speaker: GrandCelinien Recorder: GrandCelinien — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-GrandCelinien-g%C3%A2teau.wav"
     },
     {
       "id": "food-sucre",
@@ -1020,7 +1502,13 @@
       "english": "sugar",
       "example": "Du sucre dans le café ?",
       "exampleEn": "Sugar in the coffee?",
-      "icon": "custom/sugar.svg"
+      "icon": "custom/sugar.svg",
+      "photo": "photos/food-sucre.webp",
+      "photoCredit": "Bowl of white sugar without background.jpg — Douglas P Perkins — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Bowl_of_white_sugar_without_background.jpg",
+      "audio": "audio/fr/food-sucre.mp3",
+      "audioExample": "audio/fr/food-sucre-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Justforoc-sucre.wav — Speaker: Justforoc Recorder: Justforoc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Justforoc-sucre.wav"
     },
     {
       "id": "food-sel",
@@ -1030,7 +1518,13 @@
       "english": "salt",
       "example": "Tu passes le sel ?",
       "exampleEn": "Can you pass the salt?",
-      "icon": "twemoji/1f9c2.svg"
+      "icon": "twemoji/1f9c2.svg",
+      "photo": "photos/food-sel.webp",
+      "photoCredit": "Salt shaker on white background.jpg — Dubravko Sorić SoraZG on Flickr — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Salt_shaker_on_white_background.jpg",
+      "audio": "audio/fr/food-sel.mp3",
+      "audioExample": "audio/fr/food-sel-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-WikiLucas00-sel.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-sel.wav"
     },
     {
       "id": "food-beurre",
@@ -1040,7 +1534,13 @@
       "english": "butter",
       "example": "Du beurre sur le pain.",
       "exampleEn": "Butter on the bread.",
-      "icon": "twemoji/1f9c8.svg"
+      "icon": "twemoji/1f9c8.svg",
+      "photo": "photos/food-beurre.webp",
+      "photoCredit": "Butter dish.jpg — The Digital Pimp — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Butter_dish.jpg",
+      "audio": "audio/fr/food-beurre.mp3",
+      "audioExample": "audio/fr/food-beurre-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Axel toualy-beurre.wav — Speaker: Axel toualy Recorder: Axel toualy — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Axel_toualy-beurre.wav"
     },
     {
       "id": "food-petit-dejeuner",
@@ -1051,7 +1551,13 @@
       "example": "Le petit-déjeuner est prêt.",
       "exampleEn": "Breakfast is ready.",
       "icon": "twemoji/1f950.svg",
-      "note": "Breakfast, in France."
+      "note": "Breakfast, in France.",
+      "photo": "photos/food-petit-dejeuner.webp",
+      "photoCredit": "Coffee, croissants, and jam on a plate with cookies on a table during breakfast time in a cozy setting.jpg — Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Coffee,_croissants,_and_jam_on_a_plate_with_cookies_on_a_table_during_breakfast_time_in_a_cozy_setting.jpg",
+      "audio": "audio/fr/food-petit-dejeuner.mp3",
+      "audioExample": "audio/fr/food-petit-dejeuner-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Lyokoï-petit-déjeuner.wav — Speaker: Lyokoï Recorder: Lyokoï — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lyoko%C3%AF-petit-d%C3%A9jeuner.wav"
     },
     {
       "id": "food-dejeuner",
@@ -1062,7 +1568,13 @@
       "example": "On déjeune à midi.",
       "exampleEn": "We have lunch at noon.",
       "icon": "twemoji/1f96a.svg",
-      "note": "Lunch, in France."
+      "note": "Lunch, in France.",
+      "photo": "photos/food-dejeuner.webp",
+      "photoCredit": "Wardsplatelunch.jpg — christian razukas from Honolulu, Hawaii — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Wardsplatelunch.jpg",
+      "audio": "audio/fr/food-dejeuner.mp3",
+      "audioExample": "audio/fr/food-dejeuner-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Loumaju-déjeuner.wav — Speaker: Loumaju Recorder: Loumaju — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Loumaju-d%C3%A9jeuner.wav"
     },
     {
       "id": "food-diner",
@@ -1073,7 +1585,13 @@
       "example": "Le dîner est à huit heures.",
       "exampleEn": "Dinner is at eight.",
       "icon": "twemoji/1f958.svg",
-      "note": "Dinner, in France."
+      "note": "Dinner, in France.",
+      "photo": "photos/food-diner.webp",
+      "photoCredit": "Full Argentine meal with hamburgers, chicken burger-style sandwiches, french fries, and pickled gherkins on a set dinner table.jpg — Horacio Cambeiro — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Full_Argentine_meal_with_hamburgers,_chicken_burger-style_sandwiches,_french_fries,_and_pickled_gherkins_on_a_set_dinner_table.jpg",
+      "audio": "audio/fr/food-diner.mp3",
+      "audioExample": "audio/fr/food-diner-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-dîner.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-d%C3%AEner.wav"
     },
     {
       "id": "food-repas",
@@ -1083,7 +1601,13 @@
       "english": "meal",
       "example": "Le repas est sur la table.",
       "exampleEn": "The meal is on the table.",
-      "icon": "twemoji/1f37d.svg"
+      "icon": "twemoji/1f37d.svg",
+      "photo": "photos/food-repas.webp",
+      "photoCredit": "Dinner meal MyPlate 20210810-FNS-UNC-0016.jpg — U.S. Department of Agriculture — Public domain — https://commons.wikimedia.org/wiki/File:Dinner_meal_MyPlate_20210810-FNS-UNC-0016.jpg",
+      "audio": "audio/fr/food-repas.mp3",
+      "audioExample": "audio/fr/food-repas-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-repas.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-repas.wav"
     },
     {
       "id": "food-faim",
@@ -1093,7 +1617,11 @@
       "english": "I'm hungry",
       "example": "J'ai faim.",
       "exampleEn": "I'm hungry.",
-      "icon": "twemoji/1f924.svg"
+      "icon": "twemoji/1f924.svg",
+      "audio": "audio/fr/food-faim.mp3",
+      "audioExample": "audio/fr/food-faim-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Justforoc-J'ai faim.wav — Speaker: Justforoc Recorder: Justforoc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Justforoc-J%27ai_faim.wav"
     },
     {
       "id": "food-soif",
@@ -1103,7 +1631,11 @@
       "english": "I'm thirsty",
       "example": "J'ai soif.",
       "exampleEn": "I'm thirsty.",
-      "icon": "twemoji/1f964.svg"
+      "icon": "twemoji/1f964.svg",
+      "audio": "audio/fr/food-soif.mp3",
+      "audioExample": "audio/fr/food-soif-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Justforoc-J'ai soif.wav — Speaker: Justforoc Recorder: Justforoc — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Justforoc-J%27ai_soif.wav"
     },
     {
       "id": "food-delicieux",
@@ -1113,7 +1645,11 @@
       "english": "It's delicious",
       "example": "C'est délicieux, merci.",
       "exampleEn": "It's delicious, thank you.",
-      "icon": "twemoji/1f60b.svg"
+      "icon": "twemoji/1f60b.svg",
+      "audio": "audio/fr/food-delicieux.mp3",
+      "audioExample": "audio/fr/food-delicieux-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "food-addition",
@@ -1123,7 +1659,13 @@
       "english": "the bill",
       "example": "L'addition, s'il vous plaît.",
       "exampleEn": "The bill, please.",
-      "icon": "twemoji/1f9fe.svg"
+      "icon": "twemoji/1f9fe.svg",
+      "photo": "photos/food-addition.webp",
+      "photoCredit": "HK 北角 North Point 長康街 Cheung Hong Street 明星海鮮酒家 Star Seafood Restaurant food bill Receipt night March 2019 SSG.jpg — KM francois Georges Pierre — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HK_%E5%8C%97%E8%A7%92_North_Point_%E9%95%B7%E5%BA%B7%E8%A1%97_Cheung_Hong_Street_%E6%98%8E%E6%98%9F%E6%B5%B7%E9%AE%AE%E9%85%92%E5%AE%B6_Star_Seafood_Restaurant_food_bill_Receipt_night_March_2019_SSG.jpg",
+      "audio": "audio/fr/food-addition.mp3",
+      "audioExample": "audio/fr/food-addition-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Lepticed7-addition.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-addition.wav"
     },
     {
       "id": "food-a-table",
@@ -1133,7 +1675,11 @@
       "english": "Come and eat",
       "example": "À table, le dîner est prêt.",
       "exampleEn": "Come and eat, dinner is ready.",
-      "icon": "twemoji/1f374.svg"
+      "icon": "twemoji/1f374.svg",
+      "audio": "audio/fr/food-a-table.mp3",
+      "audioExample": "audio/fr/food-a-table-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-à table.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-%C3%A0_table.wav"
     },
     {
       "id": "num-un",
@@ -1143,7 +1689,11 @@
       "english": "one",
       "example": "Un café, s'il vous plaît.",
       "exampleEn": "One coffee, please.",
-      "icon": "custom/num-1.svg"
+      "icon": "custom/num-1.svg",
+      "audio": "audio/fr/num-un.mp3",
+      "audioExample": "audio/fr/num-un-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Orion1256987-un.wav — Speaker: Orion1256987 Recorder: Orion1256987 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Orion1256987-un.wav"
     },
     {
       "id": "num-deux",
@@ -1153,7 +1703,11 @@
       "english": "two",
       "example": "Deux billets, s'il vous plaît.",
       "exampleEn": "Two tickets, please.",
-      "icon": "custom/num-2.svg"
+      "icon": "custom/num-2.svg",
+      "audio": "audio/fr/num-deux.mp3",
+      "audioExample": "audio/fr/num-deux-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines6-deux.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-deux.wav"
     },
     {
       "id": "num-trois",
@@ -1163,7 +1717,11 @@
       "english": "three",
       "example": "Il est trois heures.",
       "exampleEn": "It is three o'clock.",
-      "icon": "custom/num-3.svg"
+      "icon": "custom/num-3.svg",
+      "audio": "audio/fr/num-trois.mp3",
+      "audioExample": "audio/fr/num-trois-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines6-trois.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-trois.wav"
     },
     {
       "id": "num-quatre",
@@ -1173,7 +1731,11 @@
       "english": "four",
       "example": "Nous sommes quatre.",
       "exampleEn": "There are four of us.",
-      "icon": "custom/num-4.svg"
+      "icon": "custom/num-4.svg",
+      "audio": "audio/fr/num-quatre.mp3",
+      "audioExample": "audio/fr/num-quatre-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Mecanautes-quatre.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-quatre.wav"
     },
     {
       "id": "num-cinq",
@@ -1183,7 +1745,11 @@
       "english": "five",
       "example": "Cinq minutes, s'il vous plaît.",
       "exampleEn": "Five minutes, please.",
-      "icon": "custom/num-5.svg"
+      "icon": "custom/num-5.svg",
+      "audio": "audio/fr/num-cinq.mp3",
+      "audioExample": "audio/fr/num-cinq-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sagnamadr-cinq.wav — Speaker: Sagnamadr Recorder: Sagnamadr — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sagnamadr-cinq.wav"
     },
     {
       "id": "num-six",
@@ -1193,7 +1759,11 @@
       "english": "six",
       "example": "Il est six heures.",
       "exampleEn": "It is six o'clock.",
-      "icon": "custom/num-6.svg"
+      "icon": "custom/num-6.svg",
+      "audio": "audio/fr/num-six.mp3",
+      "audioExample": "audio/fr/num-six-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines5-six.wav — Speaker: Aemines5 Recorder: Aemines5 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines5-six.wav"
     },
     {
       "id": "num-sept",
@@ -1203,7 +1773,11 @@
       "english": "seven",
       "example": "Sept jours.",
       "exampleEn": "Seven days.",
-      "icon": "custom/num-7.svg"
+      "icon": "custom/num-7.svg",
+      "audio": "audio/fr/num-sept.mp3",
+      "audioExample": "audio/fr/num-sept-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Aemines6-sept.wav — Speaker: Aemines6 Recorder: Aemines6 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aemines6-sept.wav"
     },
     {
       "id": "num-huit",
@@ -1213,7 +1787,11 @@
       "english": "eight",
       "example": "Le dîner est à huit heures.",
       "exampleEn": "Dinner is at eight.",
-      "icon": "custom/num-8.svg"
+      "icon": "custom/num-8.svg",
+      "audio": "audio/fr/num-huit.mp3",
+      "audioExample": "audio/fr/num-huit-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Ainul (Schweetzyy)-huit.wav — Speaker: Ainul Recorder: Schweetzyy — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ainul_(Schweetzyy)-huit.wav"
     },
     {
       "id": "num-neuf",
@@ -1223,7 +1801,11 @@
       "english": "nine",
       "example": "Il est neuf heures.",
       "exampleEn": "It is nine o'clock.",
-      "icon": "custom/num-9.svg"
+      "icon": "custom/num-9.svg",
+      "audio": "audio/fr/num-neuf.mp3",
+      "audioExample": "audio/fr/num-neuf-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Jules78120-neuf.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-neuf.wav"
     },
     {
       "id": "num-dix",
@@ -1233,7 +1815,11 @@
       "english": "ten",
       "example": "Dix minutes.",
       "exampleEn": "Ten minutes.",
-      "icon": "custom/num-10.svg"
+      "icon": "custom/num-10.svg",
+      "audio": "audio/fr/num-dix.mp3",
+      "audioExample": "audio/fr/num-dix-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-GrandCelinien-dix.wav — Speaker: GrandCelinien Recorder: GrandCelinien — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-GrandCelinien-dix.wav"
     },
     {
       "id": "num-vingt",
@@ -1243,7 +1829,11 @@
       "english": "twenty",
       "example": "Vingt minutes.",
       "exampleEn": "Twenty minutes.",
-      "icon": "custom/num-20.svg"
+      "icon": "custom/num-20.svg",
+      "audio": "audio/fr/num-vingt.mp3",
+      "audioExample": "audio/fr/num-vingt-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-AureaCapra-vingt.wav — Speaker: AureaCapra Recorder: AureaCapra — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-AureaCapra-vingt.wav"
     },
     {
       "id": "num-cent",
@@ -1253,7 +1843,11 @@
       "english": "a hundred",
       "example": "Cent grammes de fromage.",
       "exampleEn": "A hundred grams of cheese.",
-      "icon": "custom/num-100.svg"
+      "icon": "custom/num-100.svg",
+      "audio": "audio/fr/num-cent.mp3",
+      "audioExample": "audio/fr/num-cent-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-DSwissK-cent.wav — Speaker: DSwissK Recorder: DSwissK — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-cent.wav"
     },
     {
       "id": "day-lundi",
@@ -1263,7 +1857,11 @@
       "english": "Monday",
       "example": "Lundi, je travaille.",
       "exampleEn": "On Monday, I work.",
-      "icon": "custom/day-lun.svg"
+      "icon": "custom/day-lun.svg",
+      "audio": "audio/fr/day-lundi.mp3",
+      "audioExample": "audio/fr/day-lundi-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-lundi.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-lundi.wav"
     },
     {
       "id": "day-mardi",
@@ -1273,7 +1871,11 @@
       "english": "Tuesday",
       "example": "À mardi !",
       "exampleEn": "See you on Tuesday!",
-      "icon": "custom/day-mar.svg"
+      "icon": "custom/day-mar.svg",
+      "audio": "audio/fr/day-mardi.mp3",
+      "audioExample": "audio/fr/day-mardi-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Jules78120-mardi.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-mardi.wav"
     },
     {
       "id": "day-mercredi",
@@ -1283,7 +1885,11 @@
       "english": "Wednesday",
       "example": "On se voit mercredi.",
       "exampleEn": "We see each other on Wednesday.",
-      "icon": "custom/day-mer.svg"
+      "icon": "custom/day-mer.svg",
+      "audio": "audio/fr/day-mercredi.mp3",
+      "audioExample": "audio/fr/day-mercredi-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Jules78120-mercredi.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-mercredi.wav"
     },
     {
       "id": "day-jeudi",
@@ -1293,7 +1899,11 @@
       "english": "Thursday",
       "example": "Jeudi soir, on dîne ensemble.",
       "exampleEn": "Thursday evening, we have dinner together.",
-      "icon": "custom/day-jeu.svg"
+      "icon": "custom/day-jeu.svg",
+      "audio": "audio/fr/day-jeudi.mp3",
+      "audioExample": "audio/fr/day-jeudi-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-jeudi.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-jeudi.wav"
     },
     {
       "id": "day-vendredi",
@@ -1303,7 +1913,11 @@
       "english": "Friday",
       "example": "À vendredi.",
       "exampleEn": "See you on Friday.",
-      "icon": "custom/day-ven.svg"
+      "icon": "custom/day-ven.svg",
+      "audio": "audio/fr/day-vendredi.mp3",
+      "audioExample": "audio/fr/day-vendredi-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Helenou66-vendredi.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-vendredi.wav"
     },
     {
       "id": "day-samedi",
@@ -1313,7 +1927,11 @@
       "english": "Saturday",
       "example": "Samedi, on reste à la maison.",
       "exampleEn": "On Saturday, we stay home.",
-      "icon": "custom/day-sam.svg"
+      "icon": "custom/day-sam.svg",
+      "audio": "audio/fr/day-samedi.mp3",
+      "audioExample": "audio/fr/day-samedi-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-samedi.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-samedi.wav"
     },
     {
       "id": "day-dimanche",
@@ -1323,7 +1941,11 @@
       "english": "Sunday",
       "example": "Le déjeuner du dimanche.",
       "exampleEn": "Sunday lunch.",
-      "icon": "custom/day-dim.svg"
+      "icon": "custom/day-dim.svg",
+      "audio": "audio/fr/day-dimanche.mp3",
+      "audioExample": "audio/fr/day-dimanche-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Lepticed7-dimanche.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-dimanche.wav"
     },
     {
       "id": "time-aujourdhui",
@@ -1333,7 +1955,11 @@
       "english": "today",
       "example": "Aujourd'hui, on mange à la maison.",
       "exampleEn": "Today, we eat at home.",
-      "icon": "twemoji/1f4c5.svg"
+      "icon": "twemoji/1f4c5.svg",
+      "audio": "audio/fr/time-aujourdhui.mp3",
+      "audioExample": "audio/fr/time-aujourdhui-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-aujourd’hui.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-aujourd%E2%80%99hui.wav"
     },
     {
       "id": "time-demain",
@@ -1343,7 +1969,11 @@
       "english": "tomorrow",
       "example": "À demain !",
       "exampleEn": "See you tomorrow!",
-      "icon": "twemoji/27a1.svg"
+      "icon": "twemoji/27a1.svg",
+      "audio": "audio/fr/time-demain.mp3",
+      "audioExample": "audio/fr/time-demain-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Lepticed7-demain.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-demain.wav"
     },
     {
       "id": "time-hier",
@@ -1353,7 +1983,11 @@
       "english": "yesterday",
       "example": "Je suis arrivé hier.",
       "exampleEn": "I arrived yesterday.",
-      "icon": "twemoji/2b05.svg"
+      "icon": "twemoji/2b05.svg",
+      "audio": "audio/fr/time-hier.mp3",
+      "audioExample": "audio/fr/time-hier-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-WikiLucas00-hier.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-hier.wav"
     },
     {
       "id": "time-matin",
@@ -1363,7 +1997,11 @@
       "english": "morning",
       "example": "Le café du matin.",
       "exampleEn": "The morning coffee.",
-      "icon": "twemoji/1f305.svg"
+      "icon": "twemoji/1f305.svg",
+      "audio": "audio/fr/time-matin.mp3",
+      "audioExample": "audio/fr/time-matin-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Lepticed7-matin.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-matin.wav"
     },
     {
       "id": "time-apres-midi",
@@ -1373,7 +2011,11 @@
       "english": "afternoon",
       "example": "Cet après-midi, je suis à la maison.",
       "exampleEn": "This afternoon, I am at home.",
-      "icon": "twemoji/2600.svg"
+      "icon": "twemoji/2600.svg",
+      "audio": "audio/fr/time-apres-midi.mp3",
+      "audioExample": "audio/fr/time-apres-midi-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Helenou66-après-midi.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-apr%C3%A8s-midi.wav"
     },
     {
       "id": "time-soir",
@@ -1383,7 +2025,11 @@
       "english": "evening",
       "example": "Le soir, on dîne ensemble.",
       "exampleEn": "In the evening, we have dinner together.",
-      "icon": "twemoji/1f307.svg"
+      "icon": "twemoji/1f307.svg",
+      "audio": "audio/fr/time-soir.mp3",
+      "audioExample": "audio/fr/time-soir-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Jules78120-soir.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-soir.wav"
     },
     {
       "id": "time-maintenant",
@@ -1393,7 +2039,11 @@
       "english": "now",
       "example": "On y va maintenant ?",
       "exampleEn": "Shall we go now?",
-      "icon": "twemoji/23f1.svg"
+      "icon": "twemoji/23f1.svg",
+      "audio": "audio/fr/time-maintenant.mp3",
+      "audioExample": "audio/fr/time-maintenant-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Ahlamine-maintenant.wav — Speaker: Ahlamine Recorder: Ahlamine — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Ahlamine-maintenant.wav"
     },
     {
       "id": "time-heure",
@@ -1403,7 +2053,11 @@
       "english": "What time is it?",
       "example": "Quelle heure est-il ?",
       "exampleEn": "What time is it?",
-      "icon": "twemoji/1f551.svg"
+      "icon": "twemoji/1f551.svg",
+      "audio": "audio/fr/time-heure.mp3",
+      "audioExample": "audio/fr/time-heure-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-midi",
@@ -1413,7 +2067,11 @@
       "english": "It is noon",
       "example": "On déjeune à midi.",
       "exampleEn": "We have lunch at noon.",
-      "icon": "twemoji/1f55b.svg"
+      "icon": "twemoji/1f55b.svg",
+      "audio": "audio/fr/time-midi.mp3",
+      "audioExample": "audio/fr/time-midi-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "time-semaine",
@@ -1423,7 +2081,11 @@
       "english": "week",
       "example": "La semaine prochaine.",
       "exampleEn": "Next week.",
-      "icon": "twemoji/1f4c6.svg"
+      "icon": "twemoji/1f4c6.svg",
+      "audio": "audio/fr/time-semaine.mp3",
+      "audioExample": "audio/fr/time-semaine-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-semaine.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-semaine.wav"
     },
     {
       "id": "time-weekend",
@@ -1433,7 +2095,11 @@
       "english": "weekend",
       "example": "Ce week-end, on reste à la maison.",
       "exampleEn": "This weekend, we stay home.",
-      "icon": "twemoji/1f3d6.svg"
+      "icon": "twemoji/1f3d6.svg",
+      "audio": "audio/fr/time-weekend.mp3",
+      "audioExample": "audio/fr/time-weekend-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Guilhelma-week-end.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-week-end.wav"
     },
     {
       "id": "time-mois",
@@ -1443,7 +2109,11 @@
       "english": "month",
       "example": "Ce mois-ci.",
       "exampleEn": "This month.",
-      "icon": "twemoji/1f5d3.svg"
+      "icon": "twemoji/1f5d3.svg",
+      "audio": "audio/fr/time-mois.mp3",
+      "audioExample": "audio/fr/time-mois-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-mois.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-mois.wav"
     },
     {
       "id": "time-annee",
@@ -1453,7 +2123,11 @@
       "english": "year",
       "example": "L'année prochaine.",
       "exampleEn": "Next year.",
-      "icon": "twemoji/1f386.svg"
+      "icon": "twemoji/1f386.svg",
+      "audio": "audio/fr/time-annee.mp3",
+      "audioExample": "audio/fr/time-annee-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Jules78120-année.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-ann%C3%A9e.wav"
     },
     {
       "id": "verb-etre",
@@ -1463,7 +2137,11 @@
       "english": "to be",
       "example": "Je suis à la maison.",
       "exampleEn": "I am at home.",
-      "icon": "twemoji/1f464.svg"
+      "icon": "twemoji/1f464.svg",
+      "audio": "audio/fr/verb-etre.mp3",
+      "audioExample": "audio/fr/verb-etre-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-être.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-%C3%AAtre.wav"
     },
     {
       "id": "verb-avoir",
@@ -1473,7 +2151,11 @@
       "english": "to have",
       "example": "Tu as la clé ?",
       "exampleEn": "Do you have the key?",
-      "icon": "twemoji/1f4e6.svg"
+      "icon": "twemoji/1f4e6.svg",
+      "audio": "audio/fr/verb-avoir.mp3",
+      "audioExample": "audio/fr/verb-avoir-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Merlin (Yug)-avoir.wav — Speaker: Merlin Recorder: Merlin — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Merlin_(Yug)-avoir.wav"
     },
     {
       "id": "verb-aller",
@@ -1483,7 +2165,11 @@
       "english": "to go",
       "example": "Je vais à la cuisine.",
       "exampleEn": "I am going to the kitchen.",
-      "icon": "twemoji/1f6b6.svg"
+      "icon": "twemoji/1f6b6.svg",
+      "audio": "audio/fr/verb-aller.mp3",
+      "audioExample": "audio/fr/verb-aller-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Shareculture-Aller.wav — Speaker: Shareculture Recorder: Shareculture — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Shareculture-Aller.wav"
     },
     {
       "id": "verb-faire",
@@ -1493,7 +2179,11 @@
       "english": "to do / to make",
       "example": "Je fais la cuisine.",
       "exampleEn": "I am cooking.",
-      "icon": "twemoji/1f528.svg"
+      "icon": "twemoji/1f528.svg",
+      "audio": "audio/fr/verb-faire.mp3",
+      "audioExample": "audio/fr/verb-faire-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-WikiLucas00-faire.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-faire.wav"
     },
     {
       "id": "verb-vouloir",
@@ -1503,7 +2193,11 @@
       "english": "to want",
       "example": "Je veux un café.",
       "exampleEn": "I want a coffee.",
-      "icon": "twemoji/1f4ad.svg"
+      "icon": "twemoji/1f4ad.svg",
+      "audio": "audio/fr/verb-vouloir.mp3",
+      "audioExample": "audio/fr/verb-vouloir-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Sartus85-vouloir.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-vouloir.wav"
     },
     {
       "id": "verb-pouvoir",
@@ -1513,7 +2207,11 @@
       "english": "to be able to",
       "example": "Je peux aider.",
       "exampleEn": "I can help.",
-      "icon": "twemoji/1f4aa.svg"
+      "icon": "twemoji/1f4aa.svg",
+      "audio": "audio/fr/verb-pouvoir.mp3",
+      "audioExample": "audio/fr/verb-pouvoir-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Guilhelma-pouvoir.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-pouvoir.wav"
     },
     {
       "id": "verb-aimer",
@@ -1523,7 +2221,11 @@
       "english": "to like / to love",
       "example": "J'aime le fromage.",
       "exampleEn": "I like cheese.",
-      "icon": "twemoji/2764.svg"
+      "icon": "twemoji/2764.svg",
+      "audio": "audio/fr/verb-aimer.mp3",
+      "audioExample": "audio/fr/verb-aimer-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Guilhelma-aimer.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-aimer.wav"
     },
     {
       "id": "verb-manger",
@@ -1533,7 +2235,11 @@
       "english": "to eat",
       "example": "On mange à midi.",
       "exampleEn": "We eat at noon.",
-      "icon": "twemoji/1f37d.svg"
+      "icon": "twemoji/1f37d.svg",
+      "audio": "audio/fr/verb-manger.mp3",
+      "audioExample": "audio/fr/verb-manger-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-manger.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-manger.wav"
     },
     {
       "id": "verb-boire",
@@ -1543,7 +2249,11 @@
       "english": "to drink",
       "example": "Je bois de l'eau.",
       "exampleEn": "I drink water.",
-      "icon": "twemoji/1f964.svg"
+      "icon": "twemoji/1f964.svg",
+      "audio": "audio/fr/verb-boire.mp3",
+      "audioExample": "audio/fr/verb-boire-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Eihel-boire.wav — Speaker: Eihel Recorder: Eihel — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Eihel-boire.wav"
     },
     {
       "id": "verb-parler",
@@ -1553,7 +2263,11 @@
       "english": "to speak",
       "example": "Tu parles français ?",
       "exampleEn": "Do you speak French?",
-      "icon": "twemoji/1f5e3.svg"
+      "icon": "twemoji/1f5e3.svg",
+      "audio": "audio/fr/verb-parler.mp3",
+      "audioExample": "audio/fr/verb-parler-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Pamputt-parler.wav — Speaker: Pamputt Recorder: Pamputt — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Pamputt-parler.wav"
     },
     {
       "id": "verb-comprendre",
@@ -1563,7 +2277,11 @@
       "english": "to understand",
       "example": "Tu comprends ?",
       "exampleEn": "Do you understand?",
-      "icon": "twemoji/1f9e0.svg"
+      "icon": "twemoji/1f9e0.svg",
+      "audio": "audio/fr/verb-comprendre.mp3",
+      "audioExample": "audio/fr/verb-comprendre-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Guilhelma-comprendre.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-comprendre.wav"
     },
     {
       "id": "verb-habiter",
@@ -1573,7 +2291,11 @@
       "english": "to live",
       "example": "Nous habitons ici.",
       "exampleEn": "We live here.",
-      "icon": "twemoji/1f3e1.svg"
+      "icon": "twemoji/1f3e1.svg",
+      "audio": "audio/fr/verb-habiter.mp3",
+      "audioExample": "audio/fr/verb-habiter-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Antochkat-habiter.wav — Speaker: Antochkat Recorder: Antochkat — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Antochkat-habiter.wav"
     },
     {
       "id": "verb-ecouter",
@@ -1583,7 +2305,11 @@
       "english": "to listen",
       "example": "J'écoute.",
       "exampleEn": "I'm listening.",
-      "icon": "twemoji/1f442.svg"
+      "icon": "twemoji/1f442.svg",
+      "audio": "audio/fr/verb-ecouter.mp3",
+      "audioExample": "audio/fr/verb-ecouter-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Pamputt-écouter.wav — Speaker: Pamputt Recorder: Pamputt — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Pamputt-%C3%A9couter.wav"
     },
     {
       "id": "verb-dormir",
@@ -1593,7 +2319,11 @@
       "english": "to sleep",
       "example": "Le bébé dort.",
       "exampleEn": "The baby is sleeping.",
-      "icon": "twemoji/1f634.svg"
+      "icon": "twemoji/1f634.svg",
+      "audio": "audio/fr/verb-dormir.mp3",
+      "audioExample": "audio/fr/verb-dormir-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-val (Eavq)-dormir.wav — Speaker: val Recorder: Eavq — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-val_(Eavq)-dormir.wav"
     },
     {
       "id": "verb-travailler",
@@ -1603,7 +2333,11 @@
       "english": "to work",
       "example": "Je travaille demain.",
       "exampleEn": "I work tomorrow.",
-      "icon": "twemoji/1f4bc.svg"
+      "icon": "twemoji/1f4bc.svg",
+      "audio": "audio/fr/verb-travailler.mp3",
+      "audioExample": "audio/fr/verb-travailler-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Lepticed7-travailler.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-travailler.wav"
     },
     {
       "id": "phrase-je-taime",
@@ -1613,7 +2347,11 @@
       "english": "I love you",
       "example": "Je t'aime.",
       "exampleEn": "I love you.",
-      "icon": "twemoji/1f491.svg"
+      "icon": "twemoji/1f491.svg",
+      "audio": "audio/fr/phrase-je-taime.mp3",
+      "audioExample": "audio/fr/phrase-je-taime-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Mathieu Kappler-je t’aime.wav — Speaker: Mathieu Kappler Recorder: Mathieu Kappler — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mathieu_Kappler-je_t%E2%80%99aime.wav"
     },
     {
       "id": "phrase-ou-est",
@@ -1623,7 +2361,11 @@
       "english": "Where is…?",
       "example": "Où est la clé ?",
       "exampleEn": "Where is the key?",
-      "icon": "twemoji/1f4cd.svg"
+      "icon": "twemoji/1f4cd.svg",
+      "audio": "audio/fr/phrase-ou-est.mp3",
+      "audioExample": "audio/fr/phrase-ou-est-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "phrase-toilettes",
@@ -1633,7 +2375,11 @@
       "english": "Where is the toilet?",
       "example": "Où sont les toilettes ?",
       "exampleEn": "Where is the toilet?",
-      "icon": "twemoji/1f6bd.svg"
+      "icon": "twemoji/1f6bd.svg",
+      "audio": "audio/fr/phrase-toilettes.mp3",
+      "audioExample": "audio/fr/phrase-toilettes-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "phrase-combien",
@@ -1643,7 +2389,11 @@
       "english": "How much does it cost?",
       "example": "Combien ça coûte, s'il vous plaît ?",
       "exampleEn": "How much does it cost, please?",
-      "icon": "twemoji/1f4b6.svg"
+      "icon": "twemoji/1f4b6.svg",
+      "audio": "audio/fr/phrase-combien.mp3",
+      "audioExample": "audio/fr/phrase-combien-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "phrase-voudrais",
@@ -1653,7 +2403,11 @@
       "english": "I would like…",
       "example": "Je voudrais un café, s'il vous plaît.",
       "exampleEn": "I would like a coffee, please.",
-      "icon": "twemoji/1f6d2.svg"
+      "icon": "twemoji/1f6d2.svg",
+      "audio": "audio/fr/phrase-voudrais.mp3",
+      "audioExample": "audio/fr/phrase-voudrais-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "phrase-cest-bon",
@@ -1663,7 +2417,11 @@
       "english": "That's good / it tastes good",
       "example": "C'est bon, merci.",
       "exampleEn": "That's good, thank you.",
-      "icon": "twemoji/1f44c.svg"
+      "icon": "twemoji/1f44c.svg",
+      "audio": "audio/fr/phrase-cest-bon.mp3",
+      "audioExample": "audio/fr/phrase-cest-bon-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-Poslovitch-c’est bon.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-c%E2%80%99est_bon.wav"
     },
     {
       "id": "phrase-on-y-va",
@@ -1673,7 +2431,11 @@
       "english": "Let's go",
       "example": "On y va ?",
       "exampleEn": "Shall we go?",
-      "icon": "twemoji/1f3c3.svg"
+      "icon": "twemoji/1f3c3.svg",
+      "audio": "audio/fr/phrase-on-y-va.mp3",
+      "audioExample": "audio/fr/phrase-on-y-va-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "phrase-je-rentre",
@@ -1683,7 +2445,11 @@
       "english": "I'm coming home",
       "example": "Je rentre à la maison.",
       "exampleEn": "I'm coming home.",
-      "icon": "twemoji/1f3e1.svg"
+      "icon": "twemoji/1f3e1.svg",
+      "audio": "audio/fr/phrase-je-rentre.mp3",
+      "audioExample": "audio/fr/phrase-je-rentre-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "phrase-fatigue",
@@ -1694,7 +2460,11 @@
       "example": "Je suis fatigué.",
       "exampleEn": "I am tired.",
       "icon": "twemoji/1f62b.svg",
-      "note": "Said by a man. A woman says « je suis fatiguée »."
+      "note": "Said by a man. A woman says « je suis fatiguée ».",
+      "audio": "audio/fr/phrase-fatigue.mp3",
+      "audioExample": "audio/fr/phrase-fatigue-ex.mp3",
+      "audioSource": "edge-tts",
+      "audioCredit": "Neural TTS (fr-FR-DeniseNeural)"
     },
     {
       "id": "phrase-anniversaire",
@@ -1704,7 +2474,11 @@
       "english": "Happy birthday",
       "example": "Joyeux anniversaire !",
       "exampleEn": "Happy birthday!",
-      "icon": "twemoji/1f382.svg"
+      "icon": "twemoji/1f382.svg",
+      "audio": "audio/fr/phrase-anniversaire.mp3",
+      "audioExample": "audio/fr/phrase-anniversaire-ex.mp3",
+      "audioSource": "lingua-libre",
+      "audioCredit": "LL-Q150 (fra)-LoquaxFR-joyeux anniversaire.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-joyeux_anniversaire.wav"
     }
   ]
 }

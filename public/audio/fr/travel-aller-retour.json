@@ -1,0 +1,9 @@
+{
+  "id": "travel-aller-retour",
+  "french": "un aller-retour",
+  "audio": "audio/fr/travel-aller-retour.mp3",
+  "audioExample": "audio/fr/travel-aller-retour-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23834
+}

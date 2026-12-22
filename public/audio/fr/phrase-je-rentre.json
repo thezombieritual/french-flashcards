@@ -1,0 +1,9 @@
+{
+  "id": "phrase-je-rentre",
+  "french": "Je rentre à la maison",
+  "audio": "audio/fr/phrase-je-rentre.mp3",
+  "audioExample": "audio/fr/phrase-je-rentre-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22396
+}

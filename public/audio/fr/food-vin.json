@@ -1,0 +1,9 @@
+{
+  "id": "food-vin",
+  "french": "vin",
+  "audio": "audio/fr/food-vin.mp3",
+  "audioExample": "audio/fr/food-vin-ex.mp3",
+  "audioSource": "lingua-libre",
+  "audioCredit": "LL-Q150 (fra)-LoquaxFR-vin.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-vin.wav",
+  "bytes": 17042
+}

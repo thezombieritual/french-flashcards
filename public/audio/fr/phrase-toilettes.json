@@ -1,0 +1,9 @@
+{
+  "id": "phrase-toilettes",
+  "french": "Où sont les toilettes ?",
+  "audio": "audio/fr/phrase-toilettes.mp3",
+  "audioExample": "audio/fr/phrase-toilettes-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21874
+}

@@ -1,0 +1,9 @@
+{
+  "id": "travel-perdu",
+  "french": "Je suis perdu",
+  "audio": "audio/fr/travel-perdu.mp3",
+  "audioExample": "audio/fr/travel-perdu-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22266
+}

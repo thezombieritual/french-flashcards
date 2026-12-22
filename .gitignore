@@ -5,3 +5,5 @@ dist
 .vite
 playwright-report
 test-results
+scripts/__pycache__
+__pycache__

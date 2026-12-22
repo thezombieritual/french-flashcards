@@ -1,5 +1,6 @@
 import type { Card, Deck, Grade, PlannedDeck, Settings } from './types';
-import { escapeHtml, greeting, iconUrl, promptText, topicLabel } from './text';
+import { assetUrl, escapeHtml, greeting, hasPhoto, iconUrl, promptText, topicLabel } from './text';
+import type { RecorderStatus } from './recorder';
 import type { Summary } from './stats';
 
 export type View = 'home' | 'study' | 'tricky' | 'settings';
@@ -12,6 +13,12 @@ export interface StudyModel {
   counts: Record<Grade, number>;
   upcoming: { count: number; minutes: number } | null;
   lapses: number;
+  photoTest: boolean;
+  photoCount: number;
+  showPhotoTest: boolean;
+  recorderStatus: RecorderStatus;
+  recorderMessage: string;
+  hasRecording: boolean;
 }
 
 export interface TrickyRow {
@@ -115,14 +122,43 @@ export function renderHome(
   </main>${tabbar('home')}`;
 }
 
+function shortCredit(credit: string): string {
+  return credit.split(' — ').slice(0, 3).join(' · ');
+}
+
+function photoTestBar(model: StudyModel): string {
+  if (!model.showPhotoTest) return '';
+  return `<div class="photo-toggle">
+      <button type="button" class="chip-btn" data-action="toggle-photo-test" aria-pressed="${model.photoTest}">Photo test</button>
+      <span>${model.photoTest ? `${model.photoCount} photo card${model.photoCount === 1 ? '' : 's'}` : `${model.photoCount} with photos`}</span>
+    </div>`;
+}
+
+function recorderRow(model: StudyModel, frenchCard: boolean): string {
+  if (!frenchCard) return '';
+  const recording = model.recorderStatus === 'recording';
+  const canPlay = model.hasRecording && !recording;
+  const disabled = model.recorderStatus === 'unsupported' ? 'disabled' : '';
+  return `<div class="audio-row recorder-row">
+      <button type="button" data-action="${recording ? 'record-stop' : 'record-start'}" ${disabled}>${recording ? 'Stop' : 'Record'}</button>
+      <button type="button" data-action="record-play" ${canPlay ? '' : 'disabled'}>Play back</button>
+    </div>
+    ${model.recorderMessage ? `<p class="mic-msg">${escapeHtml(model.recorderMessage)}</p>` : ''}`;
+}
+
 export function renderStudy(model: StudyModel): string {
   if (!model.card) {
     const upcoming = model.upcoming
       ? `<p>${model.upcoming.count} card${model.upcoming.count === 1 ? '' : 's'} come back in about ${model.upcoming.minutes} min.</p>
          <button class="btn primary" type="button" data-action="refresh-session">Check for them</button>`
-      : `<p>Reviews that are due, and today's new cards, are done.</p>`;
+      : model.photoTest
+        ? `<p>No photo cards are waiting in today's set. ${model.photoCount} French noun card${model.photoCount === 1 ? '' : 's'} have photos. Turn Photo test off to study the rest.</p>`
+        : `<p>Reviews that are due, and today's new cards, are done.</p>`;
     return `<section class="study">
-      <header class="study-top"><button class="close" type="button" data-action="close" aria-label="Close">×</button></header>
+      <header class="study-top">
+        <button class="close" type="button" data-action="close" aria-label="Close">×</button>
+        ${photoTestBar(model)}
+      </header>
       <div class="done">
         <div class="done-card">
           <p class="eyebrow">Session</p>
@@ -141,10 +177,15 @@ export function renderStudy(model: StudyModel): string {
   }
   const card = model.card;
   const french = promptText(card);
+  const photo = hasPhoto(card) ? card.photo : undefined;
   const picture =
     card.language === 'zh'
       ? `<p class="hanzi" lang="zh-Hans" translate="no">${escapeHtml(card.french)}</p>${card.traditional ? `<p class="trad" lang="zh-Hant" translate="no">${escapeHtml(card.traditional)}</p>` : ''}`
-      : `<div class="pic"><img src="${escapeHtml(iconUrl(card.icon))}" alt="" data-fallback="${escapeHtml(french.slice(0, 1))}"></div><p class="french" lang="fr" translate="no">${escapeHtml(french)}</p>`;
+      : model.photoTest && photo
+        ? `<div class="pic photo"><img src="${escapeHtml(assetUrl(photo))}" alt="Photo prompt" data-fallback="?"></div>
+           <p class="photo-prompt">Say what this is in French</p>`
+        : `${photo ? `<div class="pic photo"><img src="${escapeHtml(assetUrl(photo))}" alt="" data-fallback="${escapeHtml(french.slice(0, 1))}"></div>` : `<div class="pic"><img src="${escapeHtml(iconUrl(card.icon))}" alt="" data-fallback="${escapeHtml(french.slice(0, 1))}"></div>`}
+           <p class="french" lang="fr" translate="no">${escapeHtml(french)}</p>`;
   const back =
     card.language === 'zh'
       ? `<p class="gloss-label">Pinyin</p>
@@ -156,23 +197,30 @@ export function renderStudy(model: StudyModel): string {
             <p class="example-en">${escapeHtml(card.exampleEn)}</p>
             <p class="example-en">${escapeHtml(card.hook ?? '')}</p>
             <a class="stroke-link" href="${escapeHtml(card.strokeOrderUrl ?? '')}" target="_blank" rel="noopener noreferrer">Stroke order</a>`
-      : `<p class="gloss-label">English</p>
+      : `${model.photoTest ? `<p class="french french-back" lang="fr" translate="no">${escapeHtml(french)}</p>` : ''}
+            <p class="gloss-label">English</p>
             <p class="english">${escapeHtml(card.english)}</p>
             <p class="example" lang="fr" translate="no">${escapeHtml(card.example)}</p>
             <p class="example-en">${escapeHtml(card.exampleEn)}</p>
-            ${card.note ? `<p class="missed">${escapeHtml(card.note)}</p>` : ''}`;
+            ${card.note ? `<p class="missed">${escapeHtml(card.note)}</p>` : ''}
+            ${card.photoCredit ? `<p class="credit-line">${escapeHtml(shortCredit(card.photoCredit))}</p>` : ''}`;
+  const frontLabel =
+    model.photoTest && photo
+      ? 'Card front. Photo prompt. Activate to flip.'
+      : `Card front. ${french}. Activate to flip.`;
   return `<section class="study">
     <header class="study-top">
       <button class="close" type="button" data-action="close" aria-label="Close">×</button>
       <div class="study-meta">
-        <p>${model.left} left</p>
+        <p>${model.left} left${model.photoTest ? ' · photo test' : ''}</p>
         <span class="chip">${escapeHtml(topicLabel(card.topic))}</span>
       </div>
+      ${photoTestBar(model)}
     </header>
     <div class="stage">
       <div class="flip ${model.flipped ? 'is-flipped' : ''}">
         <div class="flip-inner">
-          <div class="face front" data-action="flip" role="button" tabindex="0" aria-label="Card front. ${escapeHtml(french)}. Activate to flip.">
+          <div class="face front" data-action="flip" role="button" tabindex="0" aria-label="${escapeHtml(frontLabel)}">
             ${picture}
             <p class="tap-hint">Tap to flip</p>
           </div>
@@ -187,6 +235,7 @@ export function renderStudy(model: StudyModel): string {
       <button type="button" data-action="speak" data-which="word">Hear it</button>
       <button type="button" data-action="speak" data-which="example" ${model.flipped ? '' : 'hidden'}>Hear the example</button>
     </div>
+    ${recorderRow(model, card.language === 'fr')}
     <div class="grades" ${model.flipped ? '' : 'hidden'}>
       ${gradeButton('again', 'Again', model.previews.again)}
       ${gradeButton('hard', 'Hard', model.previews.hard)}
@@ -194,7 +243,7 @@ export function renderStudy(model: StudyModel): string {
       ${gradeButton('easy', 'Easy', model.previews.easy)}
     </div>
     <p class="kbd">Space flips · 1 Again · 2 Hard · 3 Good · 4 Easy</p>
-    <p class="sr-only" aria-live="polite">${escapeHtml(french)}</p>
+    <p class="sr-only" aria-live="polite">${model.photoTest && photo ? 'Photo prompt' : escapeHtml(french)}</p>
   </section>`;
 }
 
@@ -207,7 +256,7 @@ export function renderTricky(rows: TrickyRow[]): string {
     ? rows
         .map(
           (row) => `<article class="tricky-row">
-            ${row.card.language === 'zh' ? `<span class="hanzi hanzi-sm" lang="zh-Hans">${escapeHtml(row.card.french)}</span>` : `<img src="${escapeHtml(iconUrl(row.card.icon))}" alt="">`}
+            ${row.card.language === 'zh' ? `<span class="hanzi hanzi-sm" lang="zh-Hans">${escapeHtml(row.card.french)}</span>` : `<img src="${escapeHtml(row.card.photo ? assetUrl(row.card.photo) : iconUrl(row.card.icon))}" alt="">`}
             <div>
               <strong lang="${row.card.language === 'zh' ? 'zh-Hans' : 'fr'}" translate="no">${escapeHtml(promptText(row.card))}</strong>
               <p>${escapeHtml(row.card.language === 'zh' ? `${row.card.pinyin ?? ''} · ${row.card.english}` : row.card.english)}</p>
@@ -264,7 +313,7 @@ export function renderSettings(model: SettingsModel): string {
     </div>
     <h2 class="section-title">Sync</h2>
     ${sync}
-    <p class="credits">Emoji by <a href="https://github.com/jdecked/twemoji">Twemoji</a>, © Twitter, Inc. and other contributors, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Number, weekday, and a few household icons are original. Type is Fraunces and Source Sans 3, SIL Open Font License.</p>
+    <p class="credits">Emoji by <a href="https://github.com/jdecked/twemoji">Twemoji</a>, © Twitter, Inc. and other contributors, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Noun photos and some French pronunciations come from Wikimedia Commons and Lingua Libre; credits are listed beside those files. Other French audio uses free neural speech. Number, weekday, and a few household icons are original. Type is Fraunces and Source Sans 3, SIL Open Font License.</p>
   </main>${tabbar('settings')}`;
 }
 
