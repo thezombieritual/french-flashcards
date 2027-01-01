@@ -1,0 +1,10 @@
+{
+  "id": "work-policier",
+  "french": "policier",
+  "spoken": "le policier",
+  "audio": "audio/fr/work-policier.mp3",
+  "audioExample": "audio/fr/work-policier-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22135
+}

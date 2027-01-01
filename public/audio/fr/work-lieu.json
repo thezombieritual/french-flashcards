@@ -1,0 +1,10 @@
+{
+  "id": "work-lieu",
+  "french": "lieu de travail",
+  "spoken": "le lieu de travail",
+  "audio": "audio/fr/work-lieu.mp3",
+  "audioExample": "audio/fr/work-lieu-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24356
+}

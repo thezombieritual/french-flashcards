@@ -1,0 +1,10 @@
+{
+  "id": "work-qui-demande",
+  "french": "C'est de la part de qui ?",
+  "spoken": "C'est de la part de qui ?",
+  "audio": "audio/fr/work-qui-demande.mp3",
+  "audioExample": "audio/fr/work-qui-demande-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25140
+}

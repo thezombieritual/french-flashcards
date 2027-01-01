@@ -1,0 +1,10 @@
+{
+  "id": "civic-region",
+  "french": "région",
+  "spoken": "la région",
+  "audio": "audio/fr/civic-region.mp3",
+  "audioExample": "audio/fr/civic-region-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23833
+}

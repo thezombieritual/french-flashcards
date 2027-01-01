@@ -1,0 +1,10 @@
+{
+  "id": "civic-extrait",
+  "french": "extrait",
+  "spoken": "l'extrait",
+  "audio": "audio/fr/civic-extrait.mp3",
+  "audioExample": "audio/fr/civic-extrait-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24879
+}

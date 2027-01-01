@@ -1,0 +1,10 @@
+{
+  "id": "work-electricien",
+  "french": "électricien",
+  "spoken": "l'électricien",
+  "audio": "audio/fr/work-electricien.mp3",
+  "audioExample": "audio/fr/work-electricien-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22005
+}

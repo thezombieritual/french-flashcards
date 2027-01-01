@@ -1,0 +1,10 @@
+{
+  "id": "health-mutuelle",
+  "french": "mutuelle",
+  "spoken": "la mutuelle",
+  "audio": "audio/fr/health-mutuelle.mp3",
+  "audioExample": "audio/fr/health-mutuelle-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22788
+}

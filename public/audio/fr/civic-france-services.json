@@ -1,0 +1,10 @@
+{
+  "id": "civic-france-services",
+  "french": "maison France Services",
+  "spoken": "la maison France Services",
+  "audio": "audio/fr/civic-france-services.mp3",
+  "audioExample": "audio/fr/civic-france-services-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 28797
+}

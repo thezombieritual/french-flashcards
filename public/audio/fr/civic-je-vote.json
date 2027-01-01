@@ -1,0 +1,10 @@
+{
+  "id": "civic-je-vote",
+  "french": "Je viens voter",
+  "spoken": "Je viens voter",
+  "audio": "audio/fr/civic-je-vote.mp3",
+  "audioExample": "audio/fr/civic-je-vote-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26838
+}

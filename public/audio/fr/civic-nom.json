@@ -1,0 +1,10 @@
+{
+  "id": "civic-nom",
+  "french": "nom",
+  "spoken": "le nom",
+  "audio": "audio/fr/civic-nom.mp3",
+  "audioExample": "audio/fr/civic-nom-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22658
+}

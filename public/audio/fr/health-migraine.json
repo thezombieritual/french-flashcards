@@ -1,0 +1,10 @@
+{
+  "id": "health-migraine",
+  "french": "migraine",
+  "spoken": "la migraine",
+  "audio": "audio/fr/health-migraine.mp3",
+  "audioExample": "audio/fr/health-migraine-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22005
+}

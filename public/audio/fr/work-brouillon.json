@@ -1,0 +1,10 @@
+{
+  "id": "work-brouillon",
+  "french": "brouillon",
+  "spoken": "le brouillon",
+  "audio": "audio/fr/work-brouillon.mp3",
+  "audioExample": "audio/fr/work-brouillon-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21351
+}

@@ -1,0 +1,10 @@
+{
+  "id": "health-ordonnance-renouveler",
+  "french": "Je voudrais renouveler mon ordonnance",
+  "spoken": "Je voudrais renouveler mon ordonnance",
+  "audio": "audio/fr/health-ordonnance-renouveler.mp3",
+  "audioExample": "audio/fr/health-ordonnance-renouveler-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 31278
+}

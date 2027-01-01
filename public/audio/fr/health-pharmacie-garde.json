@@ -1,0 +1,10 @@
+{
+  "id": "health-pharmacie-garde",
+  "french": "Où est la pharmacie de garde ?",
+  "spoken": "Où est la pharmacie de garde ?",
+  "audio": "audio/fr/health-pharmacie-garde.mp3",
+  "audioExample": "audio/fr/health-pharmacie-garde-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25923
+}

@@ -1,0 +1,10 @@
+{
+  "id": "civic-assemblee",
+  "french": "Assemblée nationale",
+  "spoken": "l'Assemblée nationale",
+  "audio": "audio/fr/civic-assemblee.mp3",
+  "audioExample": "audio/fr/civic-assemblee-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26185
+}

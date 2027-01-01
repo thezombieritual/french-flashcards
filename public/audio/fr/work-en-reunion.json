@@ -1,0 +1,10 @@
+{
+  "id": "work-en-reunion",
+  "french": "Je suis en réunion",
+  "spoken": "Je suis en réunion",
+  "audio": "audio/fr/work-en-reunion.mp3",
+  "audioExample": "audio/fr/work-en-reunion-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22135
+}

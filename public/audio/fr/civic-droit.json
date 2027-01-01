@@ -1,0 +1,10 @@
+{
+  "id": "civic-droit",
+  "french": "droit",
+  "spoken": "le droit",
+  "audio": "audio/fr/civic-droit.mp3",
+  "audioExample": "audio/fr/civic-droit-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22919
+}

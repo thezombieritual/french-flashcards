@@ -35,6 +35,9 @@ FRENCH_DECKS = [
     "home-household.json",
     "time-calendar.json",
     "travel.json",
+    "health.json",
+    "work.json",
+    "civic-life.json",
 ]
 VOICE = "fr-FR-DeniseNeural"
 AUDIO_MIME = {"audio/wav", "audio/x-wav", "audio/wave", "audio/ogg", "audio/mpeg", "audio/mp3", "audio/flac", "audio/webm"}

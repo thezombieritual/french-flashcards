@@ -1,0 +1,10 @@
+{
+  "id": "zh-hsk-48",
+  "hanzi": "电",
+  "spoken": "电",
+  "audio": "audio/zh/zh-hsk-48.mp3",
+  "audioExample": "audio/zh/zh-hsk-48-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (zh-CN-XiaoxiaoNeural)",
+  "bytes": 18087
+}

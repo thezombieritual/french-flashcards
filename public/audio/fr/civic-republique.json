@@ -1,0 +1,10 @@
+{
+  "id": "civic-republique",
+  "french": "République",
+  "spoken": "la République",
+  "audio": "audio/fr/civic-republique.mp3",
+  "audioExample": "audio/fr/civic-republique-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20699
+}

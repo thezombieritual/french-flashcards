@@ -1,0 +1,10 @@
+{
+  "id": "civic-mairie",
+  "french": "mairie",
+  "spoken": "la mairie",
+  "audio": "audio/fr/civic-mairie.mp3",
+  "audioExample": "audio/fr/civic-mairie-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20960
+}

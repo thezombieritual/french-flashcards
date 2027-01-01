@@ -1,0 +1,10 @@
+{
+  "id": "civic-service-civique",
+  "french": "service civique",
+  "spoken": "le service civique",
+  "audio": "audio/fr/civic-service-civique.mp3",
+  "audioExample": "audio/fr/civic-service-civique-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 28666
+}

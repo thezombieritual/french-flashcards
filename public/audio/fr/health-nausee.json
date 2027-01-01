@@ -1,0 +1,10 @@
+{
+  "id": "health-nausee",
+  "french": "nausée",
+  "spoken": "la nausée",
+  "audio": "audio/fr/health-nausee.mp3",
+  "audioExample": "audio/fr/health-nausee-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21743
+}

@@ -1,0 +1,10 @@
+{
+  "id": "civic-marianne",
+  "french": "Marianne",
+  "spoken": "la Marianne",
+  "audio": "audio/fr/civic-marianne.mp3",
+  "audioExample": "audio/fr/civic-marianne-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21352
+}

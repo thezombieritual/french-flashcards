@@ -1,0 +1,10 @@
+{
+  "id": "health-infection",
+  "french": "infection",
+  "spoken": "l'infection",
+  "audio": "audio/fr/health-infection.mp3",
+  "audioExample": "audio/fr/health-infection-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21874
+}

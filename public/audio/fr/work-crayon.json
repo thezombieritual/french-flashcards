@@ -1,0 +1,10 @@
+{
+  "id": "work-crayon",
+  "french": "crayon",
+  "spoken": "le crayon",
+  "audio": "audio/fr/work-crayon.mp3",
+  "audioExample": "audio/fr/work-crayon-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20829
+}

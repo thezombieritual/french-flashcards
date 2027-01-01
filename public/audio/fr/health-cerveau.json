@@ -1,0 +1,10 @@
+{
+  "id": "health-cerveau",
+  "french": "cerveau",
+  "spoken": "le cerveau",
+  "audio": "audio/fr/health-cerveau.mp3",
+  "audioExample": "audio/fr/health-cerveau-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22527
+}

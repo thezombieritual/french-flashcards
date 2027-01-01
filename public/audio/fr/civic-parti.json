@@ -1,0 +1,10 @@
+{
+  "id": "civic-parti",
+  "french": "parti",
+  "spoken": "le parti",
+  "audio": "audio/fr/civic-parti.mp3",
+  "audioExample": "audio/fr/civic-parti-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20568
+}

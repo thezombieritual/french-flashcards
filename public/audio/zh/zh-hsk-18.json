@@ -1,0 +1,10 @@
+{
+  "id": "zh-hsk-18",
+  "hanzi": "个",
+  "spoken": "个",
+  "audio": "audio/zh/zh-hsk-18.mp3",
+  "audioExample": "audio/zh/zh-hsk-18-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (zh-CN-XiaoxiaoNeural)",
+  "bytes": 18218
+}

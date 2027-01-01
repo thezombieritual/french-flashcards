@@ -1,0 +1,10 @@
+{
+  "id": "work-enveloppe",
+  "french": "enveloppe",
+  "spoken": "l'enveloppe",
+  "audio": "audio/fr/work-enveloppe.mp3",
+  "audioExample": "audio/fr/work-enveloppe-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21482
+}

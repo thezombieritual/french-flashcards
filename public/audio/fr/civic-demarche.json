@@ -1,0 +1,10 @@
+{
+  "id": "civic-demarche",
+  "french": "démarche",
+  "spoken": "la démarche",
+  "audio": "audio/fr/civic-demarche.mp3",
+  "audioExample": "audio/fr/civic-demarche-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21613
+}

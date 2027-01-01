@@ -1,0 +1,10 @@
+{
+  "id": "health-urgence",
+  "french": "urgence",
+  "spoken": "l'urgence",
+  "audio": "audio/fr/health-urgence.mp3",
+  "audioExample": "audio/fr/health-urgence-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19131
+}

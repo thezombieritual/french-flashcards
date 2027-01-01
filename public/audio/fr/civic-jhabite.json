@@ -1,0 +1,10 @@
+{
+  "id": "civic-jhabite",
+  "french": "J'habite en France",
+  "spoken": "J'habite en France",
+  "audio": "audio/fr/civic-jhabite.mp3",
+  "audioExample": "audio/fr/civic-jhabite-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24617
+}

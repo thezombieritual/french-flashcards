@@ -1,0 +1,10 @@
+{
+  "id": "civic-devise",
+  "french": "devise",
+  "spoken": "la devise",
+  "audio": "audio/fr/civic-devise.mp3",
+  "audioExample": "audio/fr/civic-devise-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 30234
+}

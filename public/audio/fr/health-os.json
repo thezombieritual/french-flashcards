@@ -1,0 +1,10 @@
+{
+  "id": "health-os",
+  "french": "os",
+  "spoken": "l'os",
+  "audio": "audio/fr/health-os.mp3",
+  "audioExample": "audio/fr/health-os-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18478
+}

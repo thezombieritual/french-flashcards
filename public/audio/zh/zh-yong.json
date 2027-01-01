@@ -1,0 +1,10 @@
+{
+  "id": "zh-yong",
+  "hanzi": "永",
+  "spoken": "永",
+  "audio": "audio/zh/zh-yong.mp3",
+  "audioExample": "audio/zh/zh-yong-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (zh-CN-XiaoxiaoNeural)",
+  "bytes": 18218
+}

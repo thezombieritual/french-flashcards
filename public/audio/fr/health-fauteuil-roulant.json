@@ -1,0 +1,10 @@
+{
+  "id": "health-fauteuil-roulant",
+  "french": "fauteuil roulant",
+  "spoken": "le fauteuil roulant",
+  "audio": "audio/fr/health-fauteuil-roulant.mp3",
+  "audioExample": "audio/fr/health-fauteuil-roulant-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24226
+}

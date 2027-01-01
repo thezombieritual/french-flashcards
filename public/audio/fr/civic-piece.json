@@ -1,0 +1,10 @@
+{
+  "id": "civic-piece",
+  "french": "pièce justificative",
+  "spoken": "la pièce justificative",
+  "audio": "audio/fr/civic-piece.mp3",
+  "audioExample": "audio/fr/civic-piece-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 31017
+}

@@ -1,0 +1,10 @@
+{
+  "id": "health-malade",
+  "french": "malade",
+  "spoken": "malade",
+  "audio": "audio/fr/health-malade.mp3",
+  "audioExample": "audio/fr/health-malade-ex.mp3",
+  "audioSource": "lingua-libre",
+  "audioCredit": "LL-Q150 (fra)-Poslovitch-malade.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-malade.wav",
+  "bytes": 16258
+}

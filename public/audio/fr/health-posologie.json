@@ -1,0 +1,10 @@
+{
+  "id": "health-posologie",
+  "french": "posologie",
+  "spoken": "la posologie",
+  "audio": "audio/fr/health-posologie.mp3",
+  "audioExample": "audio/fr/health-posologie-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21352
+}

@@ -1,0 +1,10 @@
+{
+  "id": "health-cicatrice",
+  "french": "cicatrice",
+  "spoken": "la cicatrice",
+  "audio": "audio/fr/health-cicatrice.mp3",
+  "audioExample": "audio/fr/health-cicatrice-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22919
+}

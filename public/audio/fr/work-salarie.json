@@ -1,0 +1,10 @@
+{
+  "id": "work-salarie",
+  "french": "salarié",
+  "spoken": "le salarié",
+  "audio": "audio/fr/work-salarie.mp3",
+  "audioExample": "audio/fr/work-salarie-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23441
+}

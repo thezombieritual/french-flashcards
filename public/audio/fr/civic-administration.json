@@ -1,0 +1,10 @@
+{
+  "id": "civic-administration",
+  "french": "administration",
+  "spoken": "l'administration",
+  "audio": "audio/fr/civic-administration.mp3",
+  "audioExample": "audio/fr/civic-administration-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23833
+}

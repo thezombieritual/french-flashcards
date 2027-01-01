@@ -1,0 +1,10 @@
+{
+  "id": "health-mal-de-gorge",
+  "french": "mal de gorge",
+  "spoken": "le mal de gorge",
+  "audio": "audio/fr/health-mal-de-gorge.mp3",
+  "audioExample": "audio/fr/health-mal-de-gorge-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23833
+}

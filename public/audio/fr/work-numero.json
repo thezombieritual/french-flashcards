@@ -1,0 +1,10 @@
+{
+  "id": "work-numero",
+  "french": "numéro",
+  "spoken": "le numéro",
+  "audio": "audio/fr/work-numero.mp3",
+  "audioExample": "audio/fr/work-numero-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19654
+}

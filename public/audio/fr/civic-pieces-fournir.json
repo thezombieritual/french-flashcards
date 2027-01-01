@@ -1,0 +1,10 @@
+{
+  "id": "civic-pieces-fournir",
+  "french": "Quelles pièces dois-je fournir ?",
+  "spoken": "Quelles pièces dois-je fournir ?",
+  "audio": "audio/fr/civic-pieces-fournir.mp3",
+  "audioExample": "audio/fr/civic-pieces-fournir-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26445
+}

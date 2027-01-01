@@ -1,0 +1,10 @@
+{
+  "id": "civic-valeurs",
+  "french": "valeurs de la République",
+  "spoken": "les valeurs de la République",
+  "audio": "audio/fr/civic-valeurs.mp3",
+  "audioExample": "audio/fr/civic-valeurs-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 29580
+}

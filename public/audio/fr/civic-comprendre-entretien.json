@@ -1,0 +1,10 @@
+{
+  "id": "civic-comprendre-entretien",
+  "french": "Pouvez-vous répéter la question ?",
+  "spoken": "Pouvez-vous répéter la question ?",
+  "audio": "audio/fr/civic-comprendre-entretien.mp3",
+  "audioExample": "audio/fr/civic-comprendre-entretien-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26969
+}

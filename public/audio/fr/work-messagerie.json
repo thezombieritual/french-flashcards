@@ -1,0 +1,10 @@
+{
+  "id": "work-messagerie",
+  "french": "messagerie",
+  "spoken": "la messagerie",
+  "audio": "audio/fr/work-messagerie.mp3",
+  "audioExample": "audio/fr/work-messagerie-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23050
+}

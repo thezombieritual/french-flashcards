@@ -1,0 +1,10 @@
+{
+  "id": "zh-dian",
+  "hanzi": "点",
+  "spoken": "点",
+  "audio": "audio/zh/zh-dian.mp3",
+  "audioExample": "audio/zh/zh-dian-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (zh-CN-XiaoxiaoNeural)",
+  "bytes": 18087
+}

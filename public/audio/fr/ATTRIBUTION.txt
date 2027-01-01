@@ -4,9 +4,18 @@ Noun cards keep a human recording only when it includes the article (la maison, 
 Other cards use free neural TTS (edge-tts, fr-FR-DeniseNeural) as a fallback.
 Example sentences are neural TTS.
 
-Human recordings: 113
-Neural fallback: 210
+Human recordings: 155
+Neural fallback: 591
 
+civic-citoyenne: LL-Q150 (fra)-Claire Hannecart-La Citoyenne.wav — Speaker: Claire Hannecart Recorder: Claire Hannecart — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Claire_Hannecart-La_Citoyenne.wav
+civic-declarer: LL-Q150 (fra)-LoquaxFR-déclarer.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-d%C3%A9clarer.wav
+civic-droits-homme: LL-Q150 (fra)-Jules78120-Les Droits de l'homme.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-Les_Droits_de_l%27homme.wav
+civic-en-ligne: LL-Q150 (fra)-0x010C-en ligne.wav — Speaker: 0x010C Recorder: 0x010C — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-0x010C-en_ligne.wav
+civic-marseillaise: LL-Q150 (fra)-Jules78120-La Marseillaise.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-La_Marseillaise.wav
+civic-naturalise: LL-Q150 (fra)-Poslovitch-naturalisé.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-naturalis%C3%A9.wav
+civic-opposition: LL-Q150 (fra)-Yug-l'opposition.wav — Speaker: Yug Recorder: Yug — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Yug-l%27opposition.wav
+civic-renouveler: LL-Q150 (fra)-Sartus85-renouveler.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-renouveler.wav
+civic-tampon: LL-Q150 (fra)-Noaius Paticus-Le Tampon.wav — Speaker: Noaius Paticus Recorder: Noaius Paticus — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Noaius_Paticus-Le_Tampon.wav
 day-dimanche: LL-Q150 (fra)-Lepticed7-dimanche.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-dimanche.wav
 day-jeudi: LL-Q150 (fra)-Poslovitch-jeudi.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-jeudi.wav
 day-lundi: LL-Q150 (fra)-Sartus85-lundi.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-lundi.wav
@@ -43,6 +52,26 @@ greet-pardon: LL-Q150 (fra)-Sartus85-pardon.wav — Speaker: Sartus85 Recorder: 
 greet-salut: LL-Q150 (fra)-Mylou (Mathsou)-salut.wav — Speaker: Mylou Recorder: Mathsou — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mylou_(Mathsou)-salut.wav
 greet-stp: LL-Q150 (fra)-LoquaxFR-s’il te plaît.wav — Speaker: LoquaxFR Recorder: LoquaxFR — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-LoquaxFR-s%E2%80%99il_te_pla%C3%AEt.wav
 greet-svp: LL-Q150 (fra)-DenisdeShawi-s’il vous plaît.wav — Speaker: DenisdeShawi Recorder: DenisdeShawi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DenisdeShawi-s%E2%80%99il_vous_pla%C3%AEt.wav
+health-a-jeun: LL-Q150 (fra)-Mecanautes-à jeun.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-%C3%A0_jeun.wav
+health-avaler: LL-Q150 (fra)-Mecanautes-avaler.wav — Speaker: Mecanautes Recorder: Mecanautes — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mecanautes-avaler.wav
+health-bouche: LL-Q150 (fra)-Julien Baley-la bouche.wav — Speaker: Julien Baley Recorder: Julien Baley — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Julien_Baley-la_bouche.wav
+health-bras: LL-Q150 (fra)-Webfil-Le Bras.wav — Speaker: Webfil Recorder: Webfil — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Webfil-Le_Bras.wav
+health-cou: LL-Q150 (fra)-Julien Baley-le cou.wav — Speaker: Julien Baley Recorder: Julien Baley — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Julien_Baley-le_cou.wav
+health-dos: LL-Q150 (fra)-Julien Baley-le dos.wav — Speaker: Julien Baley Recorder: Julien Baley — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Julien_Baley-le_dos.wav
+health-douleur: LL-Q150 (fra)-Fhala.K-La Douleur.wav — Speaker: Fhala.K Recorder: Fhala.K — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Fhala.K-La_Douleur.wav
+health-front: LL-Q150 (fra)-Julien Baley-le front.wav — Speaker: Julien Baley Recorder: Julien Baley — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Julien_Baley-le_front.wav
+health-guerir: LL-Q150 (fra)-Sartus85-guérir.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-gu%C3%A9rir.wav
+health-langue-organe: LL-Q150 (fra)-Julien Baley-la langue.wav — Speaker: Julien Baley Recorder: Julien Baley — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Julien_Baley-la_langue.wav
+health-malade: LL-Q150 (fra)-Poslovitch-malade.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-malade.wav
+health-nez: LL-Q150 (fra)-Julien Baley-le nez.wav — Speaker: Julien Baley Recorder: Julien Baley — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Julien_Baley-le_nez.wav
+health-peau: LL-Q150 (fra)-WikiLucas00-la peau.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-la_peau.wav
+health-respirer: LL-Q150 (fra)-Poslovitch-respirer.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-respirer.wav
+health-saigner: LL-Q150 (fra)-Benoît Prieur-saigner.wav — Speaker: Benoît Prieur Recorder: Benoît Prieur — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Beno%C3%AEt_Prieur-saigner.wav
+health-soigner: LL-Q150 (fra)-Sartus85-soigner.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-soigner.wav
+health-tete: LL-Q150 (fra)-Julien Baley-la tête.wav — Speaker: Julien Baley Recorder: Julien Baley — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Julien_Baley-la_t%C3%AAte.wav
+health-tousser: LL-Q150 (fra)-Sartus85-tousser.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-tousser.wav
+health-ventre: LL-Q150 (fra)-Julien Baley-le ventre.wav — Speaker: Julien Baley Recorder: Julien Baley — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Julien_Baley-le_ventre.wav
+health-yeux: LL-Q150 (fra)-Julien Baley-les yeux.wav — Speaker: Julien Baley Recorder: Julien Baley — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Julien_Baley-les_yeux.wav
 home-chaise: LL-Q150 (fra)-Aurore1212121-La chaise.wav — Speaker: Aurore1212121 Recorder: Aurore1212121 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aurore1212121-La_chaise.wav
 home-chambre: LL-Q150 (fra)-Aurore1212121-La chambre.wav — Speaker: Aurore1212121 Recorder: Aurore1212121 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aurore1212121-La_chambre.wav
 home-lit: LL-Q150 (fra)-Aurore1212121-Le lit.wav — Speaker: Aurore1212121 Recorder: Aurore1212121 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Aurore1212121-Le_lit.wav
@@ -120,3 +149,16 @@ verb-parler: LL-Q150 (fra)-Pamputt-parler.wav — Speaker: Pamputt Recorder: Pam
 verb-pouvoir: LL-Q150 (fra)-Guilhelma-pouvoir.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-pouvoir.wav
 verb-travailler: LL-Q150 (fra)-Lepticed7-travailler.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-travailler.wav
 verb-vouloir: LL-Q150 (fra)-Sartus85-vouloir.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-vouloir.wav
+work-cordialement: LL-Q150 (fra)-Lepticed7-cordialement.wav — Speaker: Lepticed7 Recorder: Lepticed7 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Lepticed7-cordialement.wav
+work-embaucher: LL-Q150 (fra)-WikiLucas00-embaucher.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-embaucher.wav
+work-entreprise: LL-Q150 (fra)-Yug-l'entreprise.wav — Speaker: Yug Recorder: Yug — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Yug-l%27entreprise.wav
+work-equipe: LL-Q150 (fra)-Jules78120-L'Équipe.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-L%27%C3%89quipe.wav
+work-patienter: LL-Q150 (fra)-Sartus85-patienter.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-patienter.wav
+work-postuler: LL-Q150 (fra)-Helenou66-postuler.wav — Speaker: Helenou66 Recorder: Helenou66 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Helenou66-postuler.wav
+work-rappeler: LL-Q150 (fra)-WikiLucas00-rappeler.wav — Speaker: WikiLucas00 Recorder: WikiLucas00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-WikiLucas00-rappeler.wav
+work-repondre: LL-Q150 (fra)-Guilhelma-répondre.wav — Speaker: Guilhelma Recorder: Guilhelma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Guilhelma-r%C3%A9pondre.wav
+work-reunion: LL-Q150 (fra)-Jules78120-La Réunion.wav — Speaker: Jules78120 Recorder: Jules78120 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Jules78120-La_R%C3%A9union.wav
+work-signer: LL-Q150 (fra)-Sartus85-signer.wav — Speaker: Sartus85 Recorder: Sartus85 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Sartus85-signer.wav
+work-syndicat: LL-Q150 (fra)-Mathieu Kappler-Le Syndicat.wav — Speaker: Mathieu Kappler Recorder: Mathieu Kappler — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Mathieu_Kappler-Le_Syndicat.wav
+work-transferer: LL-Q150 (fra)-DSwissK-transférer.wav — Speaker: DSwissK Recorder: DSwissK — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-DSwissK-transf%C3%A9rer.wav
+work-usine: LL-Q150 (fra)-Nattes à chat-L'Usine.wav — Speaker: Nattes à chat Recorder: Nattes à chat — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Nattes_%C3%A0_chat-L%27Usine.wav

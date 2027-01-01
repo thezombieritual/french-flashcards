@@ -1,0 +1,10 @@
+{
+  "id": "health-sirop",
+  "french": "sirop",
+  "spoken": "le sirop",
+  "audio": "audio/fr/health-sirop.mp3",
+  "audioExample": "audio/fr/health-sirop-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19131
+}

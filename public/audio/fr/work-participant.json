@@ -1,0 +1,10 @@
+{
+  "id": "work-participant",
+  "french": "participant",
+  "spoken": "le participant",
+  "audio": "audio/fr/work-participant.mp3",
+  "audioExample": "audio/fr/work-participant-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25270
+}

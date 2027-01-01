@@ -1,0 +1,10 @@
+{
+  "id": "civic-timbre-fiscal",
+  "french": "timbre fiscal",
+  "spoken": "le timbre fiscal",
+  "audio": "audio/fr/civic-timbre-fiscal.mp3",
+  "audioExample": "audio/fr/civic-timbre-fiscal-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 27360
+}

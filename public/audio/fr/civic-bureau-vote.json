@@ -1,0 +1,10 @@
+{
+  "id": "civic-bureau-vote",
+  "french": "bureau de vote",
+  "spoken": "le bureau de vote",
+  "audio": "audio/fr/civic-bureau-vote.mp3",
+  "audioExample": "audio/fr/civic-bureau-vote-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24095
+}

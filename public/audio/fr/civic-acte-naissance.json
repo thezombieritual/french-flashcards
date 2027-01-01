@@ -1,0 +1,10 @@
+{
+  "id": "civic-acte-naissance",
+  "french": "acte de naissance",
+  "spoken": "l'acte de naissance",
+  "audio": "audio/fr/civic-acte-naissance.mp3",
+  "audioExample": "audio/fr/civic-acte-naissance-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26446
+}

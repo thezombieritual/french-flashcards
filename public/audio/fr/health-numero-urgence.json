@@ -1,0 +1,10 @@
+{
+  "id": "health-numero-urgence",
+  "french": "numéro d'urgence",
+  "spoken": "le numéro d'urgence",
+  "audio": "audio/fr/health-numero-urgence.mp3",
+  "audioExample": "audio/fr/health-numero-urgence-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25140
+}

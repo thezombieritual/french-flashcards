@@ -1,0 +1,10 @@
+{
+  "id": "civic-signature",
+  "french": "signature",
+  "spoken": "la signature",
+  "audio": "audio/fr/civic-signature.mp3",
+  "audioExample": "audio/fr/civic-signature-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23572
+}

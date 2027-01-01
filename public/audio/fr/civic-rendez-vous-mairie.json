@@ -1,0 +1,10 @@
+{
+  "id": "civic-rendez-vous-mairie",
+  "french": "Je voudrais un rendez-vous à la mairie",
+  "spoken": "Je voudrais un rendez-vous à la mairie",
+  "audio": "audio/fr/civic-rendez-vous-mairie.mp3",
+  "audioExample": "audio/fr/civic-rendez-vous-mairie-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 31017
+}

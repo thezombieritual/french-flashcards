@@ -1,0 +1,10 @@
+{
+  "id": "civic-conseil-municipal",
+  "french": "conseil municipal",
+  "spoken": "le conseil municipal",
+  "audio": "audio/fr/civic-conseil-municipal.mp3",
+  "audioExample": "audio/fr/civic-conseil-municipal-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 28013
+}

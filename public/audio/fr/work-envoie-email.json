@@ -1,0 +1,10 @@
+{
+  "id": "work-envoie-email",
+  "french": "Je vous envoie un e-mail",
+  "spoken": "Je vous envoie un e-mail",
+  "audio": "audio/fr/work-envoie-email.mp3",
+  "audioExample": "audio/fr/work-envoie-email-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25531
+}

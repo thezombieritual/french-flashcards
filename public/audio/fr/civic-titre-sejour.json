@@ -1,0 +1,10 @@
+{
+  "id": "civic-titre-sejour",
+  "french": "titre de séjour",
+  "spoken": "le titre de séjour",
+  "audio": "audio/fr/civic-titre-sejour.mp3",
+  "audioExample": "audio/fr/civic-titre-sejour-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 28143
+}

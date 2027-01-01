@@ -1,0 +1,10 @@
+{
+  "id": "civic-laicite",
+  "french": "laïcité",
+  "spoken": "la laïcité",
+  "audio": "audio/fr/civic-laicite.mp3",
+  "audioExample": "audio/fr/civic-laicite-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 30364
+}

@@ -1,0 +1,10 @@
+{
+  "id": "health-brulure",
+  "french": "brûlure",
+  "spoken": "la brûlure",
+  "audio": "audio/fr/health-brulure.mp3",
+  "audioExample": "audio/fr/health-brulure-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20176
+}

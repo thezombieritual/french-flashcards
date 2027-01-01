@@ -1,0 +1,10 @@
+{
+  "id": "civic-procuration",
+  "french": "procuration",
+  "spoken": "la procuration",
+  "audio": "audio/fr/civic-procuration.mp3",
+  "audioExample": "audio/fr/civic-procuration-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21352
+}

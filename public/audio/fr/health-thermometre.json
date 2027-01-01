@@ -1,0 +1,10 @@
+{
+  "id": "health-thermometre",
+  "french": "thermomètre",
+  "spoken": "le thermomètre",
+  "audio": "audio/fr/health-thermometre.mp3",
+  "audioExample": "audio/fr/health-thermometre-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22527
+}

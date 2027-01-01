@@ -309,7 +309,7 @@ export function renderSettings(model: SettingsModel): string {
         <strong>Speak on flip</strong>
         <p>French cards use a French voice. Chinese cards use a Mandarin voice.</p>
       </div>
-      <button class="switch" type="button" role="switch" aria-checked="${model.settings.autoplay}" aria-label="Speak French when you flip a card" data-action="toggle-autoplay"></button>
+      <button class="switch" type="button" role="switch" aria-checked="${model.settings.autoplay}" aria-label="Speak when you flip a card" data-action="toggle-autoplay"></button>
     </div>
     <h2 class="section-title">Sync</h2>
     ${sync}

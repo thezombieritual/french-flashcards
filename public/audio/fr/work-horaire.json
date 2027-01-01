@@ -1,0 +1,10 @@
+{
+  "id": "work-horaire",
+  "french": "horaire",
+  "spoken": "l'horaire",
+  "audio": "audio/fr/work-horaire.mp3",
+  "audioExample": "audio/fr/work-horaire-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21743
+}

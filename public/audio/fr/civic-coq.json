@@ -1,0 +1,10 @@
+{
+  "id": "civic-coq",
+  "french": "coq",
+  "spoken": "le coq",
+  "audio": "audio/fr/civic-coq.mp3",
+  "audioExample": "audio/fr/civic-coq-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 27490
+}

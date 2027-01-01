@@ -1,0 +1,10 @@
+{
+  "id": "civic-justificatif",
+  "french": "justificatif",
+  "spoken": "le justificatif",
+  "audio": "audio/fr/civic-justificatif.mp3",
+  "audioExample": "audio/fr/civic-justificatif-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26577
+}

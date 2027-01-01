@@ -1,0 +1,10 @@
+{
+  "id": "health-doigt",
+  "french": "doigt",
+  "spoken": "le doigt",
+  "audio": "audio/fr/health-doigt.mp3",
+  "audioExample": "audio/fr/health-doigt-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20307
+}

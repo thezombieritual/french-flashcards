@@ -1,0 +1,10 @@
+{
+  "id": "work-fiche-paie",
+  "french": "fiche de paie",
+  "spoken": "la fiche de paie",
+  "audio": "audio/fr/work-fiche-paie.mp3",
+  "audioExample": "audio/fr/work-fiche-paie-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20307
+}

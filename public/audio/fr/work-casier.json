@@ -1,0 +1,10 @@
+{
+  "id": "work-casier",
+  "french": "casier",
+  "spoken": "le casier",
+  "audio": "audio/fr/work-casier.mp3",
+  "audioExample": "audio/fr/work-casier-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21482
+}

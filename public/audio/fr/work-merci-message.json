@@ -1,0 +1,10 @@
+{
+  "id": "work-merci-message",
+  "french": "Merci pour votre message",
+  "spoken": "Merci pour votre message",
+  "audio": "audio/fr/work-merci-message.mp3",
+  "audioExample": "audio/fr/work-merci-message-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 29319
+}

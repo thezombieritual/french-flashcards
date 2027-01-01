@@ -1,0 +1,10 @@
+{
+  "id": "work-chantier",
+  "french": "chantier",
+  "spoken": "le chantier",
+  "audio": "audio/fr/work-chantier.mp3",
+  "audioExample": "audio/fr/work-chantier-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22135
+}

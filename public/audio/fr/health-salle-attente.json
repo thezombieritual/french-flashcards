@@ -1,0 +1,10 @@
+{
+  "id": "health-salle-attente",
+  "french": "salle d'attente",
+  "spoken": "la salle d'attente",
+  "audio": "audio/fr/health-salle-attente.mp3",
+  "audioExample": "audio/fr/health-salle-attente-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24225
+}

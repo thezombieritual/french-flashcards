@@ -1,0 +1,10 @@
+{
+  "id": "civic-adresse",
+  "french": "adresse",
+  "spoken": "l'adresse",
+  "audio": "audio/fr/civic-adresse.mp3",
+  "audioExample": "audio/fr/civic-adresse-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22135
+}

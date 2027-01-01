@@ -1,0 +1,10 @@
+{
+  "id": "work-open-space",
+  "french": "open space",
+  "spoken": "l'open space",
+  "audio": "audio/fr/work-open-space.mp3",
+  "audioExample": "audio/fr/work-open-space-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23049
+}

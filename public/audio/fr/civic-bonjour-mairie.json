@@ -1,0 +1,10 @@
+{
+  "id": "civic-bonjour-mairie",
+  "french": "Je viens déposer un dossier",
+  "spoken": "Je viens déposer un dossier",
+  "audio": "audio/fr/civic-bonjour-mairie.mp3",
+  "audioExample": "audio/fr/civic-bonjour-mairie-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 29058
+}

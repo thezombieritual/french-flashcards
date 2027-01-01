@@ -1,0 +1,10 @@
+{
+  "id": "work-embauche",
+  "french": "embauche",
+  "spoken": "l'embauche",
+  "audio": "audio/fr/work-embauche.mp3",
+  "audioExample": "audio/fr/work-embauche-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21352
+}

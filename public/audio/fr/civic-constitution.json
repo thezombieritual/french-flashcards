@@ -1,0 +1,10 @@
+{
+  "id": "civic-constitution",
+  "french": "Constitution",
+  "spoken": "la Constitution",
+  "audio": "audio/fr/civic-constitution.mp3",
+  "audioExample": "audio/fr/civic-constitution-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24486
+}

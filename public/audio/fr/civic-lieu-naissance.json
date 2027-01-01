@@ -1,0 +1,10 @@
+{
+  "id": "civic-lieu-naissance",
+  "french": "lieu de naissance",
+  "spoken": "le lieu de naissance",
+  "audio": "audio/fr/civic-lieu-naissance.mp3",
+  "audioExample": "audio/fr/civic-lieu-naissance-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25140
+}

@@ -1,0 +1,10 @@
+{
+  "id": "work-decision",
+  "french": "décision",
+  "spoken": "la décision",
+  "audio": "audio/fr/work-decision.mp3",
+  "audioExample": "audio/fr/work-decision-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23050
+}

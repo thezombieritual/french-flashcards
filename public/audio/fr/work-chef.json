@@ -1,0 +1,10 @@
+{
+  "id": "work-chef",
+  "french": "chef",
+  "spoken": "le chef",
+  "audio": "audio/fr/work-chef.mp3",
+  "audioExample": "audio/fr/work-chef-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23572
+}

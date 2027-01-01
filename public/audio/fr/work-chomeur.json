@@ -1,0 +1,10 @@
+{
+  "id": "work-chomeur",
+  "french": "chômeur",
+  "spoken": "le chômeur",
+  "audio": "audio/fr/work-chomeur.mp3",
+  "audioExample": "audio/fr/work-chomeur-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22135
+}

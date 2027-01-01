@@ -1,0 +1,10 @@
+{
+  "id": "health-tension",
+  "french": "tension",
+  "spoken": "la tension",
+  "audio": "audio/fr/health-tension.mp3",
+  "audioExample": "audio/fr/health-tension-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22135
+}

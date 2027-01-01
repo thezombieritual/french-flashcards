@@ -1,0 +1,10 @@
+{
+  "id": "work-pouvez-rappeler",
+  "french": "Pouvez-vous me rappeler ?",
+  "spoken": "Pouvez-vous me rappeler ?",
+  "audio": "audio/fr/work-pouvez-rappeler.mp3",
+  "audioExample": "audio/fr/work-pouvez-rappeler-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23311
+}

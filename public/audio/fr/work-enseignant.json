@@ -1,0 +1,10 @@
+{
+  "id": "work-enseignant",
+  "french": "enseignant",
+  "spoken": "l'enseignant",
+  "audio": "audio/fr/work-enseignant.mp3",
+  "audioExample": "audio/fr/work-enseignant-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22005
+}

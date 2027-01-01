@@ -1,0 +1,10 @@
+{
+  "id": "civic-decret",
+  "french": "décret",
+  "spoken": "le décret",
+  "audio": "audio/fr/civic-decret.mp3",
+  "audioExample": "audio/fr/civic-decret-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25923
+}

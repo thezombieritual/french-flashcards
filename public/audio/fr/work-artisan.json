@@ -1,0 +1,10 @@
+{
+  "id": "work-artisan",
+  "french": "artisan",
+  "spoken": "l'artisan",
+  "audio": "audio/fr/work-artisan.mp3",
+  "audioExample": "audio/fr/work-artisan-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20699
+}

@@ -1,0 +1,10 @@
+{
+  "id": "civic-candidat",
+  "french": "candidat",
+  "spoken": "le candidat",
+  "audio": "audio/fr/civic-candidat.mp3",
+  "audioExample": "audio/fr/civic-candidat-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23572
+}

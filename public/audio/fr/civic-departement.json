@@ -1,0 +1,10 @@
+{
+  "id": "civic-departement",
+  "french": "département",
+  "spoken": "le département",
+  "audio": "audio/fr/civic-departement.mp3",
+  "audioExample": "audio/fr/civic-departement-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26445
+}

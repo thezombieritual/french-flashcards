@@ -1,0 +1,10 @@
+{
+  "id": "civic-formulaire",
+  "french": "formulaire",
+  "spoken": "le formulaire",
+  "audio": "audio/fr/civic-formulaire.mp3",
+  "audioExample": "audio/fr/civic-formulaire-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25401
+}

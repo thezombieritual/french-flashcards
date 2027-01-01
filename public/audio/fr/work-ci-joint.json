@@ -1,0 +1,10 @@
+{
+  "id": "work-ci-joint",
+  "french": "Veuillez trouver ci-joint",
+  "spoken": "Veuillez trouver ci-joint",
+  "audio": "audio/fr/work-ci-joint.mp3",
+  "audioExample": "audio/fr/work-ci-joint-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24356
+}

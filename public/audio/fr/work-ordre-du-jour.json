@@ -1,0 +1,10 @@
+{
+  "id": "work-ordre-du-jour",
+  "french": "ordre du jour",
+  "spoken": "l'ordre du jour",
+  "audio": "audio/fr/work-ordre-du-jour.mp3",
+  "audioExample": "audio/fr/work-ordre-du-jour-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20699
+}

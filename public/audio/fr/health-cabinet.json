@@ -1,0 +1,10 @@
+{
+  "id": "health-cabinet",
+  "french": "cabinet",
+  "spoken": "le cabinet",
+  "audio": "audio/fr/health-cabinet.mp3",
+  "audioExample": "audio/fr/health-cabinet-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22788
+}

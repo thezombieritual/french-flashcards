@@ -1,0 +1,10 @@
+{
+  "id": "health-aller-urgences",
+  "french": "Il faut aller aux urgences",
+  "spoken": "Il faut aller aux urgences",
+  "audio": "audio/fr/health-aller-urgences.mp3",
+  "audioExample": "audio/fr/health-aller-urgences-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23442
+}

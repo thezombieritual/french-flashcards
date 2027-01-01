@@ -1,0 +1,10 @@
+{
+  "id": "health-pouls",
+  "french": "pouls",
+  "spoken": "le pouls",
+  "audio": "audio/fr/health-pouls.mp3",
+  "audioExample": "audio/fr/health-pouls-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19784
+}

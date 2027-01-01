@@ -1,0 +1,10 @@
+{
+  "id": "civic-campagne",
+  "french": "campagne",
+  "spoken": "la campagne",
+  "audio": "audio/fr/civic-campagne.mp3",
+  "audioExample": "audio/fr/civic-campagne-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25140
+}

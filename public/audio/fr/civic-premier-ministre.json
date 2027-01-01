@@ -1,0 +1,10 @@
+{
+  "id": "civic-premier-ministre",
+  "french": "Premier ministre",
+  "spoken": "le Premier ministre",
+  "audio": "audio/fr/civic-premier-ministre.mp3",
+  "audioExample": "audio/fr/civic-premier-ministre-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25531
+}

@@ -1,0 +1,10 @@
+{
+  "id": "work-desaccord",
+  "french": "désaccord",
+  "spoken": "le désaccord",
+  "audio": "audio/fr/work-desaccord.mp3",
+  "audioExample": "audio/fr/work-desaccord-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22005
+}

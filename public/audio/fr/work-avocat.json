@@ -1,0 +1,10 @@
+{
+  "id": "work-avocat",
+  "french": "avocat",
+  "spoken": "l'avocat",
+  "audio": "audio/fr/work-avocat.mp3",
+  "audioExample": "audio/fr/work-avocat-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20437
+}

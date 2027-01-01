@@ -1,0 +1,10 @@
+{
+  "id": "health-mal-de-tete",
+  "french": "mal de tête",
+  "spoken": "le mal de tête",
+  "audio": "audio/fr/health-mal-de-tete.mp3",
+  "audioExample": "audio/fr/health-mal-de-tete-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21613
+}

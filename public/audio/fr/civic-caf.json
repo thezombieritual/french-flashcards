@@ -1,0 +1,10 @@
+{
+  "id": "civic-caf",
+  "french": "CAF",
+  "spoken": "la CAF",
+  "audio": "audio/fr/civic-caf.mp3",
+  "audioExample": "audio/fr/civic-caf-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22266
+}

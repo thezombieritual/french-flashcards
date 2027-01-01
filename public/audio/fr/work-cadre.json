@@ -1,0 +1,10 @@
+{
+  "id": "work-cadre",
+  "french": "cadre",
+  "spoken": "le cadre",
+  "audio": "audio/fr/work-cadre.mp3",
+  "audioExample": "audio/fr/work-cadre-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20307
+}

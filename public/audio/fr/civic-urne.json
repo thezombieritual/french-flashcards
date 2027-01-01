@@ -1,0 +1,10 @@
+{
+  "id": "civic-urne",
+  "french": "urne",
+  "spoken": "l'urne",
+  "audio": "audio/fr/civic-urne.mp3",
+  "audioExample": "audio/fr/civic-urne-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20045
+}

@@ -1,0 +1,10 @@
+{
+  "id": "health-respirer",
+  "french": "respirer",
+  "spoken": "respirer",
+  "audio": "audio/fr/health-respirer.mp3",
+  "audioExample": "audio/fr/health-respirer-ex.mp3",
+  "audioSource": "lingua-libre",
+  "audioCredit": "LL-Q150 (fra)-Poslovitch-respirer.wav — Speaker: Poslovitch Recorder: Poslovitch — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-respirer.wav",
+  "bytes": 16519
+}

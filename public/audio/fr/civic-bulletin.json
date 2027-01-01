@@ -1,0 +1,10 @@
+{
+  "id": "civic-bulletin",
+  "french": "bulletin",
+  "spoken": "le bulletin",
+  "audio": "audio/fr/civic-bulletin.mp3",
+  "audioExample": "audio/fr/civic-bulletin-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22135
+}

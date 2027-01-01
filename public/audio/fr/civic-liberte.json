@@ -1,0 +1,10 @@
+{
+  "id": "civic-liberte",
+  "french": "liberté",
+  "spoken": "la liberté",
+  "audio": "audio/fr/civic-liberte.mp3",
+  "audioExample": "audio/fr/civic-liberte-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25139
+}

@@ -1,0 +1,10 @@
+{
+  "id": "civic-parlement",
+  "french": "Parlement",
+  "spoken": "le Parlement",
+  "audio": "audio/fr/civic-parlement.mp3",
+  "audioExample": "audio/fr/civic-parlement-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20437
+}

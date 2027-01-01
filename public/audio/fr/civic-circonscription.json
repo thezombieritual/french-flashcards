@@ -1,0 +1,10 @@
+{
+  "id": "civic-circonscription",
+  "french": "circonscription",
+  "spoken": "la circonscription",
+  "audio": "audio/fr/civic-circonscription.mp3",
+  "audioExample": "audio/fr/civic-circonscription-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25008
+}

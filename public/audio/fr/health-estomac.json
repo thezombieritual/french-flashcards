@@ -1,0 +1,10 @@
+{
+  "id": "health-estomac",
+  "french": "estomac",
+  "spoken": "l'estomac",
+  "audio": "audio/fr/health-estomac.mp3",
+  "audioExample": "audio/fr/health-estomac-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19523
+}

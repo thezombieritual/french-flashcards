@@ -1,0 +1,10 @@
+{
+  "id": "health-gorge",
+  "french": "gorge",
+  "spoken": "la gorge",
+  "audio": "audio/fr/health-gorge.mp3",
+  "audioExample": "audio/fr/health-gorge-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19000
+}

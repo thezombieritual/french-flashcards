@@ -1,0 +1,10 @@
+{
+  "id": "work-souris",
+  "french": "souris",
+  "spoken": "la souris",
+  "audio": "audio/fr/work-souris.mp3",
+  "audioExample": "audio/fr/work-souris-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19523
+}

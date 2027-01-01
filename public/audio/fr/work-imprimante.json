@@ -1,0 +1,10 @@
+{
+  "id": "work-imprimante",
+  "french": "imprimante",
+  "spoken": "l'imprimante",
+  "audio": "audio/fr/work-imprimante.mp3",
+  "audioExample": "audio/fr/work-imprimante-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22005
+}

@@ -1,0 +1,10 @@
+{
+  "id": "civic-acte-mariage",
+  "french": "acte de mariage",
+  "spoken": "l'acte de mariage",
+  "audio": "audio/fr/civic-acte-mariage.mp3",
+  "audioExample": "audio/fr/civic-acte-mariage-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23441
+}

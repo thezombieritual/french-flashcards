@@ -1,0 +1,10 @@
+{
+  "id": "work-heures-sup",
+  "french": "heures supplémentaires",
+  "spoken": "les heures supplémentaires",
+  "audio": "audio/fr/work-heures-sup.mp3",
+  "audioExample": "audio/fr/work-heures-sup-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24617
+}

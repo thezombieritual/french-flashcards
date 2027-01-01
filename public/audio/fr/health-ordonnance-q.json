@@ -1,0 +1,10 @@
+{
+  "id": "health-ordonnance-q",
+  "french": "Avez-vous une ordonnance ?",
+  "spoken": "Avez-vous une ordonnance ?",
+  "audio": "audio/fr/health-ordonnance-q.mp3",
+  "audioExample": "audio/fr/health-ordonnance-q-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25270
+}

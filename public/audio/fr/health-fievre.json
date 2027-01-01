@@ -1,0 +1,10 @@
+{
+  "id": "health-fievre",
+  "french": "fièvre",
+  "spoken": "la fièvre",
+  "audio": "audio/fr/health-fievre.mp3",
+  "audioExample": "audio/fr/health-fievre-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18740
+}

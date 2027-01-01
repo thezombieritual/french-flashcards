@@ -1,0 +1,10 @@
+{
+  "id": "work-mission",
+  "french": "mission",
+  "spoken": "la mission",
+  "audio": "audio/fr/work-mission.mp3",
+  "audioExample": "audio/fr/work-mission-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21352
+}

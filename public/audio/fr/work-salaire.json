@@ -1,0 +1,10 @@
+{
+  "id": "work-salaire",
+  "french": "salaire",
+  "spoken": "le salaire",
+  "audio": "audio/fr/work-salaire.mp3",
+  "audioExample": "audio/fr/work-salaire-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21483
+}

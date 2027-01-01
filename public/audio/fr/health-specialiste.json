@@ -1,0 +1,10 @@
+{
+  "id": "health-specialiste",
+  "french": "spécialiste",
+  "spoken": "le spécialiste",
+  "audio": "audio/fr/health-specialiste.mp3",
+  "audioExample": "audio/fr/health-specialiste-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26054
+}

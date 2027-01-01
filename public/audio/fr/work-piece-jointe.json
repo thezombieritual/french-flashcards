@@ -1,0 +1,10 @@
+{
+  "id": "work-piece-jointe",
+  "french": "pièce jointe",
+  "spoken": "la pièce jointe",
+  "audio": "audio/fr/work-piece-jointe.mp3",
+  "audioExample": "audio/fr/work-piece-jointe-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21613
+}

@@ -1,0 +1,10 @@
+{
+  "id": "civic-liberte-expression",
+  "french": "liberté d'expression",
+  "spoken": "la liberté d'expression",
+  "audio": "audio/fr/civic-liberte-expression.mp3",
+  "audioExample": "audio/fr/civic-liberte-expression-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 29842
+}

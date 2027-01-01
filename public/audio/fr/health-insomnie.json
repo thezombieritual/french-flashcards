@@ -1,0 +1,10 @@
+{
+  "id": "health-insomnie",
+  "french": "insomnie",
+  "spoken": "l'insomnie",
+  "audio": "audio/fr/health-insomnie.mp3",
+  "audioExample": "audio/fr/health-insomnie-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20176
+}

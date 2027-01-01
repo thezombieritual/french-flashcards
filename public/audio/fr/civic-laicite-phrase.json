@@ -1,0 +1,10 @@
+{
+  "id": "civic-laicite-phrase",
+  "french": "La laïcité est un principe républicain",
+  "spoken": "La laïcité est un principe républicain",
+  "audio": "audio/fr/civic-laicite-phrase.mp3",
+  "audioExample": "audio/fr/civic-laicite-phrase-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 33891
+}

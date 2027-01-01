@@ -1,0 +1,10 @@
+{
+  "id": "civic-dossier-complet",
+  "french": "Mon dossier est complet",
+  "spoken": "Mon dossier est complet",
+  "audio": "audio/fr/civic-dossier-complet.mp3",
+  "audioExample": "audio/fr/civic-dossier-complet-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 28927
+}

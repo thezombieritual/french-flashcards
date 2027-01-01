@@ -1,0 +1,10 @@
+{
+  "id": "health-prenez-medicament",
+  "french": "Prenez ce médicament",
+  "spoken": "Prenez ce médicament",
+  "audio": "audio/fr/health-prenez-medicament.mp3",
+  "audioExample": "audio/fr/health-prenez-medicament-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25793
+}

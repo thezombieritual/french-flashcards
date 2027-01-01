@@ -1,0 +1,10 @@
+{
+  "id": "health-eruption",
+  "french": "éruption",
+  "spoken": "l'éruption",
+  "audio": "audio/fr/health-eruption.mp3",
+  "audioExample": "audio/fr/health-eruption-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20960
+}

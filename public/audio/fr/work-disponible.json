@@ -1,0 +1,10 @@
+{
+  "id": "work-disponible",
+  "french": "Est-il disponible ?",
+  "spoken": "Est-il disponible ?",
+  "audio": "audio/fr/work-disponible.mp3",
+  "audioExample": "audio/fr/work-disponible-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24095
+}

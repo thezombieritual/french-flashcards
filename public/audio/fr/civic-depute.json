@@ -1,0 +1,10 @@
+{
+  "id": "civic-depute",
+  "french": "député",
+  "spoken": "le député",
+  "audio": "audio/fr/civic-depute.mp3",
+  "audioExample": "audio/fr/civic-depute-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24748
+}

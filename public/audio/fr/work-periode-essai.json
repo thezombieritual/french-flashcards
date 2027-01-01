@@ -1,0 +1,10 @@
+{
+  "id": "work-periode-essai",
+  "french": "période d'essai",
+  "spoken": "la période d'essai",
+  "audio": "audio/fr/work-periode-essai.mp3",
+  "audioExample": "audio/fr/work-periode-essai-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23702
+}

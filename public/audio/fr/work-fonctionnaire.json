@@ -1,0 +1,10 @@
+{
+  "id": "work-fonctionnaire",
+  "french": "fonctionnaire",
+  "spoken": "le fonctionnaire",
+  "audio": "audio/fr/work-fonctionnaire.mp3",
+  "audioExample": "audio/fr/work-fonctionnaire-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22527
+}

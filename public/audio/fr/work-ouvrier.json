@@ -1,0 +1,10 @@
+{
+  "id": "work-ouvrier",
+  "french": "ouvrier",
+  "spoken": "l'ouvrier",
+  "audio": "audio/fr/work-ouvrier.mp3",
+  "audioExample": "audio/fr/work-ouvrier-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20829
+}

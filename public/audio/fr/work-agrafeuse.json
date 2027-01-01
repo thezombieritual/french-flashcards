@@ -1,0 +1,10 @@
+{
+  "id": "work-agrafeuse",
+  "french": "agrafeuse",
+  "spoken": "l'agrafeuse",
+  "audio": "audio/fr/work-agrafeuse.mp3",
+  "audioExample": "audio/fr/work-agrafeuse-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19784
+}

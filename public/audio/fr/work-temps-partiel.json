@@ -1,0 +1,10 @@
+{
+  "id": "work-temps-partiel",
+  "french": "temps partiel",
+  "spoken": "le temps partiel",
+  "audio": "audio/fr/work-temps-partiel.mp3",
+  "audioExample": "audio/fr/work-temps-partiel-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21613
+}

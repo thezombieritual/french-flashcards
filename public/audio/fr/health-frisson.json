@@ -1,0 +1,10 @@
+{
+  "id": "health-frisson",
+  "french": "frisson",
+  "spoken": "le frisson",
+  "audio": "audio/fr/health-frisson.mp3",
+  "audioExample": "audio/fr/health-frisson-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18478
+}

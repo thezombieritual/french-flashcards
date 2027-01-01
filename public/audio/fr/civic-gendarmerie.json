@@ -1,0 +1,10 @@
+{
+  "id": "civic-gendarmerie",
+  "french": "gendarmerie",
+  "spoken": "la gendarmerie",
+  "audio": "audio/fr/civic-gendarmerie.mp3",
+  "audioExample": "audio/fr/civic-gendarmerie-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 27752
+}

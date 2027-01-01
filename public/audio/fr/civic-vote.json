@@ -1,0 +1,10 @@
+{
+  "id": "civic-vote",
+  "french": "vote",
+  "spoken": "le vote",
+  "audio": "audio/fr/civic-vote.mp3",
+  "audioExample": "audio/fr/civic-vote-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19784
+}

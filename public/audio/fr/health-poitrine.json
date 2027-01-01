@@ -1,0 +1,10 @@
+{
+  "id": "health-poitrine",
+  "french": "poitrine",
+  "spoken": "la poitrine",
+  "audio": "audio/fr/health-poitrine.mp3",
+  "audioExample": "audio/fr/health-poitrine-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22005
+}

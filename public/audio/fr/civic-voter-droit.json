@@ -1,0 +1,10 @@
+{
+  "id": "civic-voter-droit",
+  "french": "Le vote est un droit et un devoir",
+  "spoken": "Le vote est un droit et un devoir",
+  "audio": "audio/fr/civic-voter-droit.mp3",
+  "audioExample": "audio/fr/civic-voter-droit-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 32323
+}

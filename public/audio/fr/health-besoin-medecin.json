@@ -1,0 +1,10 @@
+{
+  "id": "health-besoin-medecin",
+  "french": "J'ai besoin d'un médecin",
+  "spoken": "J'ai besoin d'un médecin",
+  "audio": "audio/fr/health-besoin-medecin.mp3",
+  "audioExample": "audio/fr/health-besoin-medecin-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24617
+}

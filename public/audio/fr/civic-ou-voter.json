@@ -1,0 +1,10 @@
+{
+  "id": "civic-ou-voter",
+  "french": "Où est mon bureau de vote ?",
+  "spoken": "Où est mon bureau de vote ?",
+  "audio": "audio/fr/civic-ou-voter.mp3",
+  "audioExample": "audio/fr/civic-ou-voter-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25270
+}

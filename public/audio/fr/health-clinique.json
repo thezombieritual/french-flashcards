@@ -1,0 +1,10 @@
+{
+  "id": "health-clinique",
+  "french": "clinique",
+  "spoken": "la clinique",
+  "audio": "audio/fr/health-clinique.mp3",
+  "audioExample": "audio/fr/health-clinique-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21221
+}

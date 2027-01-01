@@ -1,0 +1,10 @@
+{
+  "id": "health-blessure",
+  "french": "blessure",
+  "spoken": "la blessure",
+  "audio": "audio/fr/health-blessure.mp3",
+  "audioExample": "audio/fr/health-blessure-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22136
+}

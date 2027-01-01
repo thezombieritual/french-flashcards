@@ -26,6 +26,9 @@ describe('decks', () => {
       'home-household',
       'time-calendar',
       'travel',
+      'health',
+      'work',
+      'civic-life',
       'chinese-starter',
     ]);
     for (const id of ['food-meals', 'home-household', 'time-calendar', 'travel']) {
@@ -33,7 +36,39 @@ describe('decks', () => {
       expect(count).toBeGreaterThanOrEqual(35);
       expect(count).toBeLessThanOrEqual(40);
     }
-    expect(planned.map((deck) => deck.id)).toEqual(['health', 'work', 'civic-life', 'b2-core']);
+    for (const id of ['health', 'work', 'civic-life']) {
+      const count = decks.find((deck) => deck.id === id)?.cards.length ?? 0;
+      expect(count).toBeGreaterThanOrEqual(100);
+      expect(count).toBeLessThanOrEqual(150);
+    }
+    expect(planned.map((deck) => deck.id)).toEqual(['b2-core']);
+  });
+
+  it('lists the new decks in index.json', () => {
+    const index = JSON.parse(fs.readFileSync('decks/index.json', 'utf8')) as { files: string[] };
+    expect(index.files).toEqual(expect.arrayContaining(['health.json', 'work.json', 'civic-life.json', 'chinese-starter.json']));
+  });
+
+  it('keeps every card id unique across all decks', () => {
+    const seen = new Set<string>();
+    for (const card of cards) {
+      expect(seen.has(card.id), card.id).toBe(false);
+      seen.add(card.id);
+    }
+    expect(seen.size).toBe(cards.length);
+  });
+
+  it('gives every card a bundled audio file that exists', () => {
+    for (const card of cards) {
+      expect(card.audio, `${card.id} needs bundled audio`).toBeTruthy();
+      const audioFile = path.join('public', card.audio ?? '');
+      expect(fs.existsSync(audioFile), `${card.id} ${card.audio}`).toBe(true);
+      expect(fs.statSync(audioFile).size).toBeGreaterThan(400);
+      if (card.audioExample) {
+        const exampleFile = path.join('public', card.audioExample);
+        expect(fs.existsSync(exampleFile), `${card.id} ${card.audioExample}`).toBe(true);
+      }
+    }
   });
 
   it('does not repeat a French headword', () => {
@@ -103,6 +138,11 @@ describe('decks', () => {
       expect(card.hook?.length).toBeGreaterThan(0);
       expect(card.strokeOrderUrl?.startsWith('https://')).toBe(true);
       if (card.traditional) expect(card.traditional).not.toBe(card.french);
+      expect(card.audio?.startsWith('audio/zh/'), `${card.id} needs Mandarin audio`).toBe(true);
+    }
+    for (const id of ['zh-dian', 'zh-heng', 'zh-shu', 'zh-gou', 'zh-ti', 'zh-pie', 'zh-na']) {
+      const card = chinese.find((item) => item.id === id);
+      expect(card?.audio, `${id} stroke audio`).toBe(`audio/zh/${id}.mp3`);
     }
   });
 });

@@ -1,0 +1,10 @@
+{
+  "id": "health-samu",
+  "french": "SAMU",
+  "spoken": "le SAMU",
+  "audio": "audio/fr/health-samu.mp3",
+  "audioExample": "audio/fr/health-samu-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22135
+}

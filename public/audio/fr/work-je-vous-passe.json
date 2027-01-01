@@ -1,0 +1,10 @@
+{
+  "id": "work-je-vous-passe",
+  "french": "Je vous le passe",
+  "spoken": "Je vous le passe",
+  "audio": "audio/fr/work-je-vous-passe.mp3",
+  "audioExample": "audio/fr/work-je-vous-passe-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20438
+}

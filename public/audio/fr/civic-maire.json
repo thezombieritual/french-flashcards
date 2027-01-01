@@ -1,0 +1,10 @@
+{
+  "id": "civic-maire",
+  "french": "maire",
+  "spoken": "le maire",
+  "audio": "audio/fr/civic-maire.mp3",
+  "audioExample": "audio/fr/civic-maire-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21482
+}

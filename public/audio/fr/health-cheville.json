@@ -1,0 +1,10 @@
+{
+  "id": "health-cheville",
+  "french": "cheville",
+  "spoken": "la cheville",
+  "audio": "audio/fr/health-cheville.mp3",
+  "audioExample": "audio/fr/health-cheville-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21091
+}

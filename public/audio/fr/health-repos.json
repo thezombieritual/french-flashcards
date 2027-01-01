@@ -1,0 +1,10 @@
+{
+  "id": "health-repos",
+  "french": "repos",
+  "spoken": "le repos",
+  "audio": "audio/fr/health-repos.mp3",
+  "audioExample": "audio/fr/health-repos-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21874
+}

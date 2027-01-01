@@ -1,0 +1,10 @@
+{
+  "id": "civic-drapeau",
+  "french": "drapeau",
+  "spoken": "le drapeau",
+  "audio": "audio/fr/civic-drapeau.mp3",
+  "audioExample": "audio/fr/civic-drapeau-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 27490
+}

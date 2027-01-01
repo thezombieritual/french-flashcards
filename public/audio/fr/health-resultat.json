@@ -1,0 +1,10 @@
+{
+  "id": "health-resultat",
+  "french": "résultat",
+  "spoken": "le résultat",
+  "audio": "audio/fr/health-resultat.mp3",
+  "audioExample": "audio/fr/health-resultat-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22135
+}

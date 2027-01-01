@@ -1,0 +1,10 @@
+{
+  "id": "civic-quatorze",
+  "french": "14 juillet",
+  "spoken": "le 14 juillet",
+  "audio": "audio/fr/civic-quatorze.mp3",
+  "audioExample": "audio/fr/civic-quatorze-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25009
+}

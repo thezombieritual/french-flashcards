@@ -1,0 +1,10 @@
+{
+  "id": "health-certificat",
+  "french": "certificat",
+  "spoken": "le certificat",
+  "audio": "audio/fr/health-certificat.mp3",
+  "audioExample": "audio/fr/health-certificat-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23180
+}

@@ -1,0 +1,10 @@
+{
+  "id": "work-agriculteur",
+  "french": "agriculteur",
+  "spoken": "l'agriculteur",
+  "audio": "audio/fr/work-agriculteur.mp3",
+  "audioExample": "audio/fr/work-agriculteur-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22005
+}

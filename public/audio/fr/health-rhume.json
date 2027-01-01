@@ -1,0 +1,10 @@
+{
+  "id": "health-rhume",
+  "french": "rhume",
+  "spoken": "le rhume",
+  "audio": "audio/fr/health-rhume.mp3",
+  "audioExample": "audio/fr/health-rhume-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18087
+}

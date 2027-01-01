@@ -1,0 +1,10 @@
+{
+  "id": "work-chauffeur",
+  "french": "chauffeur",
+  "spoken": "le chauffeur",
+  "audio": "audio/fr/work-chauffeur.mp3",
+  "audioExample": "audio/fr/work-chauffeur-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23311
+}

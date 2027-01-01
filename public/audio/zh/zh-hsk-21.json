@@ -1,0 +1,10 @@
+{
+  "id": "zh-hsk-21",
+  "hanzi": "门",
+  "spoken": "门",
+  "audio": "audio/zh/zh-hsk-21.mp3",
+  "audioExample": "audio/zh/zh-hsk-21-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (zh-CN-XiaoxiaoNeural)",
+  "bytes": 18087
+}

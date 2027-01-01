@@ -1,0 +1,10 @@
+{
+  "id": "work-presentation",
+  "french": "présentation",
+  "spoken": "la présentation",
+  "audio": "audio/fr/work-presentation.mp3",
+  "audioExample": "audio/fr/work-presentation-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23442
+}

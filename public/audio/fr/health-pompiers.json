@@ -1,0 +1,10 @@
+{
+  "id": "health-pompiers",
+  "french": "pompiers",
+  "spoken": "les pompiers",
+  "audio": "audio/fr/health-pompiers.mp3",
+  "audioExample": "audio/fr/health-pompiers-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21482
+}

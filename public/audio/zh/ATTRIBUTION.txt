@@ -1,0 +1,55 @@
+Chinese starter audio
+Human recordings come from Lingua Libre / Wikimedia Commons when the hanzi matches.
+Other cards use free neural TTS (edge-tts, zh-CN-XiaoxiaoNeural).
+Stroke-name cards speak the stroke's Chinese name.
+Example sentences are neural TTS.
+
+Human recordings: 46
+Neural fallback: 17
+
+zh-heng: LL-Q9192 (cmn)-Fake estate-横.wav — Speaker: Fake estate Recorder: Fake estate — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Fake_estate-%E6%A8%AA.wav
+zh-hsk-01: LL-Q9192 (cmn)-Wang Cheng (Yug)-一.wav — Speaker: Wang Cheng Recorder: Yug — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Wang_Cheng_(Yug)-%E4%B8%80.wav
+zh-hsk-02: LL-Q9192 (cmn)-Levi Highway (列维劳德)-二.wav — Speaker: Levi Highway Recorder: 列维劳德 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E4%BA%8C.wav
+zh-hsk-03: LL-Q9192 (cmn)-Levi Highway (列维劳德)-八.wav — Speaker: Levi Highway Recorder: 列维劳德 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%85%AB.wav
+zh-hsk-04: LL-Q9192 (cmn)-Levi Highway (列维劳德)-十.wav — Speaker: Levi Highway Recorder: 列维劳德 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%8D%81.wav
+zh-hsk-05: LL-Q9192 (cmn)-Levi Highway (列维劳德)-七.wav — Speaker: Levi Highway Recorder: 列维劳德 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E4%B8%83.wav
+zh-hsk-06: LL-Q9192 (cmn)-Luilui6666-九.wav — Speaker: Luilui6666 Recorder: Luilui6666 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%B9%9D.wav
+zh-hsk-07: LL-Q9192 (cmn)-Luilui6666-了.wav — Speaker: Luilui6666 Recorder: Luilui6666 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E4%BA%86.wav
+zh-hsk-10: LL-Q9192 (cmn)-Jouketou-又.wav — Speaker: Jouketou Recorder: Jouketou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E5%8F%88.wav
+zh-hsk-11: LL-Q9192 (cmn)-雲角-三.wav — Speaker: 雲角 Recorder: 雲角 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E4%B8%89.wav
+zh-hsk-12: LL-Q9192 (cmn)-Jouketou-下.wav — Speaker: Jouketou Recorder: Jouketou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E4%B8%8B.wav
+zh-hsk-13: LL-Q9192 (cmn)-Jouketou-上.wav — Speaker: Jouketou Recorder: Jouketou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E4%B8%8A.wav
+zh-hsk-14: LL-Q9192 (cmn)-Levi Highway (列维劳德)-大.wav — Speaker: Levi Highway Recorder: 列维劳德 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%A4%A7.wav
+zh-hsk-15: LL-Q9192 (cmn)-雲角-小.wav — Speaker: 雲角 Recorder: 雲角 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E5%B0%8F.wav
+zh-hsk-16: LL-Q9192 (cmn)-Jouketou-山.wav — Speaker: Jouketou Recorder: Jouketou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E5%B1%B1.wav
+zh-hsk-17: LL-Q9192 (cmn)-Jouketou-工.wav — Speaker: Jouketou Recorder: Jouketou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E5%B7%A5.wav
+zh-hsk-19: LL-Q9192 (cmn)-Jouketou-子.wav — Speaker: Jouketou Recorder: Jouketou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E5%AD%90.wav
+zh-hsk-20: LL-Q9192 (cmn)-Levi Highway (列维劳德)-也.wav — Speaker: Levi Highway Recorder: 列维劳德 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E4%B9%9F.wav
+zh-hsk-22: LL-Q9192 (cmn)-Jouketou-马.wav — Speaker: Jouketou Recorder: Jouketou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E9%A9%AC.wav
+zh-hsk-23: LL-Q9192 (cmn)-雲角-飞.wav — Speaker: 雲角 Recorder: 雲角 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E9%A3%9E.wav
+zh-hsk-24: LL-Q9192 (cmn)-雲角-不.wav — Speaker: 雲角 Recorder: 雲角 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E4%B8%8D.wav
+zh-hsk-25: LL-Q9192 (cmn)-Jouketou-中.wav — Speaker: Jouketou Recorder: Jouketou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E4%B8%AD.wav
+zh-hsk-26: LL-Q9192 (cmn)-雲角-日.wav — Speaker: 雲角 Recorder: 雲角 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E6%97%A5.wav
+zh-hsk-27: LL-Q9192 (cmn)-雲角-月.wav — Speaker: 雲角 Recorder: 雲角 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E6%9C%88.wav
+zh-hsk-28: LL-Q9192 (cmn)-Jouketou-火.wav — Speaker: Jouketou Recorder: Jouketou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E7%81%AB.wav
+zh-hsk-29: LL-Q9192 (cmn)-Jouketou-天.wav — Speaker: Jouketou Recorder: Jouketou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E5%A4%A9.wav
+zh-hsk-31: LL-Q9192 (cmn)-雲角-分.wav — Speaker: 雲角 Recorder: 雲角 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E5%88%86.wav
+zh-hsk-33: LL-Q9192 (cmn)-Levi Highway (列维劳德)-见.wav — Speaker: Levi Highway Recorder: 列维劳德 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E8%A7%81.wav
+zh-hsk-35: LL-Q9192 (cmn)-Luilui6666-太.wav — Speaker: Luilui6666 Recorder: Luilui6666 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%A4%AA.wav
+zh-hsk-37: LL-Q9192 (cmn)-Vickylin77amis-少.wav — Speaker: Vickylin77amis Recorder: Vickylin77amis — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Vickylin77amis-%E5%B0%91.wav
+zh-hsk-38: LL-Q9192 (cmn)-雲角-五.wav — Speaker: 雲角 Recorder: 雲角 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E4%BA%94.wav
+zh-hsk-39: LL-Q9192 (cmn)-Jouketou-六.wav — Speaker: Jouketou Recorder: Jouketou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E5%85%AD.wav
+zh-hsk-40: LL-Q9192 (cmn)-雲角-手.wav — Speaker: 雲角 Recorder: 雲角 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E6%89%8B.wav
+zh-hsk-42: LL-Q9192 (cmn)-Luilui6666-方.wav — Speaker: Luilui6666 Recorder: Luilui6666 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%96%B9.wav
+zh-hsk-43: LL-Q9192 (cmn)-雲角-心.wav — Speaker: 雲角 Recorder: 雲角 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E5%BF%83.wav
+zh-hsk-44: LL-Q9192 (cmn)-Assassas77-他.wav — Speaker: Assassas77 Recorder: Assassas77 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Assassas77-%E4%BB%96.wav
+zh-hsk-46: LL-Q9192 (cmn)-Levi Highway (列维劳德)-去.wav — Speaker: Levi Highway Recorder: 列维劳德 — CC0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%8E%BB.wav
+zh-hsk-47: LL-Q9192 (cmn)-Luilui6666-本.wav — Speaker: Luilui6666 Recorder: Luilui6666 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E6%9C%AC.wav
+zh-hsk-49: LL-Q9192 (cmn)-Luilui6666-四.wav — Speaker: Luilui6666 Recorder: Luilui6666 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Luilui6666-%E5%9B%9B.wav
+zh-kou: LL-Q9192 (cmn)-雲角-口.wav — Speaker: 雲角 Recorder: 雲角 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E5%8F%A3.wav
+zh-mu: LL-Q9192 (cmn)-Jouketou-木.wav — Speaker: Jouketou Recorder: Jouketou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E6%9C%A8.wav
+zh-nv: LL-Q9192 (cmn)-雲角-女.wav — Speaker: 雲角 Recorder: 雲角 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E5%A5%B3.wav
+zh-ren: LL-Q9192 (cmn)-雲角-人.wav — Speaker: 雲角 Recorder: 雲角 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E4%BA%BA.wav
+zh-shu: LL-Q9192 (cmn)-Fake estate-竖.wav — Speaker: Fake estate Recorder: Fake estate — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Fake_estate-%E7%AB%96.wav
+zh-shui: LL-Q9192 (cmn)-雲角-水.wav — Speaker: 雲角 Recorder: 雲角 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-%E9%9B%B2%E8%A7%92-%E6%B0%B4.wav
+zh-ti: LL-Q9192 (cmn)-Jouketou-提.wav — Speaker: Jouketou Recorder: Jouketou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E6%8F%90.wav

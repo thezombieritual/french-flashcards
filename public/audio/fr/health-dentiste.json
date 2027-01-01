@@ -1,0 +1,10 @@
+{
+  "id": "health-dentiste",
+  "french": "dentiste",
+  "spoken": "le dentiste",
+  "audio": "audio/fr/health-dentiste.mp3",
+  "audioExample": "audio/fr/health-dentiste-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22005
+}

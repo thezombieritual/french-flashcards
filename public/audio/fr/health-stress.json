@@ -1,0 +1,10 @@
+{
+  "id": "health-stress",
+  "french": "stress",
+  "spoken": "le stress",
+  "audio": "audio/fr/health-stress.mp3",
+  "audioExample": "audio/fr/health-stress-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23180
+}

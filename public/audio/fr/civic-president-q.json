@@ -1,0 +1,10 @@
+{
+  "id": "civic-president-q",
+  "french": "Qui est le président de la République ?",
+  "spoken": "Qui est le président de la République ?",
+  "audio": "audio/fr/civic-president-q.mp3",
+  "audioExample": "audio/fr/civic-president-q-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 29580
+}

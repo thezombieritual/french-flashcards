@@ -1,0 +1,10 @@
+{
+  "id": "health-vaccin",
+  "french": "vaccin",
+  "spoken": "le vaccin",
+  "audio": "audio/fr/health-vaccin.mp3",
+  "audioExample": "audio/fr/health-vaccin-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22527
+}

@@ -1,0 +1,10 @@
+{
+  "id": "health-arret-maladie",
+  "french": "arrêt maladie",
+  "spoken": "l'arrêt maladie",
+  "audio": "audio/fr/health-arret-maladie.mp3",
+  "audioExample": "audio/fr/health-arret-maladie-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23050
+}

@@ -1,0 +1,10 @@
+{
+  "id": "work-demission",
+  "french": "démission",
+  "spoken": "la démission",
+  "audio": "audio/fr/work-demission.mp3",
+  "audioExample": "audio/fr/work-demission-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19784
+}

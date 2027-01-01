@@ -1,0 +1,10 @@
+{
+  "id": "health-ordonnance",
+  "french": "ordonnance",
+  "spoken": "l'ordonnance",
+  "audio": "audio/fr/health-ordonnance.mp3",
+  "audioExample": "audio/fr/health-ordonnance-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21483
+}

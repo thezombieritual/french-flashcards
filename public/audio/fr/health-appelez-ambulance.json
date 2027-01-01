@@ -1,0 +1,10 @@
+{
+  "id": "health-appelez-ambulance",
+  "french": "Appelez une ambulance",
+  "spoken": "Appelez une ambulance",
+  "audio": "audio/fr/health-appelez-ambulance.mp3",
+  "audioExample": "audio/fr/health-appelez-ambulance-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25531
+}

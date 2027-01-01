@@ -1,0 +1,10 @@
+{
+  "id": "civic-impots-centre",
+  "french": "centre des impôts",
+  "spoken": "le centre des impôts",
+  "audio": "audio/fr/civic-impots-centre.mp3",
+  "audioExample": "audio/fr/civic-impots-centre-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23703
+}

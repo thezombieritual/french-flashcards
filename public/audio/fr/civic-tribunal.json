@@ -1,0 +1,10 @@
+{
+  "id": "civic-tribunal",
+  "french": "tribunal",
+  "spoken": "le tribunal",
+  "audio": "audio/fr/civic-tribunal.mp3",
+  "audioExample": "audio/fr/civic-tribunal-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25270
+}

@@ -1,0 +1,10 @@
+{
+  "id": "civic-entretien-civique",
+  "french": "entretien d'assimilation",
+  "spoken": "l'entretien d'assimilation",
+  "audio": "audio/fr/civic-entretien-civique.mp3",
+  "audioExample": "audio/fr/civic-entretien-civique-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 29841
+}

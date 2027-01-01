@@ -1,0 +1,10 @@
+{
+  "id": "civic-hymne",
+  "french": "hymne",
+  "spoken": "l'hymne",
+  "audio": "audio/fr/civic-hymne.mp3",
+  "audioExample": "audio/fr/civic-hymne-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23050
+}

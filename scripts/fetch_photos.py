@@ -39,13 +39,18 @@ FRENCH_DECKS = [
     "home-household.json",
     "time-calendar.json",
     "travel.json",
+    "health.json",
+    "work.json",
+    "civic-life.json",
 ]
 ALLOWED_MIME = {"image/jpeg", "image/png", "image/webp"}
 REJECT_TITLE = re.compile(
     r"\b(logo|icon|diagram|flag|coat of arms|signature|svg|chart|clipart|"
     r"drawing|illustration|cartoon|schema|pictogram|screenshot|nude|naked|"
     r"porn|sexy|lingerie|painting|museum|statue|engraving|chart|graph|"
-    r"market share|art project|book page)\b",
+    r"market share|art project|book page|pottery|ceramic|jar|sculpture|"
+    r"archaeolog|artifact|artefact|reconstruction|mummy|fossil|skull|"
+    r"karahan|lacma|walters)\b",
     re.I,
 )
 STOPWORDS = {
@@ -120,7 +125,14 @@ def candidate_ok(page: dict, query: str = "") -> tuple[bool, str]:
     if mime not in ALLOWED_MIME:
         return False, f"mime {mime}"
     if REJECT_TITLE.search(title):
-        return False, "rejected title"
+        allowed = False
+        lowered = query.lower()
+        if "flag" in lowered and re.search(r"\bflag\b", title, re.I):
+            allowed = True
+        if any(word in lowered for word in ("bust", "marianne", "statue")) and re.search(r"\b(statue|bust)\b", title, re.I):
+            allowed = True
+        if not allowed:
+            return False, "rejected title"
     if re.search(r"\bmaps?\b", title, re.I) and "map" not in query.lower():
         return False, "map"
     width = int(info.get("thumbwidth") or info.get("width") or 0)
@@ -323,15 +335,19 @@ def main() -> int:
     for index, card_id in enumerate(wanted, start=1):
         query = queries[card_id]
         print(f"[{index}/{len(wanted)}] {card_id}: {query}")
-        if card_id in overrides and (args.force or not (PHOTO_DIR / f"{card_id}.webp").exists()):
-            meta = fetch_override(card_id, overrides[card_id])
-        else:
-            meta = fetch_one(card_id, query, args.force)
-        if not meta:
-            fallback = cards[card_id]["english"].split(";")[0].split("/")[0].strip()
-            if fallback and fallback.lower() != query.lower():
-                print(f"  retry {card_id}: {fallback}")
-                meta = fetch_one(card_id, fallback, True)
+        try:
+            if card_id in overrides and (args.force or not (PHOTO_DIR / f"{card_id}.webp").exists()):
+                meta = fetch_override(card_id, overrides[card_id])
+            else:
+                meta = fetch_one(card_id, query, args.force)
+            if not meta:
+                fallback = cards[card_id]["english"].split(";")[0].split("/")[0].strip()
+                if fallback and fallback.lower() != query.lower():
+                    print(f"  retry {card_id}: {fallback}")
+                    meta = fetch_one(card_id, fallback, True)
+        except Exception as error:  # noqa: BLE001 — keep going when Commons is busy
+            print(f"  photo failed for {card_id}: {error}", file=sys.stderr)
+            meta = None
         if meta:
             found[card_id] = meta
             print(f"  -> {meta['path']} ({meta.get('bytes', '?')} bytes) {meta.get('license')}")

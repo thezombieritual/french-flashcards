@@ -1,0 +1,10 @@
+{
+  "id": "health-menton",
+  "french": "menton",
+  "spoken": "le menton",
+  "audio": "audio/fr/health-menton.mp3",
+  "audioExample": "audio/fr/health-menton-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19653
+}

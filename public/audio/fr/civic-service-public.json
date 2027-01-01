@@ -1,0 +1,10 @@
+{
+  "id": "civic-service-public",
+  "french": "service public",
+  "spoken": "le service public",
+  "audio": "audio/fr/civic-service-public.mp3",
+  "audioExample": "audio/fr/civic-service-public-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22788
+}

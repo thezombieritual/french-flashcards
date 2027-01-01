@@ -1,0 +1,10 @@
+{
+  "id": "civic-dossier",
+  "french": "dossier",
+  "spoken": "le dossier",
+  "audio": "audio/fr/civic-dossier.mp3",
+  "audioExample": "audio/fr/civic-dossier-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21482
+}

@@ -1,0 +1,10 @@
+{
+  "id": "health-epaule",
+  "french": "épaule",
+  "spoken": "l'épaule",
+  "audio": "audio/fr/health-epaule.mp3",
+  "audioExample": "audio/fr/health-epaule-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19523
+}

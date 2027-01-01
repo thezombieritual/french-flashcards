@@ -1,0 +1,10 @@
+{
+  "id": "work-architecte",
+  "french": "architecte",
+  "spoken": "l'architecte",
+  "audio": "audio/fr/work-architecte.mp3",
+  "audioExample": "audio/fr/work-architecte-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22920
+}

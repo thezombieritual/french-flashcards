@@ -1,0 +1,10 @@
+{
+  "id": "work-accord",
+  "french": "accord",
+  "spoken": "l'accord",
+  "audio": "audio/fr/work-accord.mp3",
+  "audioExample": "audio/fr/work-accord-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18609
+}

@@ -1,0 +1,10 @@
+{
+  "id": "health-ouvrez-bouche",
+  "french": "Ouvrez la bouche",
+  "spoken": "Ouvrez la bouche",
+  "audio": "audio/fr/health-ouvrez-bouche.mp3",
+  "audioExample": "audio/fr/health-ouvrez-bouche-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23050
+}

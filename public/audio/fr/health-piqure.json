@@ -1,0 +1,10 @@
+{
+  "id": "health-piqure",
+  "french": "piqûre",
+  "spoken": "la piqûre",
+  "audio": "audio/fr/health-piqure.mp3",
+  "audioExample": "audio/fr/health-piqure-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22266
+}

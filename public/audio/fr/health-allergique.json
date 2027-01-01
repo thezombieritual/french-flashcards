@@ -1,0 +1,10 @@
+{
+  "id": "health-allergique",
+  "french": "Je suis allergique",
+  "spoken": "Je suis allergique",
+  "audio": "audio/fr/health-allergique.mp3",
+  "audioExample": "audio/fr/health-allergique-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22789
+}

@@ -1,0 +1,10 @@
+{
+  "id": "health-patient",
+  "french": "patient",
+  "spoken": "le patient",
+  "audio": "audio/fr/health-patient.mp3",
+  "audioExample": "audio/fr/health-patient-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21744
+}

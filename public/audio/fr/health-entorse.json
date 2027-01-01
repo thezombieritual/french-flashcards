@@ -1,0 +1,10 @@
+{
+  "id": "health-entorse",
+  "french": "entorse",
+  "spoken": "l'entorse",
+  "audio": "audio/fr/health-entorse.mp3",
+  "audioExample": "audio/fr/health-entorse-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21352
+}

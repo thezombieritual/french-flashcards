@@ -1,0 +1,10 @@
+{
+  "id": "work-appel",
+  "french": "appel",
+  "spoken": "l'appel",
+  "audio": "audio/fr/work-appel.mp3",
+  "audioExample": "audio/fr/work-appel-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20045
+}

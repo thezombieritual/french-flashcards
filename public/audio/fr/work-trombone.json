@@ -1,0 +1,10 @@
+{
+  "id": "work-trombone",
+  "french": "trombone",
+  "spoken": "le trombone",
+  "audio": "audio/fr/work-trombone.mp3",
+  "audioExample": "audio/fr/work-trombone-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20960
+}
