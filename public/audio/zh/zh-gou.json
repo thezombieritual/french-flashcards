@@ -1,0 +1,10 @@
+{
+  "id": "zh-gou",
+  "hanzi": "钩",
+  "spoken": "钩",
+  "audio": "audio/zh/zh-gou.mp3",
+  "audioExample": "audio/zh/zh-gou-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (zh-CN-XiaoxiaoNeural)",
+  "bytes": 18087
+}

@@ -1,0 +1,10 @@
+{
+  "id": "zh-hsk-32",
+  "hanzi": "开",
+  "spoken": "开",
+  "audio": "audio/zh/zh-hsk-32.mp3",
+  "audioExample": "audio/zh/zh-hsk-32-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (zh-CN-XiaoxiaoNeural)",
+  "bytes": 17956
+}

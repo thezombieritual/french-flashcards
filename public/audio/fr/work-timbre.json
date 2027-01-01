@@ -1,0 +1,10 @@
+{
+  "id": "work-timbre",
+  "french": "timbre",
+  "spoken": "le timbre",
+  "audio": "audio/fr/work-timbre.mp3",
+  "audioExample": "audio/fr/work-timbre-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22005
+}

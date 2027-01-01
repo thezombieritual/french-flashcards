@@ -1,0 +1,10 @@
+{
+  "id": "health-pommade",
+  "french": "pommade",
+  "spoken": "la pommade",
+  "audio": "audio/fr/health-pommade.mp3",
+  "audioExample": "audio/fr/health-pommade-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23702
+}

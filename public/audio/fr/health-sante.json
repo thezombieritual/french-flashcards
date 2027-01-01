@@ -1,0 +1,10 @@
+{
+  "id": "health-sante",
+  "french": "santé",
+  "spoken": "la santé",
+  "audio": "audio/fr/health-sante.mp3",
+  "audioExample": "audio/fr/health-sante-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20307
+}

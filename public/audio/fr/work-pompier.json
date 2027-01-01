@@ -1,0 +1,10 @@
+{
+  "id": "work-pompier",
+  "french": "pompier",
+  "spoken": "le pompier",
+  "audio": "audio/fr/work-pompier.mp3",
+  "audioExample": "audio/fr/work-pompier-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21221
+}

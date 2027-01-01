@@ -1,0 +1,10 @@
+{
+  "id": "work-conge",
+  "french": "congé",
+  "spoken": "le congé",
+  "audio": "audio/fr/work-conge.mp3",
+  "audioExample": "audio/fr/work-conge-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21743
+}

@@ -1,0 +1,10 @@
+{
+  "id": "civic-pompier-service",
+  "french": "sapeurs-pompiers",
+  "spoken": "les sapeurs-pompiers",
+  "audio": "audio/fr/civic-pompier-service.mp3",
+  "audioExample": "audio/fr/civic-pompier-service-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26446
+}

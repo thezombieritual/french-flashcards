@@ -1,0 +1,10 @@
+{
+  "id": "health-toux",
+  "french": "toux",
+  "spoken": "la toux",
+  "audio": "audio/fr/health-toux.mp3",
+  "audioExample": "audio/fr/health-toux-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22005
+}

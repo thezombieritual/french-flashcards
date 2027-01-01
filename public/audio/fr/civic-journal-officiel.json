@@ -1,0 +1,10 @@
+{
+  "id": "civic-journal-officiel",
+  "french": "Journal officiel",
+  "spoken": "le Journal officiel",
+  "audio": "audio/fr/civic-journal-officiel.mp3",
+  "audioExample": "audio/fr/civic-journal-officiel-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26968
+}

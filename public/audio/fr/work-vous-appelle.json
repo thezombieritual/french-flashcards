@@ -1,0 +1,10 @@
+{
+  "id": "work-vous-appelle",
+  "french": "Je vous appelle pour…",
+  "spoken": "Je vous appelle pour…",
+  "audio": "audio/fr/work-vous-appelle.mp3",
+  "audioExample": "audio/fr/work-vous-appelle-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26315
+}

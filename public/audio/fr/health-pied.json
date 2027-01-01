@@ -1,0 +1,10 @@
+{
+  "id": "health-pied",
+  "french": "pied",
+  "spoken": "le pied",
+  "audio": "audio/fr/health-pied.mp3",
+  "audioExample": "audio/fr/health-pied-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18478
+}

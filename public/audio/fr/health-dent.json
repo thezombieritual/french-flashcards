@@ -1,0 +1,10 @@
+{
+  "id": "health-dent",
+  "french": "dent",
+  "spoken": "la dent",
+  "audio": "audio/fr/health-dent.mp3",
+  "audioExample": "audio/fr/health-dent-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18348
+}

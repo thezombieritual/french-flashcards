@@ -1,0 +1,10 @@
+{
+  "id": "health-genou",
+  "french": "genou",
+  "spoken": "le genou",
+  "audio": "audio/fr/health-genou.mp3",
+  "audioExample": "audio/fr/health-genou-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18478
+}

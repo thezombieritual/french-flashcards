@@ -1,0 +1,10 @@
+{
+  "id": "civic-jure",
+  "french": "juré",
+  "spoken": "le juré",
+  "audio": "audio/fr/civic-jure.mp3",
+  "audioExample": "audio/fr/civic-jure-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22919
+}

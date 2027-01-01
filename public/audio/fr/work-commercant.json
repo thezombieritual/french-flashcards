@@ -1,0 +1,10 @@
+{
+  "id": "work-commercant",
+  "french": "commerçant",
+  "spoken": "le commerçant",
+  "audio": "audio/fr/work-commercant.mp3",
+  "audioExample": "audio/fr/work-commercant-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21874
+}

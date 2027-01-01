@@ -1,0 +1,10 @@
+{
+  "id": "work-clavier",
+  "french": "clavier",
+  "spoken": "le clavier",
+  "audio": "audio/fr/work-clavier.mp3",
+  "audioExample": "audio/fr/work-clavier-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20830
+}

@@ -1,0 +1,10 @@
+{
+  "id": "work-repondeur",
+  "french": "répondeur",
+  "spoken": "le répondeur",
+  "audio": "audio/fr/work-repondeur.mp3",
+  "audioExample": "audio/fr/work-repondeur-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20699
+}

@@ -1,0 +1,10 @@
+{
+  "id": "work-contrat",
+  "french": "contrat",
+  "spoken": "le contrat",
+  "audio": "audio/fr/work-contrat.mp3",
+  "audioExample": "audio/fr/work-contrat-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22919
+}

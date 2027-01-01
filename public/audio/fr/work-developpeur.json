@@ -1,0 +1,10 @@
+{
+  "id": "work-developpeur",
+  "french": "développeur",
+  "spoken": "le développeur",
+  "audio": "audio/fr/work-developpeur.mp3",
+  "audioExample": "audio/fr/work-developpeur-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23702
+}

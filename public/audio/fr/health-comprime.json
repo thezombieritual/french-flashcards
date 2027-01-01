@@ -1,0 +1,10 @@
+{
+  "id": "health-comprime",
+  "french": "comprimé",
+  "spoken": "le comprimé",
+  "audio": "audio/fr/health-comprime.mp3",
+  "audioExample": "audio/fr/health-comprime-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22397
+}

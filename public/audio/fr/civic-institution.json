@@ -1,0 +1,10 @@
+{
+  "id": "civic-institution",
+  "french": "institution",
+  "spoken": "l'institution",
+  "audio": "audio/fr/civic-institution.mp3",
+  "audioExample": "audio/fr/civic-institution-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24356
+}

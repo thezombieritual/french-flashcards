@@ -1,0 +1,10 @@
+{
+  "id": "health-effets",
+  "french": "effets secondaires",
+  "spoken": "les effets secondaires",
+  "audio": "audio/fr/health-effets.mp3",
+  "audioExample": "audio/fr/health-effets-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23310
+}

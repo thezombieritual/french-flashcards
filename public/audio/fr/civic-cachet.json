@@ -1,0 +1,10 @@
+{
+  "id": "civic-cachet",
+  "french": "cachet",
+  "spoken": "le cachet",
+  "audio": "audio/fr/civic-cachet.mp3",
+  "audioExample": "audio/fr/civic-cachet-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22005
+}

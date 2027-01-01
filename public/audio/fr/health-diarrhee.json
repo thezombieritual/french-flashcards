@@ -1,0 +1,10 @@
+{
+  "id": "health-diarrhee",
+  "french": "diarrhée",
+  "spoken": "la diarrhée",
+  "audio": "audio/fr/health-diarrhee.mp3",
+  "audioExample": "audio/fr/health-diarrhee-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21743
+}

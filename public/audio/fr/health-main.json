@@ -1,0 +1,10 @@
+{
+  "id": "health-main",
+  "french": "main",
+  "spoken": "la main",
+  "audio": "audio/fr/health-main.mp3",
+  "audioExample": "audio/fr/health-main-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18217
+}

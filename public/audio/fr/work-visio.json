@@ -1,0 +1,10 @@
+{
+  "id": "work-visio",
+  "french": "visioconférence",
+  "spoken": "la visioconférence",
+  "audio": "audio/fr/work-visio.mp3",
+  "audioExample": "audio/fr/work-visio-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25009
+}

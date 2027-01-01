@@ -1,0 +1,10 @@
+{
+  "id": "health-consultation",
+  "french": "consultation",
+  "spoken": "la consultation",
+  "audio": "audio/fr/health-consultation.mp3",
+  "audioExample": "audio/fr/health-consultation-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23834
+}

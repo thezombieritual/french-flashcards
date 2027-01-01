@@ -1,0 +1,10 @@
+{
+  "id": "work-temps-plein",
+  "french": "temps plein",
+  "spoken": "le temps plein",
+  "audio": "audio/fr/work-temps-plein.mp3",
+  "audioExample": "audio/fr/work-temps-plein-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19523
+}

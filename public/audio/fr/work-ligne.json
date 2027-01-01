@@ -1,0 +1,10 @@
+{
+  "id": "work-ligne",
+  "french": "ligne",
+  "spoken": "la ligne",
+  "audio": "audio/fr/work-ligne.mp3",
+  "audioExample": "audio/fr/work-ligne-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19523
+}

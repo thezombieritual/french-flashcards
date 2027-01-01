@@ -1,0 +1,10 @@
+{
+  "id": "work-photocopieuse",
+  "french": "photocopieuse",
+  "spoken": "la photocopieuse",
+  "audio": "audio/fr/work-photocopieuse.mp3",
+  "audioExample": "audio/fr/work-photocopieuse-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22919
+}

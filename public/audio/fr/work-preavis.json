@@ -1,0 +1,10 @@
+{
+  "id": "work-preavis",
+  "french": "préavis",
+  "spoken": "le préavis",
+  "audio": "audio/fr/work-preavis.mp3",
+  "audioExample": "audio/fr/work-preavis-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20046
+}

@@ -1,0 +1,10 @@
+{
+  "id": "civic-avis-impot",
+  "french": "avis d'imposition",
+  "spoken": "l'avis d'imposition",
+  "audio": "audio/fr/civic-avis-impot.mp3",
+  "audioExample": "audio/fr/civic-avis-impot-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 27099
+}

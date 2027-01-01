@@ -1,0 +1,10 @@
+{
+  "id": "zh-na",
+  "hanzi": "捺",
+  "spoken": "捺",
+  "audio": "audio/zh/zh-na.mp3",
+  "audioExample": "audio/zh/zh-na-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (zh-CN-XiaoxiaoNeural)",
+  "bytes": 18218
+}

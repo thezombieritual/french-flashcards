@@ -1,0 +1,10 @@
+{
+  "id": "civic-gouvernement",
+  "french": "gouvernement",
+  "spoken": "le gouvernement",
+  "audio": "audio/fr/civic-gouvernement.mp3",
+  "audioExample": "audio/fr/civic-gouvernement-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22135
+}

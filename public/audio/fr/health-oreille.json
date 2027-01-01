@@ -1,0 +1,10 @@
+{
+  "id": "health-oreille",
+  "french": "oreille",
+  "spoken": "l'oreille",
+  "audio": "audio/fr/health-oreille.mp3",
+  "audioExample": "audio/fr/health-oreille-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19262
+}

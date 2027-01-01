@@ -1,0 +1,10 @@
+{
+  "id": "health-joue",
+  "french": "joue",
+  "spoken": "la joue",
+  "audio": "audio/fr/health-joue.mp3",
+  "audioExample": "audio/fr/health-joue-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18217
+}

@@ -1,0 +1,10 @@
+{
+  "id": "health-fatigue",
+  "french": "fatigue",
+  "spoken": "la fatigue",
+  "audio": "audio/fr/health-fatigue.mp3",
+  "audioExample": "audio/fr/health-fatigue-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22528
+}

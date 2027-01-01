@@ -1,0 +1,10 @@
+{
+  "id": "work-cdd",
+  "french": "CDD",
+  "spoken": "le CDD",
+  "audio": "audio/fr/work-cdd.mp3",
+  "audioExample": "audio/fr/work-cdd-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20568
+}

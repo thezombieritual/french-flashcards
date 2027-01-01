@@ -1,0 +1,10 @@
+{
+  "id": "civic-resultat-election",
+  "french": "résultat de l'élection",
+  "spoken": "le résultat de l'élection",
+  "audio": "audio/fr/civic-resultat-election.mp3",
+  "audioExample": "audio/fr/civic-resultat-election-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 28405
+}

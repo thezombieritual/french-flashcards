@@ -1,0 +1,10 @@
+{
+  "id": "civic-prefet",
+  "french": "préfet",
+  "spoken": "le préfet",
+  "audio": "audio/fr/civic-prefet.mp3",
+  "audioExample": "audio/fr/civic-prefet-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25401
+}

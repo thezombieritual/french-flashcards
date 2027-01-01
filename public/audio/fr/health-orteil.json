@@ -1,0 +1,10 @@
+{
+  "id": "health-orteil",
+  "french": "orteil",
+  "spoken": "l'orteil",
+  "audio": "audio/fr/health-orteil.mp3",
+  "audioExample": "audio/fr/health-orteil-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20568
+}

@@ -1,0 +1,10 @@
+{
+  "id": "work-cuisinier",
+  "french": "cuisinier",
+  "spoken": "le cuisinier",
+  "audio": "audio/fr/work-cuisinier.mp3",
+  "audioExample": "audio/fr/work-cuisinier-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21482
+}

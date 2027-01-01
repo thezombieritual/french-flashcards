@@ -1,0 +1,10 @@
+{
+  "id": "work-mecanicien",
+  "french": "mécanicien",
+  "spoken": "le mécanicien",
+  "audio": "audio/fr/work-mecanicien.mp3",
+  "audioExample": "audio/fr/work-mecanicien-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23181
+}

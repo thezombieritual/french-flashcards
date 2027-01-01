@@ -1,0 +1,10 @@
+{
+  "id": "civic-egalite-loi",
+  "french": "égalité devant la loi",
+  "spoken": "l'égalité devant la loi",
+  "audio": "audio/fr/civic-egalite-loi.mp3",
+  "audioExample": "audio/fr/civic-egalite-loi-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 29711
+}

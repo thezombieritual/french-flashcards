@@ -1,0 +1,10 @@
+{
+  "id": "work-rapport",
+  "french": "rapport",
+  "spoken": "le rapport",
+  "audio": "audio/fr/work-rapport.mp3",
+  "audioExample": "audio/fr/work-rapport-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18478
+}

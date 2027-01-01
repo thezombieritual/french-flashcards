@@ -1,0 +1,10 @@
+{
+  "id": "work-dans-attente",
+  "french": "Dans l'attente de votre réponse",
+  "spoken": "Dans l'attente de votre réponse",
+  "audio": "audio/fr/work-dans-attente.mp3",
+  "audioExample": "audio/fr/work-dans-attente-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 30494
+}

@@ -1,0 +1,10 @@
+{
+  "id": "civic-citoyen",
+  "french": "citoyen",
+  "spoken": "le citoyen",
+  "audio": "audio/fr/civic-citoyen.mp3",
+  "audioExample": "audio/fr/civic-citoyen-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20960
+}

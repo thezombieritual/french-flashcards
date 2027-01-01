@@ -1,0 +1,10 @@
+{
+  "id": "work-expediteur",
+  "french": "expéditeur",
+  "spoken": "l'expéditeur",
+  "audio": "audio/fr/work-expediteur.mp3",
+  "audioExample": "audio/fr/work-expediteur-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25139
+}

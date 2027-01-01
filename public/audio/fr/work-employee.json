@@ -1,0 +1,10 @@
+{
+  "id": "work-employee",
+  "french": "employée",
+  "spoken": "l'employée",
+  "audio": "audio/fr/work-employee.mp3",
+  "audioExample": "audio/fr/work-employee-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22005
+}

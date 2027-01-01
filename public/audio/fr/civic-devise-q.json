@@ -1,0 +1,10 @@
+{
+  "id": "civic-devise-q",
+  "french": "Quelle est la devise de la France ?",
+  "spoken": "Quelle est la devise de la France ?",
+  "audio": "audio/fr/civic-devise-q.mp3",
+  "audioExample": "audio/fr/civic-devise-q-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26054
+}

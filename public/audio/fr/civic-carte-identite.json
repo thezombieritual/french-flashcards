@@ -1,0 +1,10 @@
+{
+  "id": "civic-carte-identite",
+  "french": "carte d'identité",
+  "spoken": "la carte d'identité",
+  "audio": "audio/fr/civic-carte-identite.mp3",
+  "audioExample": "audio/fr/civic-carte-identite-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 27098
+}

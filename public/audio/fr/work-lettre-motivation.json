@@ -1,0 +1,10 @@
+{
+  "id": "work-lettre-motivation",
+  "french": "lettre de motivation",
+  "spoken": "la lettre de motivation",
+  "audio": "audio/fr/work-lettre-motivation.mp3",
+  "audioExample": "audio/fr/work-lettre-motivation-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24748
+}

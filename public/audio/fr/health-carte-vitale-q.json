@@ -1,0 +1,10 @@
+{
+  "id": "health-carte-vitale-q",
+  "french": "Avez-vous votre carte Vitale ?",
+  "spoken": "Avez-vous votre carte Vitale ?",
+  "audio": "audio/fr/health-carte-vitale-q.mp3",
+  "audioExample": "audio/fr/health-carte-vitale-q-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26315
+}

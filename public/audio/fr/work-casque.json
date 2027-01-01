@@ -1,0 +1,10 @@
+{
+  "id": "work-casque",
+  "french": "casque",
+  "spoken": "le casque",
+  "audio": "audio/fr/work-casque.mp3",
+  "audioExample": "audio/fr/work-casque-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22396
+}

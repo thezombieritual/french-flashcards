@@ -1,0 +1,10 @@
+{
+  "id": "work-vendeur",
+  "french": "vendeur",
+  "spoken": "le vendeur",
+  "audio": "audio/fr/work-vendeur.mp3",
+  "audioExample": "audio/fr/work-vendeur-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21482
+}

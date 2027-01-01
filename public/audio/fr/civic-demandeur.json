@@ -1,0 +1,10 @@
+{
+  "id": "civic-demandeur",
+  "french": "demandeur",
+  "spoken": "le demandeur",
+  "audio": "audio/fr/civic-demandeur.mp3",
+  "audioExample": "audio/fr/civic-demandeur-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23180
+}

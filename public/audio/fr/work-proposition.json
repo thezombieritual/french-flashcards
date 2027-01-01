@@ -1,0 +1,10 @@
+{
+  "id": "work-proposition",
+  "french": "proposition",
+  "spoken": "la proposition",
+  "audio": "audio/fr/work-proposition.mp3",
+  "audioExample": "audio/fr/work-proposition-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24225
+}

@@ -1,0 +1,10 @@
+{
+  "id": "civic-jury",
+  "french": "jury",
+  "spoken": "le jury",
+  "audio": "audio/fr/civic-jury.mp3",
+  "audioExample": "audio/fr/civic-jury-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23964
+}

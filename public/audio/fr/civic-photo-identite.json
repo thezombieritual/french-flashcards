@@ -1,0 +1,10 @@
+{
+  "id": "civic-photo-identite",
+  "french": "photo d'identité",
+  "spoken": "la photo d'identité",
+  "audio": "audio/fr/civic-photo-identite.mp3",
+  "audioExample": "audio/fr/civic-photo-identite-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23703
+}

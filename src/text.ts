@@ -48,6 +48,23 @@ const TOPIC_LABELS: Record<string, string> = {
   strokes: 'Strokes',
   radicals: 'Radicals',
   hsk1: 'HSK 1',
+  body: 'Body',
+  symptoms: 'Symptoms',
+  care: 'Care',
+  appointments: 'Appointments',
+  emergencies: 'Emergencies',
+  jobs: 'Jobs',
+  office: 'Office',
+  contracts: 'Contracts',
+  meetings: 'Meetings',
+  phone: 'Phone and email',
+  republic: 'Republic',
+  institutions: 'Institutions',
+  mairie: 'Mairie',
+  voting: 'Voting',
+  rights: 'Rights and duties',
+  paperwork: 'Paperwork',
+  symbols: 'Symbols',
 };
 
 export function topicLabel(topic: string): string {

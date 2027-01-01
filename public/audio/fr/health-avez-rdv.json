@@ -1,0 +1,10 @@
+{
+  "id": "health-avez-rdv",
+  "french": "Avez-vous un rendez-vous ?",
+  "spoken": "Avez-vous un rendez-vous ?",
+  "audio": "audio/fr/health-avez-rdv.mp3",
+  "audioExample": "audio/fr/health-avez-rdv-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23442
+}

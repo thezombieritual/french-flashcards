@@ -1,0 +1,10 @@
+{
+  "id": "civic-carte-electeur",
+  "french": "carte d'électeur",
+  "spoken": "la carte d'électeur",
+  "audio": "audio/fr/civic-carte-electeur.mp3",
+  "audioExample": "audio/fr/civic-carte-electeur-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 28013
+}

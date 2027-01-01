@@ -1,0 +1,10 @@
+{
+  "id": "work-comptable",
+  "french": "comptable",
+  "spoken": "le comptable",
+  "audio": "audio/fr/work-comptable.mp3",
+  "audioExample": "audio/fr/work-comptable-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21743
+}

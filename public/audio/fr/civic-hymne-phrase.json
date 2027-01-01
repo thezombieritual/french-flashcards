@@ -1,0 +1,10 @@
+{
+  "id": "civic-hymne-phrase",
+  "french": "Quel est l'hymne national ?",
+  "spoken": "Quel est l'hymne national ?",
+  "audio": "audio/fr/civic-hymne-phrase.mp3",
+  "audioExample": "audio/fr/civic-hymne-phrase-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25139
+}

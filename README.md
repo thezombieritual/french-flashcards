@@ -10,7 +10,7 @@ The site is a static app. It works on an iPhone and on a Mac, offline, with no a
 
 Open the site in Safari. Tap the share button, then **Add to Home Screen**. The icon opens full screen, like an app, and works without a connection after the first load.
 
-A session shows a picture and the French (nouns include *le, la, l', les*). Concrete nouns also show a real photo. Tap the card to flip it. The back has the English, an example, and **Hear it**, which plays a bundled French MP3. The current card's audio is preloaded, and the MP3s have the leading silence trimmed, so Hear it and Speak on flip start immediately. **Speak on flip** in Settings plays it automatically. If an MP3 cannot load, the phone's `fr-FR` voice is used.
+A session shows a picture and the French (nouns include *le, la, l', les*). Concrete nouns also show a real photo. Tap the card to flip it. The back has the English, an example, and **Hear it**, which plays a bundled MP3: French on French cards, Mandarin on Chinese cards. The current card's audio is preloaded, and the MP3s have the leading silence trimmed, so Hear it and Speak on flip start immediately. **Speak on flip** in Settings plays it automatically. If an MP3 cannot load, the phone's `fr-FR` or `zh-CN` voice is used.
 
 **Photo test** sits on the French study screen. It keeps only cards that have a photo, shows the photo alone on the front, and asks you to say what it is in French. Flip to see the word with its article, the English, and the audio. The count beside the toggle is how many French noun cards have photos.
 
@@ -100,11 +100,11 @@ To add a deck:
 
 Nouns that start with a vowel or a mute *h* use `l'`, not `le` or `la`. The tests check that, and that every icon file exists.
 
-Decks ship in this order: Family life, then Food and meals, Home and household, Time, and Travel and transport. New French cards wait behind the earlier decks and still share the 10-a-day French allowance. Chinese is a separate track, with its own 5 new cards a day, so it never uses a French slot. On the home screen, choose Français, 中文, or Both. The streak counts a day if you review either language. Card progress for both languages uses the same Supabase tables, keyed by card id. No extra SQL is required.
+Decks ship in this order: Family life, then Food and meals, Home and household, Time, Travel and transport, Health, Work, and French civic life. New French cards wait behind the earlier decks and still share the 10-a-day French allowance. Chinese is a separate track, with its own 5 new cards a day, so it never uses a French slot. On the home screen, choose Français, 中文, or Both. The streak counts a day if you review either language. Card progress for both languages uses the same Supabase tables, keyed by card id. No extra SQL is required.
 
-Chinese cards show the simplified character on the front, and the traditional form when it differs. The back has pinyin with tone marks, the English meaning, the stroke count, the radical, a memory hook, and a stroke-order link. Audio is Mandarin (`zh-CN`).
+Chinese cards show the simplified character on the front, and the traditional form when it differs. The back has pinyin with tone marks, the English meaning, the stroke count, the radical, a memory hook, and a stroke-order link. Hear it and Speak on flip play a bundled Mandarin MP3 of the hanzi. Stroke-name cards speak the stroke's Chinese name. If an MP3 cannot load, the phone's `zh-CN` voice is used.
 
-Later decks still named on the home screen are health, work, French civic life, and a B2 core.
+The later deck still named on the home screen is B2 vocabulary.
 
 ## Scheduling
 
@@ -139,16 +139,17 @@ Photos and audio are fetched with free, openly licensed sources. No API keys.
 python3 -m pip install pillow edge-tts
 python3 scripts/fetch_photos.py
 python3 scripts/fetch_audio.py
+python3 scripts/fetch_audio_zh.py
 python3 scripts/trim_audio.py
 ```
 
-`scripts/fetch_photos.py` searches Wikimedia Commons for the concrete nouns listed in `scripts/photo_queries.json`, keeps JPEG/PNG/WebP files with an open license, and writes compressed WebP files to `public/photos/`. `scripts/fetch_audio.py` looks for Lingua Libre French recordings on Commons of the full spoken prompt, including the article on noun cards (`la maison`, `l'eau`). A bare headword recording is not used. When no exact match exists, the script falls back to `edge-tts` (`fr-FR-DeniseNeural`) and writes mono MP3s to `public/audio/fr/`. `scripts/trim_audio.py` removes leading silence from those MP3s without clipping the first sound.
+`scripts/fetch_photos.py` searches Wikimedia Commons for the concrete nouns listed in `scripts/photo_queries.json`, keeps JPEG/PNG/WebP files with an open license, and writes compressed WebP files to `public/photos/`. `scripts/fetch_audio.py` looks for Lingua Libre French recordings on Commons of the full spoken prompt, including the article on noun cards (`la maison`, `l'eau`). A bare headword recording is not used. When no exact match exists, the script falls back to `edge-tts` (`fr-FR-DeniseNeural`) and writes mono MP3s to `public/audio/fr/`. `scripts/fetch_audio_zh.py` does the same for the Chinese starter deck: a Lingua Libre Mandarin recording when the hanzi matches, otherwise `edge-tts` (`zh-CN-XiaoxiaoNeural`) in `public/audio/zh/`. Stroke-name cards speak the stroke's Chinese name. `scripts/trim_audio.py` removes leading silence from those MP3s without clipping the first sound.
 
 ## Credits
 
 Emoji art is [Twemoji](https://github.com/jdecked/twemoji), © Twitter, Inc. and other contributors, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The files in `public/icons/twemoji/` are unmodified. The license text is beside them.
 
-Noun photos are resized copies of Wikimedia Commons files. Human French pronunciations come from Lingua Libre recordings on Commons when the recording matches the full card text, including the article on noun cards. Attribution for each file is in `public/photos/ATTRIBUTION.txt` and `public/audio/fr/ATTRIBUTION.txt`.
+Noun photos are resized copies of Wikimedia Commons files. Human French pronunciations come from Lingua Libre recordings on Commons when the recording matches the full card text, including the article on noun cards. Mandarin pronunciations use Lingua Libre when the hanzi matches, otherwise neural speech. Attribution for each file is in `public/photos/ATTRIBUTION.txt`, `public/audio/fr/ATTRIBUTION.txt`, and `public/audio/zh/ATTRIBUTION.txt`.
 
 Number, weekday, and a few household pictures (table, stairs, fridge, oven, sink, sugar, balcony) were drawn for this app and are in the public domain.
 

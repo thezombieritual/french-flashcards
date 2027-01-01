@@ -1,0 +1,10 @@
+{
+  "id": "health-platre",
+  "french": "plâtre",
+  "spoken": "le plâtre",
+  "audio": "audio/fr/health-platre.mp3",
+  "audioExample": "audio/fr/health-platre-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21613
+}

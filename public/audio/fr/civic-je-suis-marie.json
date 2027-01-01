@@ -1,0 +1,10 @@
+{
+  "id": "civic-je-suis-marie",
+  "french": "Je suis marié",
+  "spoken": "Je suis marié",
+  "audio": "audio/fr/civic-je-suis-marie.mp3",
+  "audioExample": "audio/fr/civic-je-suis-marie-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22919
+}

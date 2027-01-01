@@ -1,0 +1,10 @@
+{
+  "id": "health-visage",
+  "french": "visage",
+  "spoken": "le visage",
+  "audio": "audio/fr/health-visage.mp3",
+  "audioExample": "audio/fr/health-visage-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19131
+}

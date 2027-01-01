@@ -1,0 +1,10 @@
+{
+  "id": "zh-hsk-30",
+  "hanzi": "今",
+  "spoken": "今",
+  "audio": "audio/zh/zh-hsk-30.mp3",
+  "audioExample": "audio/zh/zh-hsk-30-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (zh-CN-XiaoxiaoNeural)",
+  "bytes": 18218
+}

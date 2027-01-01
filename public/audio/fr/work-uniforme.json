@@ -1,0 +1,10 @@
+{
+  "id": "work-uniforme",
+  "french": "uniforme",
+  "spoken": "l'uniforme",
+  "audio": "audio/fr/work-uniforme.mp3",
+  "audioExample": "audio/fr/work-uniforme-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22005
+}

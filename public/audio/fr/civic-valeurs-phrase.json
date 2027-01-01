@@ -1,0 +1,10 @@
+{
+  "id": "civic-valeurs-phrase",
+  "french": "Je respecte les valeurs de la République",
+  "spoken": "Je respecte les valeurs de la République",
+  "audio": "audio/fr/civic-valeurs-phrase.mp3",
+  "audioExample": "audio/fr/civic-valeurs-phrase-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 32192
+}

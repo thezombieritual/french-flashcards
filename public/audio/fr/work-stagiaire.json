@@ -1,0 +1,10 @@
+{
+  "id": "work-stagiaire",
+  "french": "stagiaire",
+  "spoken": "le stagiaire",
+  "audio": "audio/fr/work-stagiaire.mp3",
+  "audioExample": "audio/fr/work-stagiaire-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21221
+}

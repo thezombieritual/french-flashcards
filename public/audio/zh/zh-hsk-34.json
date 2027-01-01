@@ -1,0 +1,10 @@
+{
+  "id": "zh-hsk-34",
+  "hanzi": "车",
+  "spoken": "车",
+  "audio": "audio/zh/zh-hsk-34.mp3",
+  "audioExample": "audio/zh/zh-hsk-34-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (zh-CN-XiaoxiaoNeural)",
+  "bytes": 17956
+}

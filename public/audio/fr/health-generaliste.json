@@ -1,0 +1,10 @@
+{
+  "id": "health-generaliste",
+  "french": "généraliste",
+  "spoken": "le généraliste",
+  "audio": "audio/fr/health-generaliste.mp3",
+  "audioExample": "audio/fr/health-generaliste-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23181
+}

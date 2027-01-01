@@ -1,0 +1,10 @@
+{
+  "id": "work-retraite",
+  "french": "retraité",
+  "spoken": "le retraité",
+  "audio": "audio/fr/work-retraite.mp3",
+  "audioExample": "audio/fr/work-retraite-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20307
+}

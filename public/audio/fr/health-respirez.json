@@ -1,0 +1,10 @@
+{
+  "id": "health-respirez",
+  "french": "Respirez profondément",
+  "spoken": "Respirez profondément",
+  "audio": "audio/fr/health-respirez.mp3",
+  "audioExample": "audio/fr/health-respirez-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 27098
+}

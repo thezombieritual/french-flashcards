@@ -1,0 +1,10 @@
+{
+  "id": "health-rdv",
+  "french": "rendez-vous",
+  "spoken": "le rendez-vous",
+  "audio": "audio/fr/health-rdv.mp3",
+  "audioExample": "audio/fr/health-rdv-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20698
+}

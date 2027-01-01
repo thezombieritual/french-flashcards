@@ -1,0 +1,10 @@
+{
+  "id": "civic-majorite",
+  "french": "majorité",
+  "spoken": "la majorité",
+  "audio": "audio/fr/civic-majorite.mp3",
+  "audioExample": "audio/fr/civic-majorite-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22396
+}

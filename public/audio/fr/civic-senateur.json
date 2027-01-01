@@ -1,0 +1,10 @@
+{
+  "id": "civic-senateur",
+  "french": "sénateur",
+  "spoken": "le sénateur",
+  "audio": "audio/fr/civic-senateur.mp3",
+  "audioExample": "audio/fr/civic-senateur-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22527
+}

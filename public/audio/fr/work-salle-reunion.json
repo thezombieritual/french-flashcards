@@ -1,0 +1,10 @@
+{
+  "id": "work-salle-reunion",
+  "french": "salle de réunion",
+  "spoken": "la salle de réunion",
+  "audio": "audio/fr/work-salle-reunion.mp3",
+  "audioExample": "audio/fr/work-salle-reunion-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22919
+}

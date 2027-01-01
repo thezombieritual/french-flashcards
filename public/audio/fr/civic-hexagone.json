@@ -1,0 +1,10 @@
+{
+  "id": "civic-hexagone",
+  "french": "Hexagone",
+  "spoken": "l'Hexagone",
+  "audio": "audio/fr/civic-hexagone.mp3",
+  "audioExample": "audio/fr/civic-hexagone-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24225
+}

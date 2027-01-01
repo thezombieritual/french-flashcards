@@ -1,0 +1,10 @@
+{
+  "id": "health-coeur",
+  "french": "cœur",
+  "spoken": "le cœur",
+  "audio": "audio/fr/health-coeur.mp3",
+  "audioExample": "audio/fr/health-coeur-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19001
+}

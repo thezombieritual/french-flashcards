@@ -1,0 +1,10 @@
+{
+  "id": "civic-cerfa",
+  "french": "Cerfa",
+  "spoken": "le Cerfa",
+  "audio": "audio/fr/civic-cerfa.mp3",
+  "audioExample": "audio/fr/civic-cerfa-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24095
+}

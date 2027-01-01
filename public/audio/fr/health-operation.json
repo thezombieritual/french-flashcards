@@ -1,0 +1,10 @@
+{
+  "id": "health-operation",
+  "french": "opération",
+  "spoken": "l'opération",
+  "audio": "audio/fr/health-operation.mp3",
+  "audioExample": "audio/fr/health-operation-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22135
+}

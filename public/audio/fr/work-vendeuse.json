@@ -1,0 +1,10 @@
+{
+  "id": "work-vendeuse",
+  "french": "vendeuse",
+  "spoken": "la vendeuse",
+  "audio": "audio/fr/work-vendeuse.mp3",
+  "audioExample": "audio/fr/work-vendeuse-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20568
+}

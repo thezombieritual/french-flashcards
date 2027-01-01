@@ -39,7 +39,7 @@ BLOCKED_LICENSE_MARKERS = (
 )
 
 
-def request_json(params: dict[str, str], retries: int = 5) -> dict[str, Any]:
+def request_json(params: dict[str, str], retries: int = 8) -> dict[str, Any]:
     query = urllib.parse.urlencode({**params, "format": "json"})
     url = f"{API}?{query}"
     last_error: Exception | None = None
@@ -51,11 +51,11 @@ def request_json(params: dict[str, str], retries: int = 5) -> dict[str, Any]:
             error = payload.get("error") if isinstance(payload, dict) else None
             if isinstance(error, dict) and "too-busy" in str(error.get("code", "")):
                 raise TimeoutError(error.get("info") or "Wikimedia search busy")
-            time.sleep(0.28)
+            time.sleep(0.35)
             return payload
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as error:
             last_error = error
-            time.sleep(1.5 * (attempt + 1))
+            time.sleep(3.5 * (attempt + 1))
     raise RuntimeError(f"Wikimedia API failed for {params}: {last_error}")
 
 

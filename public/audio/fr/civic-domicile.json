@@ -1,0 +1,10 @@
+{
+  "id": "civic-domicile",
+  "french": "domicile",
+  "spoken": "le domicile",
+  "audio": "audio/fr/civic-domicile.mp3",
+  "audioExample": "audio/fr/civic-domicile-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22788
+}

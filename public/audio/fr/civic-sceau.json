@@ -1,0 +1,10 @@
+{
+  "id": "civic-sceau",
+  "french": "sceau",
+  "spoken": "le sceau",
+  "audio": "audio/fr/civic-sceau.mp3",
+  "audioExample": "audio/fr/civic-sceau-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26445
+}

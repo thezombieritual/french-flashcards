@@ -1,0 +1,10 @@
+{
+  "id": "health-muscle",
+  "french": "muscle",
+  "spoken": "le muscle",
+  "audio": "audio/fr/health-muscle.mp3",
+  "audioExample": "audio/fr/health-muscle-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20437
+}

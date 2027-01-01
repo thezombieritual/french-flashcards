@@ -1,0 +1,10 @@
+{
+  "id": "health-ordonnance-pharmacie",
+  "french": "Je viens chercher un médicament",
+  "spoken": "Je viens chercher un médicament",
+  "audio": "audio/fr/health-ordonnance-pharmacie.mp3",
+  "audioExample": "audio/fr/health-ordonnance-pharmacie-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 28013
+}

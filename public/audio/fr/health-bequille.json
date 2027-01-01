@@ -1,0 +1,10 @@
+{
+  "id": "health-bequille",
+  "french": "béquille",
+  "spoken": "la béquille",
+  "audio": "audio/fr/health-bequille.mp3",
+  "audioExample": "audio/fr/health-bequille-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20960
+}

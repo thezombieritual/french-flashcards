@@ -1,0 +1,10 @@
+{
+  "id": "civic-code-postal",
+  "french": "code postal",
+  "spoken": "le code postal",
+  "audio": "audio/fr/civic-code-postal.mp3",
+  "audioExample": "audio/fr/civic-code-postal-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23311
+}

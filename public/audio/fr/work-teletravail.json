@@ -1,0 +1,10 @@
+{
+  "id": "work-teletravail",
+  "french": "télétravail",
+  "spoken": "le télétravail",
+  "audio": "audio/fr/work-teletravail.mp3",
+  "audioExample": "audio/fr/work-teletravail-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24617
+}

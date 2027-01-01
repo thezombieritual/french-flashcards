@@ -1,0 +1,10 @@
+{
+  "id": "health-cest-urgent",
+  "french": "C'est urgent",
+  "spoken": "C'est urgent",
+  "audio": "audio/fr/health-cest-urgent.mp3",
+  "audioExample": "audio/fr/health-cest-urgent-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25009
+}

@@ -1,0 +1,10 @@
+{
+  "id": "civic-devise-phrase",
+  "french": "Liberté, Égalité, Fraternité",
+  "spoken": "Liberté, Égalité, Fraternité",
+  "audio": "audio/fr/civic-devise-phrase.mp3",
+  "audioExample": "audio/fr/civic-devise-phrase-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 41336
+}

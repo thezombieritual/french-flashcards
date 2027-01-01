@@ -1,0 +1,10 @@
+{
+  "id": "civic-securite-sociale",
+  "french": "sécurité sociale",
+  "spoken": "la sécurité sociale",
+  "audio": "audio/fr/civic-securite-sociale.mp3",
+  "audioExample": "audio/fr/civic-securite-sociale-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26968
+}

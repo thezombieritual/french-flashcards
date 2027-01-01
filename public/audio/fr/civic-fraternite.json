@@ -1,0 +1,10 @@
+{
+  "id": "civic-fraternite",
+  "french": "fraternité",
+  "spoken": "la fraternité",
+  "audio": "audio/fr/civic-fraternite.mp3",
+  "audioExample": "audio/fr/civic-fraternite-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26577
+}

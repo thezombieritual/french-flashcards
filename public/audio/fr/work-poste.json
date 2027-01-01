@@ -1,0 +1,10 @@
+{
+  "id": "work-poste",
+  "french": "poste",
+  "spoken": "le poste",
+  "audio": "audio/fr/work-poste.mp3",
+  "audioExample": "audio/fr/work-poste-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20438
+}

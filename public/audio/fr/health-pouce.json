@@ -1,0 +1,10 @@
+{
+  "id": "health-pouce",
+  "french": "pouce",
+  "spoken": "le pouce",
+  "audio": "audio/fr/health-pouce.mp3",
+  "audioExample": "audio/fr/health-pouce-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 19131
+}

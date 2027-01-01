@@ -5,27 +5,12 @@
     "home-household.json",
     "time-calendar.json",
     "travel.json",
+    "health.json",
+    "work.json",
+    "civic-life.json",
     "chinese-starter.json"
   ],
   "planned": [
-    {
-      "id": "health",
-      "name": "Health",
-      "level": "A2",
-      "blurb": "The pharmacy, the doctor, and how you feel."
-    },
-    {
-      "id": "work",
-      "name": "Work",
-      "level": "A2–B1",
-      "blurb": "A job, a meeting, a simple plan."
-    },
-    {
-      "id": "civic-life",
-      "name": "French civic life",
-      "level": "B1",
-      "blurb": "The mairie, papers, and everyday administration."
-    },
     {
       "id": "b2-core",
       "name": "B2 vocabulary",

@@ -1,0 +1,10 @@
+{
+  "id": "work-budget",
+  "french": "budget",
+  "spoken": "le budget",
+  "audio": "audio/fr/work-budget.mp3",
+  "audioExample": "audio/fr/work-budget-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20437
+}

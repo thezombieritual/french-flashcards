@@ -1,0 +1,10 @@
+{
+  "id": "civic-casier",
+  "french": "casier judiciaire",
+  "spoken": "le casier judiciaire",
+  "audio": "audio/fr/civic-casier.mp3",
+  "audioExample": "audio/fr/civic-casier-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 29711
+}

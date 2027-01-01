@@ -1,0 +1,10 @@
+{
+  "id": "work-compte-rendu",
+  "french": "compte rendu",
+  "spoken": "le compte rendu",
+  "audio": "audio/fr/work-compte-rendu.mp3",
+  "audioExample": "audio/fr/work-compte-rendu-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20960
+}

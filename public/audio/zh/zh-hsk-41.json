@@ -1,0 +1,10 @@
+{
+  "id": "zh-hsk-41",
+  "hanzi": "文",
+  "spoken": "文",
+  "audio": "audio/zh/zh-hsk-41.mp3",
+  "audioExample": "audio/zh/zh-hsk-41-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (zh-CN-XiaoxiaoNeural)",
+  "bytes": 18087
+}

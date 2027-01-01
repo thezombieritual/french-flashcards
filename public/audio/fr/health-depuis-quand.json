@@ -1,0 +1,10 @@
+{
+  "id": "health-depuis-quand",
+  "french": "Depuis quand avez-vous mal ?",
+  "spoken": "Depuis quand avez-vous mal ?",
+  "audio": "audio/fr/health-depuis-quand.mp3",
+  "audioExample": "audio/fr/health-depuis-quand-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25793
+}

@@ -1,0 +1,10 @@
+{
+  "id": "health-analyse",
+  "french": "analyse",
+  "spoken": "l'analyse",
+  "audio": "audio/fr/health-analyse.mp3",
+  "audioExample": "audio/fr/health-analyse-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21222
+}

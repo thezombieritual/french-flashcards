@@ -1,0 +1,10 @@
+{
+  "id": "health-jambe",
+  "french": "jambe",
+  "spoken": "la jambe",
+  "audio": "audio/fr/health-jambe.mp3",
+  "audioExample": "audio/fr/health-jambe-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 18870
+}

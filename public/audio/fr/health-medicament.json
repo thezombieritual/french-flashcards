@@ -1,0 +1,10 @@
+{
+  "id": "health-medicament",
+  "french": "médicament",
+  "spoken": "le médicament",
+  "audio": "audio/fr/health-medicament.mp3",
+  "audioExample": "audio/fr/health-medicament-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22919
+}

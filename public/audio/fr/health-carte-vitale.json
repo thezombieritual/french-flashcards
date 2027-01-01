@@ -1,0 +1,10 @@
+{
+  "id": "health-carte-vitale",
+  "french": "carte Vitale",
+  "spoken": "la carte Vitale",
+  "audio": "audio/fr/health-carte-vitale.mp3",
+  "audioExample": "audio/fr/health-carte-vitale-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23834
+}

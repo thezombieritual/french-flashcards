@@ -1,0 +1,10 @@
+{
+  "id": "civic-ministre",
+  "french": "ministre",
+  "spoken": "le ministre",
+  "audio": "audio/fr/civic-ministre.mp3",
+  "audioExample": "audio/fr/civic-ministre-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23703
+}

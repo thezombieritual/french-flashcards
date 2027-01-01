@@ -1,0 +1,10 @@
+{
+  "id": "health-medecin",
+  "french": "médecin",
+  "spoken": "le médecin",
+  "audio": "audio/fr/health-medecin.mp3",
+  "audioExample": "audio/fr/health-medecin-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20568
+}

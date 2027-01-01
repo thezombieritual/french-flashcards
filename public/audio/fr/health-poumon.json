@@ -1,0 +1,10 @@
+{
+  "id": "health-poumon",
+  "french": "poumon",
+  "spoken": "le poumon",
+  "audio": "audio/fr/health-poumon.mp3",
+  "audioExample": "audio/fr/health-poumon-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21352
+}

@@ -1,0 +1,10 @@
+{
+  "id": "work-entretien",
+  "french": "entretien",
+  "spoken": "l'entretien",
+  "audio": "audio/fr/work-entretien.mp3",
+  "audioExample": "audio/fr/work-entretien-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21613
+}

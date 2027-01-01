@@ -1,0 +1,10 @@
+{
+  "id": "civic-conseil-constitutionnel",
+  "french": "Conseil constitutionnel",
+  "spoken": "le Conseil constitutionnel",
+  "audio": "audio/fr/civic-conseil-constitutionnel.mp3",
+  "audioExample": "audio/fr/civic-conseil-constitutionnel-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 32192
+}

@@ -1,0 +1,10 @@
+{
+  "id": "health-bilan",
+  "french": "bilan",
+  "spoken": "le bilan",
+  "audio": "audio/fr/health-bilan.mp3",
+  "audioExample": "audio/fr/health-bilan-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21221
+}

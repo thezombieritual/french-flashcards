@@ -1,0 +1,10 @@
+{
+  "id": "civic-nationalite",
+  "french": "nationalité",
+  "spoken": "la nationalité",
+  "audio": "audio/fr/civic-nationalite.mp3",
+  "audioExample": "audio/fr/civic-nationalite-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24225
+}

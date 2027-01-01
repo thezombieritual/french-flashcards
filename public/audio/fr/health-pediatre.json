@@ -1,0 +1,10 @@
+{
+  "id": "health-pediatre",
+  "french": "pédiatre",
+  "spoken": "le pédiatre",
+  "audio": "audio/fr/health-pediatre.mp3",
+  "audioExample": "audio/fr/health-pediatre-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22135
+}

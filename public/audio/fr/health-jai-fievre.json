@@ -1,0 +1,10 @@
+{
+  "id": "health-jai-fievre",
+  "french": "J'ai de la fièvre",
+  "spoken": "J'ai de la fièvre",
+  "audio": "audio/fr/health-jai-fievre.mp3",
+  "audioExample": "audio/fr/health-jai-fievre-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21744
+}

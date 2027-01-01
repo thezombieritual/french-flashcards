@@ -1,0 +1,10 @@
+{
+  "id": "work-greve",
+  "french": "grève",
+  "spoken": "la grève",
+  "audio": "audio/fr/work-greve.mp3",
+  "audioExample": "audio/fr/work-greve-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 20698
+}

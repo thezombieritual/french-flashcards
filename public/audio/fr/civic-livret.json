@@ -1,0 +1,10 @@
+{
+  "id": "civic-livret",
+  "french": "livret de famille",
+  "spoken": "le livret de famille",
+  "audio": "audio/fr/civic-livret.mp3",
+  "audioExample": "audio/fr/civic-livret-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26053
+}

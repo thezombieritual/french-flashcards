@@ -1,0 +1,10 @@
+{
+  "id": "civic-photocopie",
+  "french": "photocopie",
+  "spoken": "la photocopie",
+  "audio": "audio/fr/civic-photocopie.mp3",
+  "audioExample": "audio/fr/civic-photocopie-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 27752
+}

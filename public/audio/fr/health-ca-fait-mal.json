@@ -1,0 +1,10 @@
+{
+  "id": "health-ca-fait-mal",
+  "french": "Ça fait mal ici",
+  "spoken": "Ça fait mal ici",
+  "audio": "audio/fr/health-ca-fait-mal.mp3",
+  "audioExample": "audio/fr/health-ca-fait-mal-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23964
+}

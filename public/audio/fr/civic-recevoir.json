@@ -1,0 +1,10 @@
+{
+  "id": "civic-recevoir",
+  "french": "recevoir un récépissé",
+  "spoken": "recevoir un récépissé",
+  "audio": "audio/fr/civic-recevoir.mp3",
+  "audioExample": "audio/fr/civic-recevoir-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 25401
+}

@@ -1,0 +1,10 @@
+{
+  "id": "health-infirmier",
+  "french": "infirmier",
+  "spoken": "l'infirmier",
+  "audio": "audio/fr/health-infirmier.mp3",
+  "audioExample": "audio/fr/health-infirmier-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21613
+}

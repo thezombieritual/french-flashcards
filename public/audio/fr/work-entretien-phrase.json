@@ -1,0 +1,10 @@
+{
+  "id": "work-entretien-phrase",
+  "french": "J'ai un entretien d'embauche",
+  "spoken": "J'ai un entretien d'embauche",
+  "audio": "audio/fr/work-entretien-phrase.mp3",
+  "audioExample": "audio/fr/work-entretien-phrase-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 26445
+}

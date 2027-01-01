@@ -1,0 +1,10 @@
+{
+  "id": "work-directeur",
+  "french": "directeur",
+  "spoken": "le directeur",
+  "audio": "audio/fr/work-directeur.mp3",
+  "audioExample": "audio/fr/work-directeur-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22788
+}

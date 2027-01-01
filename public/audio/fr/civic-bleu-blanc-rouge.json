@@ -1,0 +1,10 @@
+{
+  "id": "civic-bleu-blanc-rouge",
+  "french": "bleu, blanc, rouge",
+  "spoken": "bleu, blanc, rouge",
+  "audio": "audio/fr/civic-bleu-blanc-rouge.mp3",
+  "audioExample": "audio/fr/civic-bleu-blanc-rouge-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 28928
+}

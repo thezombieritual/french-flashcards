@@ -1,0 +1,10 @@
+{
+  "id": "work-diaporama",
+  "french": "diaporama",
+  "spoken": "le diaporama",
+  "audio": "audio/fr/work-diaporama.mp3",
+  "audioExample": "audio/fr/work-diaporama-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 22135
+}

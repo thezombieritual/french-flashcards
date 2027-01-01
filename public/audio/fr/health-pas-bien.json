@@ -1,0 +1,10 @@
+{
+  "id": "health-pas-bien",
+  "french": "Je ne me sens pas bien",
+  "spoken": "Je ne me sens pas bien",
+  "audio": "audio/fr/health-pas-bien.mp3",
+  "audioExample": "audio/fr/health-pas-bien-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 24095
+}

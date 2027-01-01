@@ -1,0 +1,10 @@
+{
+  "id": "civic-impot",
+  "french": "impôt",
+  "spoken": "l'impôt",
+  "audio": "audio/fr/civic-impot.mp3",
+  "audioExample": "audio/fr/civic-impot-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 23050
+}

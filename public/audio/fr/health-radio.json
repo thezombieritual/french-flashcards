@@ -1,0 +1,10 @@
+{
+  "id": "health-radio",
+  "french": "radio",
+  "spoken": "la radio",
+  "audio": "audio/fr/health-radio.mp3",
+  "audioExample": "audio/fr/health-radio-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 21352
+}

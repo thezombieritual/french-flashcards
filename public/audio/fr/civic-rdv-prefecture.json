@@ -1,0 +1,10 @@
+{
+  "id": "civic-rdv-prefecture",
+  "french": "J'ai rendez-vous à la préfecture",
+  "spoken": "J'ai rendez-vous à la préfecture",
+  "audio": "audio/fr/civic-rdv-prefecture.mp3",
+  "audioExample": "audio/fr/civic-rdv-prefecture-ex.mp3",
+  "audioSource": "edge-tts",
+  "audioCredit": "Neural TTS (fr-FR-DeniseNeural)",
+  "bytes": 27230
+}
